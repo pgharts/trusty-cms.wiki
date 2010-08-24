@@ -8,6 +8,7 @@ This is a simple instruction set, useful as an exercise, that inserts a Rails ap
 Compatible with Radiant 0.8.x, 0.9.0
 
 h2. Your Radiant Application
+
 1. If you don't have a Radiant application, or you want to test this with a sample one, create a Radiant application. If you already have one, go direction to "Creating an Extension."
 
 <code><pre>radiant --database [yourdbtype] /path/to/project/sample</pre></code>
