@@ -87,7 +87,7 @@ This partial will not appear in the page editor view by magic, though. You need 
   admin.page.edit.add(:form, "player_base_info", :after => 'edit_extended_metadata')
 end</code></pre>
 
-This line tells Radiant render the partial @player_base_info@ in the form part of the page edit view just after the _edit_extended_metadata_ section. If you want to learn about other places you can add partials, checkout [[Creating an Extension Part 3]].
+This line tells Radiant render the partial @player_base_info@ in the form part of the page edit view just after the _edit_extended_metadata_ section. If you want to learn about other places you can add partials, checkout [[Modifying the Page UI]].
 
 h2. Adding custom page parts
 
