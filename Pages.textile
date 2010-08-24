@@ -16,7 +16,7 @@ You can access these page attributes with the @<r:title/>@, @<r:breadcrumb/>@ an
 
 h4. Title
 
-The title attribute is the page title, usually used at least to let the your browser know what to show at the top of the window. Often used throughout other pages on a site as the text for a link to that specific page.
+The title attribute is the page title, usually used at least to let the web browser know what to show at the top of the window. Often used throughout other pages on a site as the text for a link to that specific page.
 
 h4. Slug
 
