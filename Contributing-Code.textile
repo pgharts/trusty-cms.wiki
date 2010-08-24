@@ -5,7 +5,7 @@ Tickets are fine, but patches are better. If you want to change something in Rad
 # Get Radiant ready for patching:
 #* @git clone git://github.com/radiant/radiant.git@
 #* @git submodule init && git submodule update@
-#* Setup your environment in a way to be able to run the test suite 
+#* Install the gems you need to run the test suite: @sudo rake RAILS_ENV=test gems:install@ 
 # Make a test-driven change:
 #* Add or change specifications that would prove that your change worked.
 #* Make the change to the source
