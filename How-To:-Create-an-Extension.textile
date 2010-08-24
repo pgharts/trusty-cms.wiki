@@ -7,7 +7,7 @@ compatible with Radiant 0.9.0
 
 1. If you don't have a Radiant application, or you want to test this with a sample one, create a Radiant application. If you already have one, you can skip steps 1-2.
 
-@code@ radiant --database [yourdbtype] /path/to/project/sample
+@radiant --database [yourdbtype] /path/to/project/sample@
 
 and configure the database in
 /path/to/project/sample/config/database.yml
