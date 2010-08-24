@@ -257,4 +257,4 @@ Create the following 5 files:
 * link_roll/app/views/admin/links/index.html.erb
 * link_roll/app/views/admin/links/new.html.erb
 * link_roll/app/views/admin/links/edit.html.erb
-* link_roll/app/views/admin/lin
+* link_roll
