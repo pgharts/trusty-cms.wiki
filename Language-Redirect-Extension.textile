@@ -43,4 +43,10 @@ Any reason why you have to specify the path for /en/ twice? It seems it would be
 
 No reason at all. You are welcome to only specify /ja/ and star /en/.
 
+
+h2. Alternative
+
+If you don't want to replicate all your pages and stay a little more DRY, you could also check out the "Multilingual Pages Extension":multilingual_pages.
+
 [lr]http://github.com/intinig/radiant_language_redirect_extension/tree/master
+[multilingual_pages]http://github.com/yeah/radiant-multilingual-pages-extension/tree
