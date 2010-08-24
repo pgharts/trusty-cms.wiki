@@ -109,7 +109,6 @@ h2(#read). More Reading
 What can you do with extensions? The popular Radiant extension development is usually around:
 * Altering the Admin interface
 ** [[Altering Tabs in the Admin UI]]
-* Creating new Radius tags
 ** [[Adding Custom Radius Tags]]
 * Integrating customized applications and databases
 ** [[Comments Extension]]
@@ -117,3 +116,4 @@ What can you do with extensions? The popular Radiant extension development is us
 * Optimizing the interface or performance
 ** [[Blog Extension]]
 ** [[Language Redirect Extension]]
+** [[http://wiki.github.com/radiant/radiant/paperclipped-extension]]
