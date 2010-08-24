@@ -65,7 +65,7 @@ Give your layout a name and enter a basic structure for your site using HTML. Fo
 
 !{max-width:667px}http://img.skitch.com/20090410-krggasknkqqe4qdpispii6duab.png!
 
-Now return to the *Pages* tab and the page you edit earlier, on that page select your new layout from the menu, while you're in there choose *Markdown* or *Textile* from the *Filter* menu if you hadn't already.
+Now return to the *Pages* tab and the page you edited earlier, on that page select your new layout from the menu, while you're in there choose *Markdown* or *Textile* from the *Filter* menu if you hadn't already.
 
 !{max-width:667px}http://img.skitch.com/20090410-phwj4382h84dkdqm6p47ux3chh.png!
 
