@@ -16,7 +16,7 @@ cd vendor/radiant
 git submodule init
 git submodule update
 rm -rf `find . -mindepth 3 -name .git`
-rm .submodules
+rm .gitmodules
 cd ../../
 rake radiant:update
 rake db:bootstrap
