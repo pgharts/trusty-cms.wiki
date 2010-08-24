@@ -1,6 +1,6 @@
 This is a simple instruction set, useful as an exercise, that inserts a Rails application into a Radiant project, as an extension.  It's a good basic introduction to generic extension architecture.
 
-h2. Demo Information
+*Demo Information*
 - Sample app name: "sample"
 - Sample extension name: "queen"
 - Sample Rails app: "tmp_app"
