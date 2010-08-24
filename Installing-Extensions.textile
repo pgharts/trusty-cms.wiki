@@ -28,6 +28,7 @@ Again as an example we'll use the help extension, except this time you don't hav
 wget http://github.com/saturnflyer/radiant-help-extension/tarball/master
 tar xzvf saturnflyer-radiant-help-extension-*.tar.gz
 mv saturnflyer-radiant-help-extension-* help
+cd /path/to/radiant
 rake radiant:extensions:help:migrate
 rake radiant:extensions:help:update</code></pre>
 
