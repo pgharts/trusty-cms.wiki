@@ -2,7 +2,7 @@ This page exists because many people have had difficulty installing and using th
 
 h2. First things first
 
-First, "install Radiant":http://wiki.github.com/radiant/radiant#install and check it's working. This includes making sure your web server will correctly run the dispatcher, etc.  Please consult your hosting provider for information on how to run a Rails application like Radiant if necessary or check for more information about "Installing Radiant on your hosting provider":http://wiki.github.com/radiant/radiant#install.
+First, "install Radiant":http://wiki.github.com/radiant/radiant#install and check it's working. This includes making sure your web server will correctly run the dispatcher, etc.  Please consult your hosting provider for information on how to run a Rails application like Radiant if necessary or check for more information about "installing Radiant on your hosting provider":http://wiki.github.com/radiant/radiant#install.
 
 If you want @page_attachments@ to be able to display thumbnails of uploaded images, make sure that one of @image_science@, @mini-magick@, or @rmagick@ is installed on the server. You can check this by running:
 
