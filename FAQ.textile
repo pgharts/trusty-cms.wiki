@@ -18,7 +18,8 @@ h3. Pros
 
 h3. Cons
 
-* List points against Radiant here
+* backend-i18n implemented but not released yet, plugins to be i18n ready and translated
+* UI is clean but not very end user friendly -> you need an extension (paperclipped) and a tag to insert an image (&lt;r:assets:image title=&quot;pic&quot; /&gt;) 
 
 h2(#templates). What are database templates?
 
