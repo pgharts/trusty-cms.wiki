@@ -119,7 +119,7 @@ You can save your new stylesheet page now but it's still not quite ready to be u
 
 Click on the *Layouts* tab. Now click the *New Layout* button.
 
-Give your layout a name, click the *More* link then enter @text/css@ in the body enter the following:
+Give your layout a name, click the *More* link then enter @text/css@ and in the body enter the following:
 
 <pre><code><r:content/></code></pre>
 
