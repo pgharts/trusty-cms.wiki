@@ -2,7 +2,7 @@ Radiant has a special mode to render your site with all pages with "draft" statu
 
 To activate it you simply alias your application's domain with a @dev@ subdomain, so if your normal site is at @www.example.com@ then create a DNS entry for @dev.example.com@ pointing to the same IP address. 
 
-Radiant will detects access to the site using the development subdomain and render your "draft" pages automatically!
+Radiant will detect access to the site using the development subdomain and render your "draft" pages automatically!
 
 To change the subdomain name from @dev@, at the command prompt change to the Radiant directory and run @script/console@ and enter this command:
 
