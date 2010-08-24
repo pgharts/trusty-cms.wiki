@@ -7,8 +7,8 @@ h3. Step One
 Create a child of the homepage titled @Sitemap@, or something similar, and somewhere in its Body part enter the following:
 
 <pre><code><r:find url="/">
-    <r:link />
-  </r:find>
+  <r:link />
+</r:find>
 <ul>
   <r:find url="/">
     <r:snippet name="sitemapper"/>
@@ -56,6 +56,19 @@ h3. Step Two
 Create a Google Sitemap page, with @sitemap.xml@ as the "slug". Set the layout to the one we just created and fill it with this content:
 
 <pre><code><r:find url="/">
+  <url>
+    <loc>http://yourdomain.com/</loc>
+    <lastmod><r:date format="%Y-%m-%d" /></lastmod>
+    <changefreq>
+      <r:if_content part="changefreq">
+        <r:content part="changefreq" />
+      </r:if_content>
+      <r:unless_content part="changefreq">weekly</r:unless_content>
+    </changefreq>
+    <r:if_content part="priority">
+      <priority><r:content part="priority" /></priority>
+    </r:if_content>
+  </url>
   <r:snippet name="xml_sitemapper" />
 </r:find></code></pre>
 
