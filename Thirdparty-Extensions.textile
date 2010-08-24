@@ -70,7 +70,7 @@ h2. Other Extensions
 <dt>Back Door <small>("docs":http://backdoor.rubyforge.org, "svn":http://backdoor.rubyforge.org/svn/trunk)</small></dt>
 <dd>Allows executing Ruby code directly inside Radiant templates</dd>
 
-<dt>Blog Tags <small>("svn":http://seansantry.com/svn/radiant/extensions/blogtags/trunk)</small></dt>
+<dt>Blog Tags <small>("github":http://github.com/santry/blog_tags)</small></dt>
 <dd>Provides useful tags for blogs, like getting the next and previous articles or showing the post time in words (eg, "Posted by Sean 2 days ago")</dt>
 
 <dt>Code <small>("Github":http://github.com/alno/radiant-code-extension/tree/master)</small></dt>
@@ -113,7 +113,7 @@ promotion to Production.  Requires radiant edge as of rel. 0.6.9</dd>
 <dt>Edit Pages <small>("mercurial":http://mat.cc/dev/index.cgi/page_edit_dates/)</small></dt>
 <dd>Allows to edit the published date of a page.</dd>
 
-<dt>Enkoder Tags <small>("svn":http://seansantry.com/svn/radiant/extensions/enkodertags/trunk, "git":http://github.com/santry/enkodertags/tree/master)</small></dt>
+<dt>Enkoder Tags <small>("github":http://github.com/santry/enkoder_tags)</small></dt>
 <dd>Provides tags for enkoding email addresses (or arbitrary content) using "Dan Benjamin's Enkoder":http://hivelogic.com/enkoder to block spam harvesters</dd>
 
 <dt>Fast Snippet<small>("git":http://github.com/AndrewO/fast_snippet/tree/master)</small></dt>
@@ -125,7 +125,7 @@ promotion to Production.  Requires radiant edge as of rel. 0.6.9</dd>
 <dt>File Based Layout <small>("svn":http://svn.casperfabricius.com/extensions/file_based_layout/)</small></dt>
 <dd>Allows pages served by Radiant to share a standard file-based Rails layout with Rails-generated pages</dd>
 
-<dt>Flickr Tags <small>("svn":http://seansantry.com/svn/radiant/extensions/flickrtags/trunk)</small></dt>
+<dt>Flickr Tags <small>("github":http://github.com/santry/flickr_tags)</small></dt>
 <dd>Provides a tag for embedding a Flickr slideshow like the one in "my portfolio":http://seansantry.com/portfolio.</dd>
 
 <dt>Gallery <small>("home":http://gravityblast.com/projects/radiant-gallery/, "git":http://github.com/pilu/radiant-gallery/tree/master)</small></dt>
