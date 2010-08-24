@@ -54,6 +54,6 @@ This may prompt you to enter your system administrator password.
 
 h2(#radiant_project). Creating a New Project
 
-Once you have the Radiant gem installed you can create a new project with the `radiant` command (which is similar to the `rails` command, but Radiant specific). Run the following command for details:
+Once you have the Radiant gem installed you can create a new project with the `radiant` command (which is similar to the `rails` command, but Radiant specific). Run the command with the `--help` flag for details:
 
 <pre><code>radiant --help</code></pre>
