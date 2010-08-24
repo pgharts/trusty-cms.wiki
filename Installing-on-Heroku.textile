@@ -13,3 +13,13 @@ If you're running on Radiant 0.8.0 or newer the advice on in the Heroku article 
   :metastore => "radiant:tmp/cache/meta"</code></pre>
 
 Additionally if you're running 0.8.0 or newer you can omit RSpec from your @.gems@ manifest file.
+
+Also if you want the page cache to be cleared on page save (or ever really) you'll also need to hack on @RADIANT_ROOT/lib/radiant/cache.rb@ search for the lines:
+
+<pre><code>def initialize(root="#{Rails.root}/cache/entity")
+def initialize(root="#{Rails.root}/cache/meta")</code></pre>
+
+and change them to:
+
+<pre><code>def initialize(root="#{Rails.root}/tmp/cache/entity")
+def initialize(root="#{Rails.root}/tmp/cache/meta")</code></pre>
