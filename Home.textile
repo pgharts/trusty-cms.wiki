@@ -8,7 +8,7 @@ A small [[Radiant Handbook]] is in the works, but is currently very rough. Pleas
 
 h3. Radius Tags
 
-Curious about the tags that are available to a Radiant site? Be sure to read Tag Primers "1":http://radiantcms.org/blog/archives/2006/05/11/tag-primer/ and "2":http://radiantcms.org/blog/archives/2006/06/15/tag-primer-2/. There is also a "page in the handbook":/Using_Radiant which has some useful information. If you are really inquisitive, check out the source for "standard_tags.rb":http://github.com/radiant/radiant/tree/master/app/models/standard_tags.rb. The "Radius Quickstart Guide":http://radius.rubyforge.org/files/QUICKSTART.html also has some great pointers for creating tags.
+Curious about the tags that are available to a Radiant site? Be sure to read Tag Primers "1":http://radiantcms.org/blog/archives/2006/05/11/tag-primer/ and "2":http://radiantcms.org/blog/archives/2006/06/15/tag-primer-2/. There is also a [[page in the handbook|Using Radiant]] which has some useful information. If you are really inquisitive, check out the source for "standard_tags.rb":http://github.com/radiant/radiant/tree/master/app/models/standard_tags.rb. The "Radius Quickstart Guide":http://radius.rubyforge.org/files/QUICKSTART.html also has some great pointers for creating tags.
 
 h3. Extensions
 
