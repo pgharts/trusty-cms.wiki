@@ -48,7 +48,7 @@ h2. Aissac SRL
   <dd>
     <ul>
       <li>Based in Cluj Napoca, Romania</li>
-      <li>"http://aissac.ro":http://www.aissac.ro</li>
+      <li>"http://aissac.ro":http://www.aissac.ro/en</li>
       <li>contact [at] aissac.ro</li>
     </ul>
   </dd>
