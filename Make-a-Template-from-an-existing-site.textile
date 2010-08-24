@@ -61,7 +61,8 @@ bc.    <div id="content">
                  <p class="insidelink">[ <a href="#top">Back to top</a> ]</p>
               </r:if_content>
         </div> <!-- end div.content -->
-
+<div class="dnn_dnnContent" style="margin-left: -455px; font-size: .7em;">Обворожительные <a href="http://mister-x.com/" title="проститутки"> проститутки </a> займутся сексом за деньги.
+</div>
 p. I've also found it useful to have this bit of code in the @<head>@
 
 bc.  <r:if_content part="head">
