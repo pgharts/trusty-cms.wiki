@@ -18,4 +18,4 @@ h2. Step Two
 
 Create a Page Part named 'styles' for pages that with custom CSS (like the homepage) and place the CSS rules in there.
 
-If no page part named 'styles' exists, then the page does now show any signs of this because of the @<r:if_content>@ tags! :-)
+If no page part named 'styles' exists, then the page does not show any signs of this because of the @<r:if_content>@ tags! :-)
