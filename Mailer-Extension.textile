@@ -56,7 +56,7 @@ from_field: email
 recipients:
   - you@example.com</code></pre>
 
-An interesting thing to note here is the @from_field: email@ line which gets the user entered email address.  If the user enters an invalid email address your email will not send.  So, if you are going to use user-entered email data for your email's From address, you should take steps to ensure the entered address is valid (see "A Better Form":#a-better-form below)
+An interesting thing to note here is the @from_field: email@ line which gets the user entered email address.  If the user enters an invalid email address your email will not send.  So, if you are going to use user-entered email data for your email's From address, you should take steps to ensure the entered address is valid (see "A Better Form":#a-better-form below).
 
 And the actual mailer:
 
