@@ -1,6 +1,6 @@
 This article assumes that you know the basics of Radiant extensions, and have created an extension of your own. See [[Adding Custom Radius Tags]] for an introduction to extensions.
 
-While you could choose to simply modify Radiant files directly when you need to change the behavior of Radiant, this is generally considered a Bad Thing, as it would make it hard to upgrade your website to a newer version of Radiant. This article explains how extend and and override the default Radiant behavior by placing your modifications in an extension.
+While you could choose to simply modify Radiant files directly when you need to change the behavior of Radiant, this is generally considered a Bad Thing, as it would make it hard to upgrade your website to a newer version of Radiant. This article explains how to extend and override the default Radiant behavior by placing your modifications in an extension.
 
 h2. Adding behavior
 
