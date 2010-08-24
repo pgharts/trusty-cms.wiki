@@ -174,11 +174,15 @@ The @first_name@, @last_name@ and @rank@ tags are easy to add, since they merely
   end
 
   ...
-end</code></pre>
+end
+
+</code></pre>
 
 For sponsors, it's a bit more complicated. Our @<r:player:sponsors>@ tag should load sponsors from the YAML page part, the @<r:player:sponsors:each>@ should iterate through all sponsors of the player, and finally we need tags to output name, logo and homepage link of the sponsor:
 
-<pre><code>class PlayerPage < Page
+<pre><code>
+
+class PlayerPage < Page
   ...
 
   desc %{
@@ -193,11 +197,15 @@ For sponsors, it's a bit more complicated. Our @<r:player:sponsors>@ tag should 
   desc %{
     Cycles through each sponsor of the player
 
+
+
     *Usage:*
-    <pre><code><r:player:sponsors:each>
+#open pre & code tag here to make it fit nicely into radiant tag doc system ...
+<r:player:sponsors:each>
      <r:link><r:image /></r:link>
     </r:player:sponsors:each>
-    </code></pre>
+#close pre code tag here
+
   }
   tag 'player:sponsors:each' do |tag|
     result = []
@@ -231,6 +239,8 @@ For sponsors, it's a bit more complicated. Our @<r:player:sponsors>@ tag should 
   end
 
   ...
-end</code></pre>
+end
+
+</code></pre>
 
 That's it! Our @PlayerPage@ is done.
