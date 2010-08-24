@@ -3,7 +3,7 @@ This describes how to take an existing "site" and convert it to a Radiant Templa
 # Find a "free" [1] example web site you want to use. You may want to alter the graphics or colour scheme. I recommend that you go to Andreas Viklund's site http://andreasviklund.com/ and download a *free* template.  Get a zip file and unpack it.
 # Put ..
 #* The HTML in a named template
-#* The CSS in @public/stylesheet@ [2]
+#* The CSS in @/public/stylesheet@ [2][3]
 #* The images in @/public/images@
 # Go to the template.
 #* Go the @<head>@ section
@@ -72,3 +72,5 @@ bc.  <r:if_content part="head">
 fn1.  "Free" as in released into the public domain, Creative Commons or other licencing
 
 fn2.  Another option is to create a Layout Template with @text/css@ as content type - let's call it StyleSheet. Then create a page with this newly created layout, give it a good mal - e.g. "styles" -  and paste all your CSS content inside this page. Alter the links in your main layout to correctly map to the url you've given the newly created stylesheet page. It's a bit slower than the filesystem access but you now easily can edit your styles inside the radiant admin interface without poking around in files.
+
+fn3.A further option is to make use of the SnS extention
