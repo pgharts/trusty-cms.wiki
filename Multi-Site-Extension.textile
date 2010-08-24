@@ -2,6 +2,8 @@ h2. Why use the multi-site extension?
 
 Radiant is a no-fluff CMS built with Rails. Typically, an instance of Radiant is used to build a single website. Being a Rails application, the resources required to run Radiant are fairly hefty, when compared to PHP for example. The multi-site extension allows you to run more than one site from a single instance of Radiant. This allows you to get more mileage from your server.
 
+Using a single instance of Radiant with the multi-site extension also allows you to share users, snippets and layouts between multiple related sites.
+
 h2. Installation
 
 The multi-site extension can be obtained from "github":http://github.com/radiant/radiant-multi-site-extension/tree/master
