@@ -15,8 +15,8 @@ h2(#manual). Manual uninstallation
 If you used the manual installation method you'll need to use an equally manually uninstallation method.
 
 <pre><code>cd /path/to/radiant
-rake radiant:extensions:extension_name:migrate VERSION=0
-rm -r vendor/extensions/extension_name</code></pre>
+rake radiant:extensions:help:migrate VERSION=0
+rm -r vendor/extensions/help</code></pre>
 
 Then restart your application server.
 
