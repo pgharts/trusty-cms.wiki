@@ -201,7 +201,7 @@ h2. Digital Pulp, Inc.
   </dd>
 </dl>
 
-h2. Gorilla
+h2. Benny Degezelle
 
 <dl>
   <dt>Company Info</dt>
@@ -211,11 +211,11 @@ h2. Gorilla
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
-      <li>"lijsterbes.be":http://lijsterbes.be</li>
-      <li>"seniorenmatras.be":http://seniorenmatras.be</li>
-      <li>"indewulf.be":http://indewulf.be</li>
-      <li>"vcca.be":http://vcca.be</li>
-      <li>...</li>
+      <li>"belmodo.tv":http://belmodo.tv</li>
+      <li>"Crealab":http://crealab.be/</li>
+      <li>"Xaop":http://xaop.com/</li>
+      <li>"Openminds":http://www.openminds.be</li>
+      <li>... and "many more":http://www.gorilla-webdesign.be/portfolio</li>
     </ul>
   </dd>
 </dl>
@@ -340,204 +340,4 @@ h2. PeRo ICT Solutions
 <dl>
   <dt>Company Info</dt>
   <dd>Peter Berkenbosch</dd> 
-  <dd>email:peter [at] pero-ict.nl</dd> 
-  <dd>web: "www.pero-ict.nl":http://www.pero-ict.nl</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"www.ffinfo.nl":http://www.ffinfo.nl</li>
-      <li>"www.gevel-restauratie.nl":http://www.gevel-restauratie.nl</li>
-    </ul>
-  </dd>
-</dl>
-
-
-h2. Prime Motif, Inc.
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"prime-motif.com":http://prime-motif.com</dd>
-  <dd>Sean Cribbs, President</dd>
-  <dd>seancribbs AT gmail DOT com</dd>
-
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"radiantmachine.com":http://radiantmachine.com</li>
-      <li>"blog.railsmachine.com":http://blog.railsmachine.com</li>
-      <li>"con-way.com":http://con-way.com</li>
-      <li>"diopa.org":http://diopa.org (with "Spurr'd":http://spurrd.com)</li>
-      <li>"myschoolbinder.com":http://myschoolbinder.com (with "Spurr'd":http://spurrd.com)</li>
-      <li>"redken.com":http://redken.com (with "Digital Pulp":http://digitalpulp.com)</li>
-      <li>"seancribbs.com":http://seancribbs.com</li>
-    </ul>
-  </dd>
-</dl>
-
-h2. Ptomato
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://ptomato.net/":http://ptomato.net</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://avlux.net">AVLUX</a> <em> Converted from PHP for AVLUX</em></li>
-      <li><a href="http://avanim.org">AVANIM</a> <em> Converted and combined from 3 blogs running Wordpress, Typo and Geeklog for AVLUX</em></li>
-    </ul>
-  </dd>
-</dl>
-
-h2. Neev Technologies
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.neevtech.com/":http://www.neevtech.com/</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"http://www.neevtech.com/":http://www.neevtech.com/</li>
-    </ul>
-  </dd>
-</dl>
-
-h2. Saturn Flyer
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://saturnflyer.com":http://saturnflyer.com</dd>
-  
-  <dt>Radiant Sites</dt>
-  <dd>
-
-    <ul>
-      <li><a href="http://ignitesocialmedia.com">ignitesocialmedia.com</a></li>
-      <li><a href="http://xenithbankinorg.com">xenithbankinorg.com</a></li>
-      <li><a href="http://practicegreenhealth.org">practicegreenhealth.org</a></li>
-      <li><a href="http://hareshobby.com">hareshobby.com</a></li>
-      <li><a href="http://brightyellowjacket.com">brightyellowjacket.com</a></li>
-    </ul>
-
-  </dd>
-</dl>
-
-h2. Scullytown
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://scullytown.com":http://scullytown.com</dd>
-  <dd>National Identity and Interactive Design Firm based in Asheville, NC</dd>
-  
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://birdsonggregory.com/">Birdsong Gregory</a></li>
-      <li><a href="http://brewgrassfestival.com">Brewgrass Festival</a></li>
-      <li><a href="http://footsolutions.com/">Foot Solutions</a></li>
-      <li><a href="http://buildgreenstone.com/">Greenstone Builders</a></li>
-      <li><a href="http://www.hatchasheville.org/">HATCHfest Asheville</a></li>
-      <li><a href="http://redfishadvisors.com/">Redfish Advisors</a></li>
-    </ul>
-
-  </dd>
-</dl>
-
-h2. Screen Concept
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.screenconcept.ch":http://www.screenconcept.ch</dd>
-  <dd>Wir machen Unternehmen und Marken intuitiv erlebbar.</dd>
-  <dd>info AT screenconcept DOT ch</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-     <li>"http://www.echt-vonrotz.ch":www.echt-vonrotz.ch</li>
-     <li>"http://www.mbbarter.ch":www.mbbarter.ch</li>
-     <li>"http://www.vorstadt14.ch":http://www.vorstadt14.ch</li>
-     <li>"http://www.schnellmann-group.ch":www.schnellmann-group.ch</li>
-     <li>"http://www.screenconcept.ch":http://www.screenconcept.ch</li>
-   </ul>
-  </dd>
-</dl>
-
-h2. Simplificator GmbH
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>
-    "http://simplificator.com/":http://simplificator.com
-  </dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://nicolepont.ch/">nicolepont.ch</a></li>
-      <li><a href="http://miamarfurt.com/">miamarfurt.com</a></li>
-      <li><a href="http://simplificator.com/"> simplificator.com</a></li>
-    </ul>
-  </dd>
-</dl>
-
-h2. Sofa Design
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.sofa-design.net/":http://www.sofa-design.net/</dd>
-</dl>
-
-
-h2. Steven Southard
-
-<dl>
-  <dt>About</dt>
-  <dd>Steven is an American-based Developer/Designer that provides turnkey services from planning to design, development to deployment.</dd>
-  <dd> "http://www.stevensouthard.com/":http://www.stevensouthard.com</dd>
-  
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://www.promiseacresarena.com/">promiseacresarena.com</a></li>
-      <li><a href="http://www.daddyhinkles.com/">daddyhinkles.com</a></li>
-      <li><a href="http://www.hennyspoodles.com/">hennyspoodles.com</a></li>
-      <li><a href="http://www.stevensouthard.com/">stevensouthard.com</a></li>
-    </ul>
-  </dd>
-</dl>
-
-
-h2. supergloo, inc
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>
-    "http://www.supergloo.com/":http://www.supergloo.com
-  </dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://www.servicecycle.com/">servicecycle.com</a></li>
-      <li><a href="http://www.leupold.com/">leupold.com</a> Design Swanson Russell</li>
-      <li><a href="http://www.processdisplays.com/">processdisplays.com</a> Design Kantor Group</li>
-      <li><a href="http://browse.domainegallery.com/">domainegallery.com</a> Design Kantor Group</li>
-    </ul>
-  </dd>
-</dl>
-
-
-
-
-h2. Voltaic Commerce
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.voltaiccommerce.com/":http://www.voltaiccommerce.com/</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"http://www.pricerealtycorp.com/":http://www.pricerealtycorp.com/</li>
-      <li>"http://www.kinetictech.net/":http://www.kinetictech.net/</li>
-      <li>"http://www.conquerha.com/":http://www.conquerha.com/</li>
-      <li>"http://www.voltaicsolar.com/":http://www.voltaicsolar.com/</li>
-    </ul>
-  </dd>
-</dl>
+  <d
