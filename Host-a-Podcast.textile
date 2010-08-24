@@ -67,3 +67,12 @@ The last part is to create the podcast feed.  As you may know podcast feeds are 
 </rss></code></pre>
 
 The main thing to notice is how the parts of each episode page are pulled into the proper place in the feed.
+
+
+h2. podcast extension
+
+... or you can install the "podcast extension":https://github.com/spanner/radiant-podcast-extension and just do this:
+
+<pre><code><r:podcast from="children" /></code></pre>
+
+It requires "paperclipped":https://github.com/kbingman/paperclipped/tree and a recent RSS library.
