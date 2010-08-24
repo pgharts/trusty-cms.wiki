@@ -485,6 +485,26 @@ h2. Sofa Design
   <dd>"http://www.sofa-design.net/":http://www.sofa-design.net/</dd>
 </dl>
 
+
+h2. Steven Southard
+
+<dl>
+  <dt>About</dt>
+  <dd>Steven is an American-based Developer/Designer that provides turn-key services from planning to design, development to deployment.</dd>
+  <dd> "http://www.stevensouthard.com/":http://www.stevensouthard.com</dd>
+  
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li><a href="http://www.promiseacresarena.com/">promiseacresarena.com</a></li>
+      <li><a href="http://www.daddyhinkles.com/">daddyhinkles.com</a></li>
+      <li><a href="http://www.hennyspoodles.com/">hennyspoodles.com</a></li>
+      <li><a href="http://www.stevensouthard.com/">stevensouthard.com</a></li>
+    </ul>
+  </dd>
+</dl>
+
+
 h2. supergloo, inc
 
 <dl>
@@ -503,22 +523,6 @@ h2. supergloo, inc
   </dd>
 </dl>
 
-h2. Steven Southard
-
-<dl>
-  <dt>About</dt>
-  <dd>Steven is an American-based Developer/Designer that provides turn-key services from planning to design, development to deployment.</dd>
-  <dd> "http://www.stevensouthard.com/":http://www.stevensouthard.com</dd>
-  
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://www.daddyhinkles.com/">daddyhinkles.com</a></li>
-      <li><a href="http://www.hennyspoodles.com/">hennyspoodles.com</a></li>
-      <li><a href="http://www.stevensouthard.com/">stevensouthard.com</a></li>
-    </ul>
-  </dd>
-</dl>
 
 
 
