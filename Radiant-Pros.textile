@@ -1,23 +1,40 @@
 Professionals and companies specializing in Radiant construction and implementation. 
 
-h2. AgileStyle Inc.
+h2. Dilek Internet Technologies
 
 <dl>
   <dt>Company Info</dt>
   <dd>
-    Based out of Edmonton, Canada.<br />
-    "http://www.agilestyle.com":http://www.agilestyle.com
-  </dd>
+    Based out of Adana, TURKEY.<br />
+    "http://www.dilek.com":http://www.dilek.com  </dd>
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
-      <li><a href="http://www.aspb.ab.ca">http://www.aspb.ab.ca</a></li>
-      <li><a href="http://www.canadianaerialapplicators.com/">http://www.canadianaerialapplicators.com</a></li>
-      <li><a href="http://www.delcasa.ca">http://www.delcasa.ca</a></li>
+      <li><a href="http://www.dilek.com">http://www.dilek.com</a></li>
+      <li><a href="http://www.anavarza.com/">http://www.anavarza.com</a></li>
+      <li><a href="http://www.serasyazilim.com">http://www.serasyazilim.com</a></li>
+      <li><a href="http://www.cinsiyet.gen.tr">http://www.cinsiyet.gen.tr</a></li>
+      <li><a href="http://www.seyhanrotary.org">http://www.seyhanrotary.org</a></li>
     </ul>
   </dd>
 </dl>
 
+<dl>
+  <dt>Company Info</dt>
+  <dd> Based out of Adana, TURKEY.<br />
+    &quot;http://www.dilek.com&quot;:http://www.dilek.com </dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li><a href="http://www.dilek.com">http://www.dilek.com</a></li>
+      <li><a href="http://www.anavarza.com/">http://www.anavarza.com</a></li>
+      <li><a href="http://www.serasyazilim.com">http://www.serasyazilim.com</a></li>
+      <li><a href="http://www.cinsiyet.gen.tr">http://www.cinsiyet.gen.tr</a></li>
+      <li><a href="http://www.seyhanrotary.org">http://www.seyhanrotary.org</a></li>
+    </ul>
+  </dd>
+</dl>
+<p>&nbsp;</p>
 h2. ahorn gmbh – agentur für gestaltung und medienproduktion
 
 <dl>
@@ -627,4 +644,3 @@ h2. Kadroit Software Corporation
     <dt>About</dt>
   <dd>Kadroit is a Canadian based company that provides Radiant CMS, Ruby on Rails, Web 2.0 Design, Social Network, Community Portal Development and eCommerce Application Development expertise.</dd>
 </dl>
-
