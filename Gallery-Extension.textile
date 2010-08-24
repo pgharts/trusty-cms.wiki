@@ -1,4 +1,4 @@
-Check the "Gallery GitHub":http://github.com/hairballopolis/radiant-gallery page for the most up-to-date information concerning the Gallery extension.
+Check the "Gallery GitHub":http://github.com/hairballopolis/radiant-gallery page for the most up-to-date information concerning the Gallery extension. "There are more wiki pages for the gallery on the Gallery Github Wiki":http://wiki.github.com/hairballopolis/radiant-gallery/
 
 h2. Installation
 
