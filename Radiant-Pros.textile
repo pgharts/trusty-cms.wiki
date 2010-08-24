@@ -655,3 +655,18 @@ h2. Kadroit Software Corporation
     <dt>About</dt>
   <dd>Kadroit is a Canadian based company that provides Radiant CMS, Ruby on Rails, Web 2.0 Design, Social Network, Community Portal Development and eCommerce Application Development expertise.</dd>
 </dl>
+
+
+h2. Dmitry Belitsky
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://belitsky.info":http://belitsky.info</dd>
+  <dt>Radiant Sites</dt>
+<dd>
+<ul>
+      <li>"http://brownsbay.school.nz/":http://brownsbay.school.nz/</li>
+      <li>"http://waynemarshall.com/":http://waynemarshall.com/</li>
+</ul>
+</dd>
+</dl>
