@@ -115,9 +115,7 @@ If *rake production db:bootstrap* results in the error...
 <pre><code>rake aborted!
 RubyGem version error: rack(0.3.0 not ~> 1.0.1)</code></pre>
 
-... you may need to install the latest version of rack in your gems. To do so execute this line:
-
-<pre><code>gem install rack</code></pre>
+*TODO* need a solution to this written up in detail
 
 Create your initial user and choose an a template.
 
