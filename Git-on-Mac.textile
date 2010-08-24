@@ -1,0 +1,24 @@
+h2. Macports
+
+  sudo port install git-core
+
+For information on installing Macports refer to "their documentation":http://www.macports.org/install.php.
+
+h2. Double click installer package
+
+# "Download the latest version":git
+# Double click the downloaded @.dmg@ file
+# Double click the @.pkg@ file
+# Follow the instructions from the installer
+# Ensure everything succeeded
+## Open the Terminal application from Applications / Utilities
+## Run: @git --version@
+
+If you don't see something like @git version 1.6.2@ something went wrong, most likely you don't have the install directory in your @PATH@. To find out if this is the case run:
+
+  export PATH="/usr/local/git/bin:$PATH"
+  git --version
+
+If you now see a version number as expected your shell's @PATH@ is the problem. Run @echo $SHELL@ and then refer to Google for the details of your shell (for example "add path bash").
+
+[git]http://code.google.com/p/git-osx-installer/downloads/list?can=3&q=&sort=-uploaded&colspec=Filename+Summary+Uploaded+Size+DownloadCount
