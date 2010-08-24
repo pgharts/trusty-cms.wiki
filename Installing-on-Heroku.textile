@@ -39,6 +39,7 @@ Now you're ready to prepare your application for deployment to Heroku. Start by 
 <pre><code>rails
 rdiscount
 RedCloth
+will_paginate --version '~> 2.3.11'
 </code></pre>
 
 Then commit your @.gems@ file to your repository by running:
