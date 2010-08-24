@@ -15,12 +15,10 @@ In your @config/environment.rb@ you can add details to the @config.after_initial
 
 <pre><code>config.after_initialize do
   ...
-  if ActiveRecord::Base.connection.tables.include?('config') #Without this, you won't be able to bootstrap a clean instance
     Radiant::Config['admin.title'] = "Your Client's Name" if Radiant::Config['admin.title'] =~ /Radiant CMS/
     Radiant::Config['admin.subtitle'] = 'Service with a smile!' if Radiant::Config['admin.subtitle'] =~ /Publishing for Small Teams/
     Radiant::Config['defaults.page.parts'] = 'body' if Radiant::Config['defaults.page.parts'] =~ /body, extended/
     Radiant::Config['defaults.page.status'] = 'published' if Radiant::Config['defaults.page.status'] =~ /draft/
-  end
   ...
 end</code></pre>
 
