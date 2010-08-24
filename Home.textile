@@ -119,6 +119,7 @@ h2(#howto). How Tos
 * [[Change a Page's Publication Date]]
 * [[Create an Atom Feed]]
 * [[Create a RSS Feed]]
+* [[Make a Template from an existing site]]
 * [[Migrating from Mephisto]]
 * [[Migrating from SQLite to MySQL]]
 * [[Setup a MySQL Database]]
