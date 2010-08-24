@@ -7,6 +7,11 @@ Add git hub as a gem source (if you have not already). Then install the will pag
 <pre><code>sudo gem sources -a http://gems.github.com
 sudo gem install mislav-will_paginate</code></pre>
 
+For Site5 (and possibly other shared hosting):
+Navigate to vendor/plugins
+<pre><code>git clone git://github.com/mislav/will_paginate.git</code></pre>
+*Other ways to install will-paginate may cause 500 errors when clicking the "Comments" tab.
+
 h2. Install the Comments Extension
 
 <pre><code>./script/extension install comments</code></pre>
