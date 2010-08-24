@@ -2,4 +2,4 @@ If you create a directory called @sass@ inside your Radiant project's @public/st
 
 <pre><code><link rel='stylesheet' href='/stylesheets/main.css'></code></pre>
 
-Note *you _don't_ need the Haml gem installed, Radiant bundles it's own version*.
+Note *you _do not_ need the Haml gem installed, Radiant bundles it's own version*.
