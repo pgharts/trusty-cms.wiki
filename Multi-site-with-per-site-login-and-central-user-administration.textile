@@ -4,6 +4,12 @@ The purpose of this page is to document the setup of radiant with multisite and 
 
 <h1>Installation</h1>
 <ul>
+<code>
+% rake radiant:freeze:edge
+% rake radiant:update
+% rake db:migrate
+</code>
+
 <li>Install a regular Radiant version 9.x latest version.<li>
 <li>Install multi_site extension|</li>
 </ul>
