@@ -77,7 +77,7 @@ Lets write a spec that will outline what we are trying to do.  We have defined a
 
 Create a new directory at @spec/lib@ of your extension, and then create a new file in that directory named @custom_tags_spec.rb@.  Here is what the content should look like.
 
-<pre><code>require File.dirname(__FILE__) + '/../spec_helper'
+<pre><code>require File.dirname(__FILE__) + '/spec_helper'
 
 describe 'CustomTags' do
   dataset :pages
