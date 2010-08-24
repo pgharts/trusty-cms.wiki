@@ -1,10 +1,16 @@
-h2. Macports
+Having Git installed on your system will make it simpler to install and manage Radiant extensions.
+
+h2. Using Macports
+
+If you have Macports installed, you can use it to install Git using the Terminal.
 
 <pre><code>sudo port install git-core</code></pre>
 
 For information on installing Macports refer to "their documentation":http://www.macports.org/install.php.
 
-h2. Double click installer package
+h2. Using the Finder
+
+You can download Git as a .pkg file to install using Mac OS X's Installer.
 
 # "Download the latest version":git
 # Double click the downloaded @.dmg@ file
