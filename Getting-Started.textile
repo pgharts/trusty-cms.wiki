@@ -1,9 +1,3 @@
-As you can see the Radiant administrative interface is a familiar tabbed interface, where each tab reveals a subset of functionality, by default you land on the [[Pages]] tab after successfully logging in.
-
-!{max-width:667px}http://img.skitch.com/20090410-ek3asqrfhpu9wfdauwdcq8dw55.png!
-
-Any [[extensions|What are Extensions?]] you [[install|Installing Extensions]] may add new tabs to the admin interface that contain the functionality specific to that extension. To see what extensions you have installed click the *Extensions* link at the top of the screen. Radiant comes with the *Archive*, *Markdown* and *Textile* extensions by default.
-
 h2. Getting Ready
 
 If you don't want use your Radiant project to follow along with or haven't yet installed Radiant feel free to use the "live demo site":demo. The "*Username*" is "*admin*" and the "*Password*" is "*radiant*"; and don’t worry about breaking anything the entire demo site is reset to a pristine state on the hour. The demo site currently has the [[Roasters template]] installed instead of the "Empty" template that we'll use here, but you should be able to just delete or modify anything in your way.
@@ -12,7 +6,15 @@ If you don't want use your Radiant project to follow along with or haven't yet i
 
 If you would prefer to install your own copy of Radiant to follow along there are "installation instructions":install for a variety of systems. The "Empty" template is recommended for this article; afterwards a deeper understanding can be had by investigating the "Styled Blog" and "Roasters" templates. Not to mention existing implementations of common features; news feed, blog archive, Google Map and Disqus comments to name a few.
 
-[install]http://wiki.github.com/radiant/radiant/home-edit#install
+[install]http://wiki.github.com/radiant/radiant#install
+
+h2. The Admin UI at a glance
+
+As you can see the Radiant administrative interface is a familiar tabbed interface, where each tab reveals a subset of functionality, by default you land on the [[Pages]] tab after successfully logging in.
+
+!{max-width:667px}http://img.skitch.com/20090410-ek3asqrfhpu9wfdauwdcq8dw55.png!
+
+Any [[extensions|What are Extensions?]] you [[install|Installing Extensions]] may add new tabs to the admin interface that contain the functionality specific to that extension. To see what extensions you have installed click the *Extensions* link at the top of the screen. Radiant comes with the *Archive*, *Markdown* and *Textile* extensions by default.
 
 h2. Your First Page
 
