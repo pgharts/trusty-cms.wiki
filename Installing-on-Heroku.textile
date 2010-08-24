@@ -2,15 +2,17 @@ The Heroku blog has an "article":a covering the few simple steps it takes to get
 
 [a]http://blog.heroku.com/archives/2009/3/26/radiant_cms_in_5_minutes_or_less/
 
-For Radiant 0.8.1 or newer, you can ignore the advice in the Heroku article about putting your cache into @tmp@. As of 234a33c7592e536431625bcc0e82d939d8fb83cb, the default cache location *is* in @tmp@.
+h2. Radiant 0.8.1
 
-For Radiant 0.8.0 or newer, you can omit RSpec from your @.gems@ manifest file.
+You can omit RSpec from your @.gems@ manifest file.
 
-**Note:** If you use the Markdown or SmartyPants text filters you might also want to consider adding RDiscount to your @.gems@ manifest file. RDiscount is considerably faster and less error prone than BlueCloth.
+The advice in the Heroku article about putting your cache into @tmp@ no longer applies: as of 234a33c7592e536431625bcc0e82d939d8fb83cb, the default cache location *is* in @tmp@.
 
-@rdiscount --version '>= 1.3.5'@
+h2. Radiant 0.8.0
 
-If you're running on Radiant 0.8.0 or newer the advice on in the Heroku article about putting your cache into @tmp@ doesn't work exactly the same. Instead edit your @environment.rb@ file like:
+You can omit RSpec from your @.gems@ manifest file.
+
+The advice in the Heroku article about putting your cache into @tmp@ doesn't work exactly the same. Instead edit your @environment.rb@ file like:
 
 <pre><code>config.middleware.use ::Radiant::Cache,
   :entitystore => "radiant:tmp/cache/entity",
@@ -25,3 +27,9 @@ and change them to:
 
 <pre><code>def initialize(root="#{Rails.root}/tmp/cache/entity")
 def initialize(root="#{Rails.root}/tmp/cache/meta")</code></pre>
+
+h2. RDiscount
+
+**Note:** If you use the Markdown or SmartyPants text filters you might also want to consider adding RDiscount to your @.gems@ manifest file. RDiscount is considerably faster and less error prone than BlueCloth.
+
+@rdiscount --version '>= 1.3.5'@
