@@ -1,0 +1,5 @@
+h3. Company Info
+
+Versio2 is an award winning digital agency that combines branding and agile development to create websites, campaign mini-sites and web applications. 
+
+*homepage:* http://www.versio2.com
