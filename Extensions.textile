@@ -1,5 +1,3 @@
-h2. What are extensions?
-
 Part of what makes Radiant great is that it fulfills the need for most content-management scenarios with pages, layouts and snippets. It's flexible and puts minimal restriction on the structure of the output. It reaches the 80% window. However there are those cases in the missing 20% where you might have other needs, for example:
 
 * Integration with some back-end data service
