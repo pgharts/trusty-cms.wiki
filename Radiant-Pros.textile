@@ -233,6 +233,24 @@ h2. Dilek Internet Technologies
   </dd>
 </dl>
 
+h2. Drew Neil
+
+<dl>
+  <dt>Company Info</dt>
+  <dd><a href="http://drewneil.com">DrewNeil.com</a></dd>
+
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li><a href="http://westportbookfestival.org/">West Port Book Festival</a></li>
+      <li><a href="http://vimcasts.org">Vimcasts.org</a></li>
+      <li><a href="http://hannahadcock.co.uk">HannahAdcock.co.uk</a></li>
+      <li><a href="http://lillymayfarling.co.uk">lillymayfarling.co.uk</a></li>
+      <li><a href="http://drewneil.com">DrewNeil.com</a></li>
+    </ul>
+  </dd>
+</dl>
+
 h2. Elevator Up
 
 <dl>
