@@ -62,10 +62,8 @@ In order to correctly load extensions, Radiant needs that the extension's direct
 
 The matching rule is the standard Rails camelcase <-> snakecase rule. For example, for an extension called "Foo" the extension directory name must be named "foo".  And for an extension named "FooBar", the directory name must be "foo_bar".  If you fail to follow this convention, Radiant will fail to load the extension and the application won't start. You'll get an error when migrating the database like:
 
-<pre><code>
-Could not load extension from file: some_extension.
-#<NameError: uninitialized constant SomeExtension>
-</code></pre>
+<pre><code>Could not load extension from file: some_extension.
+#<NameError: uninitialized constant SomeExtension></code></pre>
 
 How to know an extension's real name?  For that look inside the extension directory for a file whose name ends in "_extension.rb".  That's the extension's main load file.  The extension's real name is the name before that ending.  In the previous examples, that file would be called "foo_extension.rb" and "foo_bar_extension.rb" respectively.
 
