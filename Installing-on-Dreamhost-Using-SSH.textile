@@ -112,7 +112,7 @@ rake production db:bootstrap</code></pre>
 
 Create your initial user and choose an a template.
 
-h2. Appease some incorrect assumptions in the  Dreamhost passenger installation
+h2. Fix problem with Dreamhost Passenger config
 
 In */dh/passenger/lib/passenger/railz/application_spawner.rb* line 265, it checks for the existence of *app/controllers/application_controller.rb*. If it doesn't find this, passenger attempts to require *application.rb*. Because Radiant's directory structure is different, *app/controllers/application_controller.rb* does not exist, which causes a non-existent file to be required. This causes a 500 error. To fake out passenger and make it work, do the following in your radiant root directory:
 
