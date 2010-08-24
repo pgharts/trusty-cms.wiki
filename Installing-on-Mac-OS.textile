@@ -43,7 +43,7 @@ When you save the file you may be prompted to enter an administrator password. I
 
 Use command+v (as in other applications) to paste in the configuration lines, then press control+o to save the file and control+x to exit.
 
-Now you need to install the Passenger preference pane. "Download the latest version from the developers site":ppp and install it as you any preference pane; namely by double clicking the downloaded file and double clicking the preference pane icon.
+Now you need to install the Passenger preference pane. "Download the latest version from the developers site":ppp and install it as you would any preference pane; namely by double clicking the downloaded file and double clicking the preference pane icon.
 
 Your Preferences window should open up if installation was successful. You can leave this window open for now, we'll need it again when we try to start Radiant.
 
