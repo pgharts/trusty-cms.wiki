@@ -1,3 +1,5 @@
+h1. Radiant Development Site
+
 h2. Reporting Bugs or Requesting Features
 
 The best way to report a bug or request a feature is to write the fix or enhancement and then send a "pull request":http://github.com/guides/pull-requests.  If you're not that familiar with git or the Radiant codebase, you can also "file a ticket":http://radiant.lighthouseapp.com.
