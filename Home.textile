@@ -79,6 +79,7 @@ h2(#extensions). Extensions
 ** [[Comments Extension]] - comments for your blog
 ** [[Copy Move Extension]] - copy and move pages between parents
 ** [[Gallery Extension]]
+** [[CyImage Extension]] - automatic resizing of images using ImageMagick directly on Radiant pages
 ** [[Language Redirect Extension]] - redirect visitors based on language
 ** [[Mailer Extension]] - great for "Contact Us" style mail forms
 ** [[MailTo Extension]] 
