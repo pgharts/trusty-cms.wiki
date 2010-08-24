@@ -12,7 +12,12 @@ First install the necessary Rubygems and perform the basic Radiant setup:
 radiant -d sqlite3 heroku_radiant
 cd heroku_radiant
 git clone git://github.com/radiant/radiant.git vendor/radiant
-rm -rf vendor/radiant/.git*
+cd vendor/radiant
+git submodule init
+git submodule update
+rm -rf `find . -mindepth 3 -name .git`
+rm .submodules
+cd ../../
 rake radiant:update
 rake db:bootstrap
 </code></pre>
