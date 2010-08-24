@@ -4,7 +4,7 @@ The content here is based mostly on the "CopyMove home page":http://gravityblast
 
 h2. Installation
 
-Note: *On versions of Radiant before 0.6.7, you will need the "Shards extension":shards-extension to be installed.*
+Note: *On versions of Radiant before 0.6.7, you will need the [[Shards extension]] to be installed.*
 
 <pre><code>cd /radiant/project
 ./script/install copy_move</code></pre>
