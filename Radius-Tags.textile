@@ -1,4 +1,4 @@
-At the heart of Radiant are tags. A Radius tag is very similar to an HTML tag, if you're familiar with HTML you'll feel right at home; and even if not you're in luck because both HTML and Radiant tags are easy to understand and use. Here's a simple example that demonstrates using [[Tags that Insert Content]] to retrieve the current page's title and URL.
+At the heart of Radiant are Radius tags; sometimes just called tag(s) for brevity. A Radius tag is very similar to an HTML tag, if you're familiar with HTML you'll feel right at home. Here's a simple example that demonstrates using [[Tags that Insert Content]] to retrieve the current page's title and URL.
 
 <pre><code>This page's title is: <r:title/>
 This page's URL is: <r:url/></code></pre>
@@ -10,11 +10,11 @@ And here’s the same example except with the addition of a [[Tag that Changes S
   My parent's URL is: <r:url/>
 </r:parent></code></pre>
 
-Radiant comes with a useful selection of Radius [[tags|Tag Reference]] right out the box. As we've already seen in the previous example some tags can [[insert content|Tags that Insert Content]] while others can [[change what context we're in|Tags that Change the Scope]]. We'll also take a look at tags which behave like [[conditional statements|Conditional Tags]] or allow you to [[iterate over a collection|Using the Header Tag]]. Once you have grasped the basics of Radius, you should find that the [[tags|Tag Reference]] not covered explicitly are fairly self-explanatory.
+Radiant comes with a useful selection of Radius [[tags|Tag Reference]] right out the box and [[adding your own tags|Adding Custom Radius Tags]] is straightforward. As we've already seen in the previous example some tags can [[insert content|Tags that Insert Content]] others can [[change what context we're in|Tags that Change the Scope]], behave like [[conditional statements|Conditional Tags]] or allow you to iterate over collections. Once you understand the basics of Radius, you should find that the [[tags|Tag Reference]] not covered explicitly are fairly self-explanatory.
 
-h2. Notes
+h2. Basic Usage
 
-In general, you can use a Radius tag wherever it would be appropriate to use an HTML tag, practically this means that tags can only be used in [[page|Pages]], [[layout|Layouts]] or [[snippet|Snippets]] content, not in names or page titles.
+In general, you can use a Radius tag wherever it would be appropriate to use an HTML tag, practically this means that tags can only be used in [[page|Pages]], [[layout|Layouts]] or [[snippet|Snippets]] content, but not in names or titles.
 
 As the @<r:parent>@ example above shows, it is possible to nest Radius tags *within* other Radius tags, so long as they are separate elements. However, *using a Radius tag as the the attribute of another Radius tag is _NOT ALLOWED_*. For example:
 
@@ -29,187 +29,21 @@ The syntax of Radius is designed so that it fits within the namespace of XML. So
 
 <pre><code><body id="<r:slug/>"></code></pre>
 
-h2. Usage
+*Radius tags fall into three categories:*
 
-The tags covered here are not all the tags available, merely an overview of the tags you're most likely to run into first; for a complete list of Radiant's built-in tags refer to the [[Tag Reference]].
+h3. Tags that Insert Content
 
-Where square brackets are used below, they indicate that the thing contained inside is optional. If you decide to include it, don't include the square brackets - e.g.:
+[[Tags that Insert Content]] are the self-closing style tags, like @<r:title/>@, and refer to the different "page attributes":pages#attributes.
 
-<pre><code><r:children:each [offset="number"]></code></pre>
+h3. Tags that Change the Scope
 
-...indicates that you could use the following:
+[[Tags that Change the Scope]] are the container style tags, like @<r:parent>...</r:parent>@, and control from which page the contained tags get their content.
 
-<pre><code><r:children:each offset="2"></code></pre>
+h3. Conditional Tags
 
-h3. Containers
+[[Conditional Tags]] are the container style tags that begin with @<r:if_@ or @<r:unless_@, like,
 
-Containers wrap around other Radius tags. The tags inside will operate within the scope of the container, allowing you to get at, say, the title of the current page or a particular child.
+<pre><code><r:if_content>this page has a "body" page part</r:if_content>
+<r:unless_content>this page does not have a "body" page part</r:unless_content></code></pre>
 
-*Example:* Causes the tags referring to a page's attributes to refer to the current page.
-
-<pre><code><r:page>...</r:page></code></pre>
-
-*Example:* Gives access to page's parent.
-
-<pre><code><r:parent>...</r:parent></code></pre>
-
-*Example:* Gives access to a page's children.
-
-<pre><code><r:children>...</r:children></code></pre>
-
-*Example:* Returns the first child according to sort order (alphabetical A-Z by default).
-
-<pre><code><r:children:first>...</r:children:first>
-
-  or
-
-<r:children>
-  <r:first>
-    ...
-  </r:first>
-</r:children></code></pre>
-
-*Example:* Returns the last child according to sort order (alphabetical A-Z by default).
-
-<pre><code><r:children:last>...</r:children:last>
-
-  or
-
-<r:children>
-  <r:last>
-    ...
-  </r:last>
-</r:children></code></pre>
-
-*Example:* Cycles through each of the children according to sort order (Note: *that the default sort order is order of addition (oldest to newest), _not_ alphabetic, so the first and last child returned may be different from those given by the @:first@ and @:last@ selectors*).
-
-<pre><code><r:children:each [offset="number"]
-                 [limit="number"]
-                 [by="attribute"]
-                 [order="asc|desc"] 
-                 [status="draft|reviewed|published|hidden|all"]>
-  ...
-</r:children:each></code></pre>
-
-*Example:* Tags inside of the @<r:child></r:child>@ tags refer to the current child. _Not needed in most cases_. Note that these are *not* directly useful from a parent, because they don't say *which* child to select - there could be several. If you want to refer to child pages, you need to use things like the @:first@ or @:last@ child selectors described above.
-
-<pre><code><r:child>...</r:child></code></pre>
-
-*Example:* Inside this tag all page related tags refer to the tag found at the 'url' attribute.
-
-<pre><code><r:find url="value_to_find">...</r:find></code></pre>
-
-h3. Attributes
-
-An attribute could be something like the page URL, title or author. The containers listed above determine [[which page an attribute will act upon|Tags that Change the Scope]], these tags are used to [[get at the content of a page|Tags that Insert Content]]. By default, the current page is always chosen.
-
-*Example:* Renders the URL of the current page.
-
-<pre><code><r:url/></code></pre>
-
-*Example:* Renders the title of the current page.
-
-<pre><code><r:title/></code></pre>
-
-*Example:* Renders the name of the Author of the current page. The author is set implicitly when someone logs in to the Radiant administrative interface and creates or modifies a page.
-
-<pre><code><r:author/></code></pre>
-
-*Example:* Renders the date that a page was published (or in the event that it has not ben modified yet, the date that it was created). The format attribute uses the same formating codes used by the "Ruby @strftime@":time function. By default it's set to @%A, %B %d, %Y@.
-
-[time]http://www.ruby-doc.org/core-1.9/classes/Time.html#M000257
-
-<pre><code><r:date [format="format_string"] /></code></pre>
-
-*Example:* Renders a link to the page. When used as a single tag it uses the page's title for the link name. When used as a double tag the part in between both tags will be used as the link text. The link tag passes all attributes over to the HTML @A@ tag. This is very useful for passing attributes like the @class@ attribute or @id@ attribute. If the @anchor@ attribute is passed to the tag it will append a pound sign ('#') followed by the value of the attribute to the @href@ attribute of the HTML @A@ tag, effectively making an HTML anchor.
-
-<pre><code><r:link [anchor="name"] [other attributes...]/>
-
-  or
-
-<r:link>...</r:link></code></pre>
-
-*Example:* Creates a link to the first child of the current page and use the child's title as the link's text.
-
-<pre><code><r:children:first><r:link/></r:children:first></code></pre>
-
-*Example:* Creates a link to the last child of the current page, using the link text @Link to child@. The URL within the link treats the page as if it were a folder with a default index page inside, so it ends in "/". The anchor text @#hello@ is appended after this, allowing the link to reference a local anchor within the child page.
-
-<pre><code><r:children:last><r:link anchor="hello">Link to child</r:link></r:children:last></code></pre>
-
-*Example:* Renders the total number of children.
-
-<pre><code><r:children:count/></code></pre>
-
-*Example:* Renders a list of links specified in the @urls@ attribute (separated by a vertical bar "|") according to three states:
-
-* @normal@ specifies the normal state for the link
-* @here@ specifies the state of the link when the url matches the current page's url
-* @selected@ specifies the state of the link when the current page is a child of the specified url
-
-The @between@ tag specifies what should be inserted in-between each of the links.
-
-<pre><code><r:navigation urls="Page 1: /1|Page 2: /2|Page 3: /3">
-  <r:normal><r:link/></r:normal>
-  <r:here><r:link class="here"/></r:here>
-  <r:selected><r:link class="selected"/></r:selected>
-  <r:between> | </r:between>
-</r:navigation></code></pre>
-
-h3. Conditional Elements
-
-Radiant supports a number of ways to [[include things conditionally|Conditional Tags]] using various tags and matching strategies.
-
-*Example:* Renders the tag contents only if the contents do not match the previous header. See Also: [[Using the Header Tag]]
-
-<pre><code><r:header [name="header_name"] [restart="name1[;name2;...]"]>...</r:header></code></pre>
-
-*Example:* Renders the containing elements only if the part exist on a page. By default the @part@ attribute is set @body@.
-
-<pre><code><r:if_content [part="part_name"]>...</r:if_content></code></pre>
-
-*Example:* Renders the containing elements only if the part DOES NOT exist on a page. By default the @part@ attribute is set @body@.
-
-<pre><code><r:unless_content [part="part_name"]>...</r:unless_content></code></pre>
-
-*Example:* Renders the containing elements only if the the page has a parent.
-
-<pre><code><r:if_parent>...</r:if_parent></code></pre>
-
-*Example:* Renders the containing elements only if the the page DOES NOT have a parent, i.e. is the homepage.
-
-<pre><code><r:unless_parent>...</r:unless_parent></code></pre>
-
-*Example:* Renders the containing elements only if the page's url matches the regular expression given in the @matches@ attribute. If the @ignore_case@ attribute is set to @false@, the match is case sensitive. By default, @ignore_case@ is set to @true@.
-
-<pre><code><r:if_url matches="regexp" [ignore_case="true|false"]>...</r:if_url></code></pre>
-
-*Example:* Renders the containing elements only if the page's url DOES NOT match the regular expression given in the @matches@ attribute. If the @ignore_case@ attribute is set to @false@, the match is case sensitive. By default, @ignore_case@ is set to @true@.
-
-<pre><code><r:unless_url matches="regexp" [ignore_case="true|false"]>...</r:unless_url></code></pre>
-
-*Example:* Randomly renders the content given in of the options specified by the @r:option@ containers.
-
-<pre><code><r:random>
-  <r:option>A</r:option>
-  <r:option>B</r:option>
-  <r:option>C</r:option>
-</r:random></code></pre>
-
-h3. Miscellaneous Tags
-
-*Example:* Renders a trail of breadcrumbs to the current page. The separator attribute specifies the HTML fragment that is inserted between each of the breadcrumbs. By default it is set to '@ &gt; @'.
-
-<pre><code><r:breadcrumbs [separator="separator_string"]/></code></pre>
-
-*Example:* Using the comment tag you can temporarily disable output.
-
-<pre><code><r:comment><r:link>This link will never appear</r:link></r:comment></code></pre>
-
-*Example:* Escapes angle brackets, etc...
-
-<pre><code><r:escape_html>...</r:escape_html></code></pre>
-
-*Example:* Outputs the date using the format mandated by RFC 1123. (Ideal for RSS feeds.)
-
-<pre><code><r:rfc1123_date/></code></pre>
+and only render their containing elements when the condition is successfully met.
