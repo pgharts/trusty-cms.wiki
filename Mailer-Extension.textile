@@ -1,3 +1,5 @@
+*"There is also a screencast by Cristi Duma covering the mailer extension":http://blip.tv/file/2964289.*
+
 h2. Installation
 
 From the root of your Radiant project run:
