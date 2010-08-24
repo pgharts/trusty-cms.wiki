@@ -1,0 +1,15 @@
+h2. Installation
+
+Problems and things to take into account at installation or project creation time.
+
+h2. Gems
+
+Versions of any required libraries are built-in. So that means that you don't need to have the rails gem installed: the radiant gem comes bundled with a particular version.
+
+h2. What on earth are the "Empty", "Simple Blog" and a "Styled Blog" database templates?
+
+They are default options for your database. If you want to see examples of an RSS feed, the "Styled Blog" will give you an example. If you want to create your layouts, snippets, and pages from scratch, use "Empty". Whichever you use, they are merely starting points.
+
+h2. Errors
+
+General problems
