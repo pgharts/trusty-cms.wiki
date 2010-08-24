@@ -10,6 +10,8 @@ If you would prefer to install your own copy of Radiant to follow along there ar
 
 h2. The Admin UI at a glance
 
+A site built around Radiant is administered from the "/admin" URL. Once logged in, the three main building blocks of Radiant can be edited: [[Pages]], [[Snippets]] and [[Layouts]].
+
 As you can see the Radiant administrative interface is a familiar tabbed interface, where each tab reveals a subset of functionality, by default you land on the [[Pages]] tab after successfully logging in.
 
 !{max-width:667px}http://img.skitch.com/20090410-ek3asqrfhpu9wfdauwdcq8dw55.png!
