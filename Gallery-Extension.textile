@@ -1,4 +1,4 @@
-Check the "Gallery GitHub":http://github.com/pilu/radiant-gallery/tree/master page for the most up-to-date information concerning the Gallery extension.
+Check the "Gallery GitHub":http://github.com/hairballopolis/radiant-gallery page for the most up-to-date information concerning the Gallery extension.
 
 h2. Installation
 
