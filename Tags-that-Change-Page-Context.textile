@@ -80,7 +80,7 @@ h2. All tags that change the scope
 * @<r:children:last>...</r:children:last>@
 * <code><r:children:each [offset="number"]
   [limit="number"]
-  [by="created_at|published_at|updated_at"]
+  [by="attribute"]
   [order="asc|desc"]
   [status="draft|reviewed|published|hidden|all"]>...</r:children:each></code>
 * @<r:children:each:child>...</r:children:each:child>@
