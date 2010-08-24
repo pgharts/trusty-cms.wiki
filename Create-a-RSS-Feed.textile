@@ -61,6 +61,6 @@ h2. More Info
 * "Feed Validator":http://feedvalidator.org/
 * "RSS tag reference":http://www.w3schools.com/rss/rss_reference.asp
 * "Radiant RSS feed creation":http://www.ruby-forum.com/topic/129935
-* "Radiant ATOM feed creation":http://seansantry.com/development/articles/2006/12/15/creating-an-atom-feed-in-radiant/
+* [[Create an Atom Feed]]
 
 *Thanks to Andrew Neil and Sean Santry for publishing the initial code on which this wiki page was based.*
