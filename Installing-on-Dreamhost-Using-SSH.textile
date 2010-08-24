@@ -110,7 +110,7 @@ rake production db:bootstrap</code></pre>
 <pre><code>rake radiant:freeze:edge
 rake production db:bootstrap</code></pre>
 
-If "rake production db:bootstrap" results in the error...
+If *rake production db:bootstrap* results in the error...
 
 <pre><code>rake aborted!
 RubyGem version error: rack(0.3.0 not ~> 1.0.1)</code></pre>
