@@ -88,4 +88,4 @@ h2. All Tags that Insert Content
 * @<r:url/>@
 * @<r:yield/>@
 
-For usage of a particular tag refer to the [[Tag Reference]].
+For usage of a particular tag refer to the [[tag reference|Radius Tag Reference]].
