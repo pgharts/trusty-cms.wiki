@@ -77,10 +77,14 @@ h2(#extensions). Extensions
 * *[[Using Extensions]]*
 ** [[Blog Extension]] - several blogging features in one package
 ** [[Blog Tags Extension]] - next/previous page navigation
+** "Chronicle Extension":http://blip.tv/file/3479659/ - page, snippet and layout versioning
 ** [[Comments Extension]] - comments for your blog
 ** [[Copy Move Extension]] - copy and move pages between parents
-** [[Gallery Extension]]
+** "Custom Fields Extension":http://blip.tv/file/3383150/ - custom fields for pages
 ** [[CyImage Extension]] - automatic resizing of images using ImageMagick directly on Radiant pages
+** "Database Mailer Extension":http://blip.tv/file/3351580/ - database persistence for emailed forms
+** [[Gallery Extension]]
+** "Globalize2 Extension":http://blip.tv/file/2764221/ - page translation ("part two screencast":http://blip.tv/file/2799309/)
 ** [[Language Redirect Extension]] - redirect visitors based on language
 ** [[Mailer Extension]] - great for "Contact Us" style mail forms
 ** [[MailTo Extension]] 
@@ -93,6 +97,9 @@ h2(#extensions). Extensions
 ** [[Settings Extension]] - Radiant settings exposed to the admin UI
 ** [[Siblings Tags Extension]] - next/previous page navigation
 ** [[Simple Password Extension]]  - simple password extension
+** "Sitemap XML Extension":http://blip.tv/file/2744169/  - create and manage xml sitemaps
+** "SNS (Styles 'n' Scripts) Extension":http://blip.tv/file/3448202/  - better stylesheet and javascript management
+** "Stereotype Extension":http://blip.tv/file/3383150/ - inheritable page templates
 ** [[Tags Extension]] - page tagging as in "web 2.0"
 * *[[Creating Your Own Extensions|Creating Extensions]]*
 ** [[Adding Custom Radius Tags]]
