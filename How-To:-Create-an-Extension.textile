@@ -101,3 +101,15 @@ To fully integrate an extension with Radiant you should download the "share_layo
 (note: In the Radiant Admin window, create a layout if you do not already have one.)
 
 3. Restart the server and test. Your Queen extension should have the look and feel of your other Radiant pages.
+
+
+h2. More Reading
+What can you do with extensions? The popular Radiant extension development is usually around:
+* Altering the Admin interface
+** [[Altering Tabs in the Admin UI]]
+* Creating new Radius tags
+** [[Adding Custom Radius Tags]]
+* Integrating customized applications and databases
+** [[Comments Extension]]
+* Optimizing the interface or performance
+** [[Blog Extension]]
