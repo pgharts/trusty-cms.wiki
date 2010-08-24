@@ -1,0 +1,11 @@
+h2. Installation
+
+We will install Paperclipped by using the super sweet "Ray":http://github.com/johnmuhl/radiant-ray-extension/tree/master extension.  
+
+First install Ray by dropping into your radiant project's root directory and running:
+<pre><code>./script/extension install ray</code></pre>
+
+Next use Ray to install Paperclipped:
+<pre><code>rake ray:extension:install name=paperclipped</code></pre>
+
+That's it!  Log into your admin and you will now have an "Assets" tab that will be used to manage your attachments.
