@@ -1,4 +1,4 @@
-Having Git installed on your system will make it simpler to install and manage Radiant extensions.
+Having Git installed on your system will make it simpler to download, install and manage Radiant extensions.
 
 h2. Debian/Ubuntu
 
