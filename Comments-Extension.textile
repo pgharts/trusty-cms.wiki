@@ -12,6 +12,10 @@ Navigate to vendor/plugins
 <pre><code>git clone git://github.com/mislav/will_paginate.git</code></pre>
 *Other ways to install will-paginate may cause 500 errors when clicking the "Comments" tab.
 
+h2. Install fastercsv
+
+<pre><code>sudo gem install fastercsv</code></pre>
+
 h2. Install the Comments Extension
 
 <pre><code>./script/extension install comments</code></pre>
