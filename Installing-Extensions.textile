@@ -23,6 +23,13 @@ By default this installs into <code>development</code>, so to install for eg <co
 <pre><code>cd /path/to/radiant
 env RAILS_ENV=production script/extension install help</code></pre>
 
+If <code>script/extension install</code> produces errors like
+
+<pre><code>rake aborted!
+Don't know how to build task 'radiant:extensions:help:migrate'</code></pre>
+
+it’s likely that the extension installed fine and just doesn’t actually require <code>migrate</code> or <code>upgrade</code> tasks. If the extension doesn’t actually work check for any extra instructions on the extension’s Github homepage.
+
 h2(#manual). Manual installation
 
 As long as you can find a direct download URL for an extension, you can install it without needing tools such as Git or Subversion. Again as an example we'll use the "help" extension.
