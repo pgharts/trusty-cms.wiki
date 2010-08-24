@@ -1,24 +1,30 @@
-*Introductory paragraph to go here...*
+h2. Introduction
 
-Radiant comes with a useful selection of Radius tags right out the box. This article aims to outline the behavior of a representative cross-section of these tags. Some of them just insert content. Others behave like conditional statements, or allow you to iterate over a collection. Once you have grasped the basics of Radius, you should find that the other tags are fairly self-explanatory.
+At the heart of Radiant are tags. A Radius tag is very similar to an HTML tag, if you're familiar with HTML you'll feel right at home; and even if not you're in luck because both HTML and Radiant tags are easy to understand and use. Here's a simple example that demonstrates using [[Tags that Insert Content]] to retrieve the current page's title and URL.
+
+<pre><code>This page's title is: <r:title/>
+This page's URL is: <r:url/></code></pre>
+
+And here’s the same example except with the addition of a [[Tag that Changes Scope|Tags that Change the Scope]] so that the current page shows the title and URL of it's parent page.
+
+<pre><code><r:parent>
+  My parent's title is: <r:title/>
+  My parent's URL is: <r:url/>
+</r:parent></code></pre>
+
+Radiant comes with a useful selection of Radius [[tags|Tag Reference]] right out the box. As we've already seen in the previous example some tags can [[insert content|Tags that Insert Content]] while others can [[change what context we're in|Tags that Change the Scope]]. We'll also take a look at tags which behave like [[conditional statements|Conditional Tags]] or allow you to [[iterate over a collection|Using the Header Tag]]. Once you have grasped the basics of Radius, you should find that the [[tags|Tag Reference]] not covered explicitly are fairly self-explanatory.
 
 h2. A few things about Radius
 
-By now, you are hopefully beginning to see some of the power of Radius tags. They do have their limitations though. 
+In general, you can use a Radius tag wherever it would be appropriate to use an HTML tag. As the @<r:parent>@ example above shows, it is possible to nest Radius tags *within* other Radius tags, so long as they are separate elements. However, *using a Radius tag as the the attribute of another Radius tag is _NOT ALLOWED_*. For example:
 
-In general, you can use a Radius tag wherever it would be appropriate to use an HTML tag. As the examples so far have shown, it is possible to nest Radius tags *within* other Radius tags, so long as they maintain a relationship as parent/child. On the other hand, it is not acceptable to use a Radius tag to define the *attribute* of another Radius tag. The following example (is pointless anyway, and) would throw an error:
+<pre><code><r:if_url matches="<r:parent><r:url/></r:parent>">...</r:if_url>
+                   ^ DON'T DO THIS, it breaks! ^</code></pre>
 
-<pre><code># DON'T DO THIS, it breaks!
-<r:children>
-  <r:each limit="<r:count/>"></r:each>
-</r:children></code></pre>
+Now you're probably wondering, "How can I use variables or constants within the attributes of a Radius tag?" The answer is that you can't.
 
-You might be wondering, in that case, how can I use variables or constants within the attributes of a Radius tag? The answer is that you can't.
+The syntax of Radius is designed so that it fits within the namespace of XML. So if your text editor has syntax highlighting, then the illegal example above will probably *look* wrong.
 
-The syntax of Radius is designed so that it fits within the namespace of XML. So if your text editor has syntax highlighting, then the illegal example above will probably *look* wrong. In the same way that you can't place a Radius tag within the attribute of another Radius tag, HTML doesn't let you put its own tags inside their attributes. 
+*Note: You _CAN_ use Radius tags within the attributes of HTML tags.* For example:
 
-The following may come as something of a surprise then: you can use Radius tags within the attributes of HTML tags. Radiant will parse the following example just fine:
-
-<pre><code><a href="<r:url/>"><r:title/></a></code></pre>
-
-This is a contrived example, because the @<r:link/>@ tag by itself would produce exactly the same output. However, you may find some circumstances where this quirk comes in useful.
+<pre><code><body id="<r:slug/>"></code></pre>
