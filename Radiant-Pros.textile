@@ -228,6 +228,7 @@ h2. Dilek Internet Technologies
       <li><a href="http://www.lasyab.com" target="_blank">http://www.lasyab.com</a></li>
       <li><a href="http://www.serpaltd.com" target="_blank">http://www.serpaltd.com</a></li>
       <li><a href="http://www.nihayopark.com.tr" target="_blank">http://www.nihayopark.com.tr</a></li>
+      <li><a href="http://www.ekoroma.com.tr" target="_blank">http://www.ekoroma.com.tr</a></li>
     </ul>
   </dd>
 </dl>
