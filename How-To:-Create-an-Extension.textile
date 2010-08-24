@@ -1,13 +1,14 @@
 This is a simple instruction set, useful as an exercise, that inserts a Rails application into a Radiant project, as an extension.  It's a good basic introduction to generic extension architecture.
 
-Demo info: 
-- sample app name: "sample"
-- sample extension name: "queen"
-- sample Rails app: "tmp_app"
+h2. Demo Information
+- Sample app name: "sample"
+- Sample extension name: "queen"
+- Sample Rails app: "tmp_app"
 
 Compatible with Radiant 0.8.x, 0.9.0
 
-1. If you don't have a Radiant application, or you want to test this with a sample one, create a Radiant application. If you already have one, you can skip steps 1-2.
+h2. Your Radiant Application
+1. If you don't have a Radiant application, or you want to test this with a sample one, create a Radiant application. If you already have one, go direction to "Creating an Extension."
 
 @radiant --database [yourdbtype] /path/to/project/sample@
 
@@ -18,69 +19,65 @@ If necessary, configure the database in
 2. Enter the Radiant application directory (@/path/to/project/sample@) and type:
 @Rake db:bootstrap@
 
-3. In the Radiant application directory (@/path/to/project/sample@), run the generator to create the extension, which in our case is "queen."
+h2. Creating the Extension
+
+1. In the Radiant application directory (@/path/to/project/sample@), run the generator to create the extension, which in our case is "queen."
 @script/generate extension queen@
 
 To test, check that the generator created your extension by going to @/path/to/project/sample/vendor/extensions@. The extension directory queen should be there, with subdirectories.
 
-4. Now, you have a choice to either code your Rails app directly in the extension directory, or make it elsewhere, outside of the Radiant application, and copy it over. For more info on this choice, check the bottom of this how-to (*).
-4a. In @/path/to/project/@, type @rails tmp_app@
-4b. Within that root, type:
+Now, you have a choice to either code your Rails app directly in the extension directory, or make it elsewhere, outside of the Radiant application, and copy it over. We're going to create it elsewhere and copy it into Radiant application. Until there is an extension scaffolding generator, this is an easy way to make an application quickly.
+
+2.  In @/path/to/project/@, type @rails tmp_app@
+
+3. Within that root, type:
 @script/generate scaffold queen name:string email:string kingdom:string@
 
-5. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
-<pre><code>
-cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2
+4. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
+<pre><code>cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2
 cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
 cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/
-cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/
-</code>
-</pre>
+cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/</code></pre>
 
-
-7. In your Radiant home directory (@/path/to/project/sample/@)
+5. In your Radiant home directory (@/path/to/project/sample/@)
 @rake radiant:extensions:queen:migrate@
 and
 @rake radiant:extensions:queen:update@
 
-8. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension, replace: 
-<pre><code>
-  #   define_routes do |map|
+6. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension, replace: 
+<pre><code>#   define_routes do |map|
   #   map.namespace :admin, :member => { :remove => :get } do |admin|
   #     admin.resources :queen
   #   end
-  # end
-</code>
-</pre>
+  # end</code></pre>
 
 with:
-<pre><code>
-define_routes do |map|
+<pre><code>define_routes do |map|
     map.resources :queens
-end
-</code></pre>
+end</code></pre>
 
-8. In your Radiant application (sample) root, restart the server:
+7. In your Radiant application (sample) root, restart the server:
 @/path/to/project/sample/script/server@
 
-9. In a browser, go to @http://localhost:3000/admin@. Pick a page to edit, Home Page, for example, and type:
+h2. Linking To the Extension
+
+1. In a browser, go to @http://localhost:3000/admin@. Pick a page to edit, Home Page, for example, and type:
 @<a href="http://localhost:3000/queens/new">Create a Queen</a>@
 
 This last bit routes requests to localhost:3000/queens/new to the extension application, to create a new Queen.
 
-In a new browser window, test this by going to @http://localhost:3000@. When clicked, the link should go to a new form that you can submit, and view. 
+2. In a new browser window, test this by going to @http://localhost:3000@. When clicked, the link should go to a new form that you can submit, and view. 
 
+h2. Integrate Look and Feel
 
-Note: to fully integrate an extension with Radiant you should download the "share_layouts" extension:
+To fully integrate an extension with Radiant you should download the "share_layouts" extension:
 
-1) In @sample/vendor/extensions@, run :
+1. In @sample/vendor/extensions@, run :
 @git clone git://github.com/radiant/radiant-share-layouts-extension.git share_layouts@
 
-2) In @sample/vendor/extensions/queen/app/controllers/@, edit the file: @queen_controllers.rb@. In the beginning of the file, add line:
+2. In @sample/vendor/extensions/queen/app/controllers/@, edit the file: @queen_controllers.rb@. In the beginning of the file, add line:
 @radiant_layout '[name of one of your Radiant layouts]'@
 
 (note: In the Radiant Admin window, create a layout if you do not already have one.)
 
-3) Restart the server and test. Your Queen extension should have the look and feel of your other Radiant pages.
-
-* There is not currently an extension generator for scaffolding, so for the sake of this example we created it outside of Radiant. Many developers create extensions within the extension directory using other generators.
+3. Restart the server and test. Your Queen extension should have the look and feel of your other Radiant pages.
