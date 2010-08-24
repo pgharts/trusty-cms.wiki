@@ -12,7 +12,7 @@ Curious about the tags that are available to a Radiant site? Be sure to read Tag
 
 h3. Extensions
 
-A beautiful tutorial ([[part 1|Creating Radiant Extensions]] and [[part 2|Creating Radiant Extensions B]]) has been written that will help you create your first [[extension|Extensions]]. There is a (pre v0.6.8) list of [[third party extensions|Thirdparty Extensions]] to give you a head start on your current projects. There is a global "extensions registry":http://ext.radiantcms.org/extensions (created coincidentally with  the "v0.6.8 release":http://radiantcms.org/blog/archives/2008/07/27/radiant-0-6-8---incise-release/ ) of extensions with installer/uninstaller scripts.
+A beautiful tutorial ([[part 1|Creating Radiant Extensions A]] and [[part 2|Creating Radiant Extensions B]]) has been written that will help you create your first [[extension|Extensions]]. There is a (pre v0.6.8) list of [[third party extensions|Thirdparty Extensions]] to give you a head start on your current projects. There is a global "extensions registry":http://ext.radiantcms.org/extensions (created coincidentally with  the "v0.6.8 release":http://radiantcms.org/blog/archives/2008/07/27/radiant-0-6-8---incise-release/ ) of extensions with installer/uninstaller scripts.
 
 h3. How Tos and Tutorials
 
