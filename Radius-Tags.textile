@@ -1,5 +1,3 @@
-h2. Introduction
-
 At the heart of Radiant are tags. A Radius tag is very similar to an HTML tag, if you're familiar with HTML you'll feel right at home; and even if not you're in luck because both HTML and Radiant tags are easy to understand and use. Here's a simple example that demonstrates using [[Tags that Insert Content]] to retrieve the current page's title and URL.
 
 <pre><code>This page's title is: <r:title/>
