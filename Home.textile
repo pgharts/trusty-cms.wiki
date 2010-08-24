@@ -35,6 +35,7 @@ If you just want a quick and easy overview of the installation process take a lo
 ** [[HostingRails|Installing on HostingRails]]
 ** [[Prime Hosting|Installing on Prime Hosting]]
 ** [[Site5|Installing on Site5]]
+** [[Slicehost|Installing on Slicehost]]
 ** [[TextDrive|Installing on TextDrive]]
 * *Radiant Hosting Providers*
 ** "AVLUX":avlux specializes in Radiant hosting, hosts the Radiant site, and includes complete setup and support with all hosting plans.
