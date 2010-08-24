@@ -1,0 +1,53 @@
+*If you need more specific instructions refer to the "system specific articles":install*.
+
+[install]http://wiki.github.com/radiant/radiant#install
+
+h2(#ruby). Ruby
+
+Many operating systems ship with a compatible version of Ruby installed by default, to check if this is the case for your system open a terminal window and run:
+
+<pre><code>ruby --version</code></pre>
+
+If you see some output with a 1.8.6 or 1.8.7 version number you can "skip this step":#gem.
+
+If you don't see any output that means you either don't have Ruby installed or wherever it is has not been added to your shell environment's @PATH@. A "Google search":search for "setting path" followed by the name of your operating system should get you plenty of help.
+
+[search]http://www.google.com/search?q=setting+PATH
+
+h3. Official Ruby
+
+The "Ruby Lang":ruby website has instructions for installing Ruby on a variety of systems, current Radiant is recommended to be run on 1.8.6 or 1.8.7.
+
+[ruby]http://www.ruby-lang.org/en/downloads/
+
+h3. Ruby Enterprise Edition
+
+An alternative to the official Ruby package is the "Ruby Enterprise Edition":ree from Phusion, the same company that created and maintains "Passenger":pss. The latest version of Ruby Enterprise Edition runs Radiant without issue. Refer to the <abbr title="Ruby Enterprise Edition">REE</abbr> documentation for installation instructions.
+
+[ree]http://www.rubyenterpriseedition.com/download.html
+[pss]http://modrails.com/install.html
+
+h2(#gem). RubyGems
+
+In all likelihood, if you have Ruby installed you have RubyGems installed, *although some systems do ship them separately*. To determine if you have RubyGems installed go to a terminal window and run:
+
+<pre><code>gem --version</code></pre>
+
+If you see some output that includes a 1.3.0 or higher version number you can "skip this step":#radiant.
+
+If you see some output but the version number is lower than 1.3.0 then you need to upgrade your RubyGems installation. Refer to the "RubyGems manual":gems for instructions.
+
+[gems]http://rubygems.org/read/chapter/3#page14
+
+If you don't see any output you'll need to install the latest version of RubyGems. Refer to the "Installing RubyGems":geminstall section of the Ruby Lang website for instructions. Note: *Ignore that the page refers to version 0.9.0 and get the latest version. Here is a direct link "http://rubyforge.org/frs/download.php/45905/rubygems-1.3.1.tgz":tgz*.
+
+[geminstall]http://www.ruby-lang.org/en/libraries/#installing-rubygems
+[tgz]http://rubyforge.org/frs/download.php/45905/rubygems-1.3.1.tgz
+
+h2(#radiant). Radiant
+
+Once you have Ruby and RubyGems installed Radiant can be installed by running:
+
+<pre><code>sudo gem install radiant</code></pre>
+
+This may prompt you to enter your system administrator password.
