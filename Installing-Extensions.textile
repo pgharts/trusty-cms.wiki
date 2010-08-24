@@ -18,6 +18,11 @@ For example if you wanted the [[Help Extension]] you would run:
 
 Then you just restart your application server and you're ready to go.
 
+By default this installs into <code>development</code>, so to install for eg <code>production</code> prefix this command with the RAILS_ENV:
+
+<pre><code>cd /path/to/radiant
+env RAILS_ENV=production script/extension install help</code></pre>
+
 h2(#manual). Manual installation
 
 As long as you can find a direct download URL for an extension, you can install it without needing tools such as Git or Subversion. Again as an example we'll use the "help" extension.
