@@ -92,7 +92,7 @@ h2(#extensions). Extensions
 ** [[Search Extension]] - let users search the content of your site
 ** [[Settings Extension]] - Radiant settings exposed to the admin UI
 ** [[Siblings Tags Extension]] - next/previous page navigation
-** [[Simple Password Extension]]
+** [[Simple Password Extension]] "ins":http://carinsuranceqa.com - simple password extension
 ** [[Tags Extension]] - page tagging as in "web 2.0"
 * *[[Creating Your Own Extensions|Creating Extensions]]*
 ** [[Adding Custom Radius Tags]]
