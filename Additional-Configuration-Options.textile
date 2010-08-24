@@ -1,0 +1,181 @@
+Radiant provides a few extra customization options through the @Radiant::Config@ object.  These can be set in @config/environment.rb@ after the initialization block or in your own extensions.  For example, to set the 'dev.host' setting, I would write:
+
+<pre><code>Radiant::Config['dev.host'] = 'preview.mydomain.com' if Radiant::Config.table_exists?</code></pre>
+
+All configuration values (the part after the '=') must be strings or booleans (if the key ends in a question mark).  It's important to include the @if@ statement so that your project will bootstrap normally - without it you may get errors complaining of missing the 'config' table.
+
+h2. @admin.title@
+
+The title that will be displayed in the top-left of the administration interface.  The default is "Radiant CMS".
+
+h2. @admin.subtitle@
+
+The line underneath the title in the administration interface.  The default is "Publishing for Small Teams".
+
+h2. @defaults.page.parts@
+
+A comma separated list of page-parts (tabs) that will be available by default on new pages.  The default is "body, extended".
+
+h2. @defaults.page.filter@
+
+The text filter that new pages will have by default.  The default is "" (i.e. none).  Other valid options are "Markdown", "Textile", "SmartyPants".
+
+h2. @defaults.page.status@
+
+The status that new pages will have by default.  The default is "Draft".  Other valid options are "Published", "Reviewed", "Hidden".
+
+h2. @dev.host@
+
+Provide an alternate 'dev' host, or a hostname where you can preview pages that are unpublished.  With this option unset or blank, Radiant will match any hostname that starts with 'dev' as a 'dev' host.  With the option set, only the hostname set in the option will be matched.
+
+h2. @local.timezone@
+
+"Rails Timezone":http://api.rubyonrails.org/classes/TimeZone.html provides details on the TimeZone implementation.
+
+If you wish dates and times to be displayed in a timezone other than UTC, set this option to one of the following values (as a string, of course):
+
+<pre><code>Abu Dhabi
+Adelaide
+Alaska
+Almaty
+Amsterdam
+Arizona
+Astana
+Athens
+Atlantic Time (Canada)
+Auckland
+Azores
+Baghdad
+Baku
+Bangkok
+Beijing
+Belgrade
+Berlin
+Bern
+Bogota
+Brasilia
+Bratislava
+Brisbane
+Brussels
+Bucharest
+Budapest
+Buenos Aires
+Cairo
+Canberra
+Cape Verde Is.
+Caracas
+Casablanca
+Central America
+Central Time (US & Canada)
+Chennai
+Chihuahua
+Chongqing
+Copenhagen
+Darwin
+Dhaka
+Dublin
+Eastern Time (US & Canada)
+Edinburgh
+Ekaterinburg
+Fiji
+Georgetown
+Greenland
+Guadalajara
+Guam
+Hanoi
+Harare
+Hawaii
+Helsinki
+Hobart
+Hong Kong
+Indiana (East)
+International Date Line West
+Irkutsk
+Islamabad
+Istanbul
+Jakarta
+Jerusalem
+Kabul
+Kamchatka
+Karachi
+Kathmandu
+Kolkata
+Krasnoyarsk
+Kuala Lumpur
+Kuwait
+Kyev
+La Paz
+Lima
+Lisbon
+Ljubljana
+London
+Madrid
+Magadan
+Marshall Is.
+Mazatlan
+Melbourne
+Mexico City
+Mid-Atlantic
+Midway Island
+Minsk
+Monrovia
+Monterrey
+Moscow
+Mountain Time (US & Canada)
+Mumbai
+Muscat
+Nairobi
+New Caledonia
+New Delhi
+Newfoundland
+Novosibirsk
+Nuku'alofa
+Osaka
+Pacific Time (US & Canada)
+Paris
+Perth
+Port Moresby
+Prague
+Pretoria
+Quito
+Rangoon
+Riga
+Riyadh
+Rome
+Samoa
+Santiago
+Sapporo
+Sarajevo
+Saskatchewan
+Seoul
+Singapore
+Skopje
+Sofia
+Solomon Is.
+Sri Jayawardenepura
+St. Petersburg
+Stockholm
+Sydney
+Taipei
+Tallinn
+Tashkent
+Tbilisi
+Tehran
+Tijuana
+Tokyo
+Ulaan Bataar
+Urumqi
+Vienna
+Vilnius
+Vladivostok
+Volgograd
+Warsaw
+Wellington
+West Central Africa
+Yakutsk
+Yerevan
+Zagreb</code></pre>
+
+h2. @page.edit.published_date?@
+
+The published at date selectors in the edit page interface.  The default is @false@.
