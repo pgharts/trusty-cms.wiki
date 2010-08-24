@@ -10,7 +10,7 @@ h3. Pros
 * *Easy integration* - Check out the [[Share Layouts Extension]], which allows a Rails app built on top of Radiant to use the dynamic layouts stored in the database for Radiant. Also, look at the [[Import Export Extension]].
 * *Localization support* - Via DB; have a look at the [[Translator Extension]].
 * *WYSIWYG editor* - Radiant extensions exist for FCKeditor, TinyMCE and WMD Editor.
-* *Single sign on* - Radiant's User model is available to the local Rails app. See [[Accessing Radiants User model]].
+* *Single sign on* - Radiant's User model is available to the local Rails app. See [[Accessing Radiant's User model]].
 
 h3. Cons
 
