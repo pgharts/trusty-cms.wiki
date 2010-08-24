@@ -28,11 +28,13 @@ To test, check that the generator created your extension by going to @/path/to/p
 
 5. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
 <notextile>
+<pre>
 <code>
 cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2
 cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
 cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/
 cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/
+</pre>
 </code>
 </notextile>
 
@@ -41,8 +43,7 @@ cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/
 and
 @rake radiant:extensions:queen:update@
 
-8. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension:
-replace: 
+8. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension, replace: 
 <notextile><pre><code>
   #   define_routes do |map|<br />
   #   map.namespace :admin, :member => { :remove => :get } do |admin|<br />
@@ -53,10 +54,11 @@ replace:
 </pre>
 </notextile>
 with:
-<notextile><code>
-define_routes do |map|<br />
-    map.resources :queens<br />
+<notextile><code><pre>
+define_routes do |map|
+    map.resources :queens
 end
+</pre>
 </code>
 </notextile>
 
@@ -64,9 +66,8 @@ end
 @/path/to/project/sample/script/server@
 
 9. In a browser, go to @http://localhost:3000/admin@. Pick a page to edit, Home Page, for example, and type:
-@
-<a href="http://localhost:3000/queens/new">Create a Queen</a>
-@
+@<a href="http://localhost:3000/queens/new">Create a Queen</a>@
+
 This last bit routes requests to localhost:3000/queens/new to the extension application, to create a new Queen.
 
 In a new browser window, test this by going to @http://localhost:3000@. When clicked, the link should go to a new form that you can submit, and view. 
