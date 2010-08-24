@@ -150,6 +150,18 @@ h2. Gorilla
   </dd>
 </dl>
 
+h2. Malamute.dk v/Jørn Schou-Rode
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>
+    Malamute.dk is a sole proprietorship of Jørn Schou-Rode, offering consulting services within the field of web/software development.
+  </dd>
+  <dd>
+    "malamute.dk":http://malamute.dk/
+  </dd>
+</dl>
+
 h2. Manic Development
 
 <dl>
