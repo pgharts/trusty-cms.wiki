@@ -152,7 +152,7 @@ h2(#troubleshooting). Troubleshooting
 
 h2(#help). Getting Help
 
-Found a bug? Can't get something to work? Having a hard time understanding the <a style="color:#000000;text-decoration:none;" href="http://www.essaywriter.co.uk/">essay</a> documentation on the wiki?
+Found a bug? Can't get something to work? Having a hard time understanding the <a style="color:#000000;text-decoration:none;" href="http://www.essaywriter.co.uk/services.aspx">essay</a> documentation on the wiki?
 
 h3. Reporting Bugs or Requesting Features
 
