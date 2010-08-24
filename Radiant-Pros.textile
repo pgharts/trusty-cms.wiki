@@ -241,6 +241,24 @@ h2. Jason Garber
   </dd>
 </dl>
 
+h2. InVisible GmbH
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"invisible.ch":http://invisible.ch</dd>
+
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li>"bike-zermatt.ch":http://www.emu.edu/</li>
+      <li>"casabar.ch":http://virginiashrmstateconference.com</li>
+      <li>"friesi-krippe.ch":http://friesi-krippe.ch</li>
+      <li>"revoca.ch":http://revoca.ch</li>
+      <li>"zermattsoundz.ch":http://zermattsoundz.ch/</li>
+    </ul>
+  </dd>
+</dl>
+
 h2. Malamute.dk v/Jørn Schou-Rode
 
 <dl>
@@ -314,30 +332,4 @@ h2. Paceline Group
   <dd>
     <ul>
       <li>"spencerbrownphoto.com":http://spencerbrownphoto.com/</li>
-      <li>"sumayaagha.com":http://sumayaagha.com/</li>
-      <li>"globaleducationsafaris.org":http://globaleducationsafaris.org/</li>
-    </ul>
-  </dd>
-</dl>
-
-h2. Pathfinder Development
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"pathf.com":http://www.pathf.com</dd>
-  <dd>info@pathf.com</dd>
-
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"pathf.com":http://www.pathf.com</li>
-    </ul>
-  </dd>
-</dl>
-
-h2. PeRo ICT Solutions
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>Peter Berkenbosch</dd> 
-  %3
+      <li>"sumayaagha.com":http://sumayaagh
