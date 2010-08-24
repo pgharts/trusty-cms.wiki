@@ -136,7 +136,7 @@ end</code></pre>
 Let's edit the attributes of the LinkRollExtension. The attributes are listed in the first part of the class definition. First, change the "description" attribute to:
 
 <pre><code>Allows you to add a link roll to your Web site.</code></pre>
-  
+
 And change the "url" attribute to: 
 
 <pre><code>http://github.com/radiant/radiant-link-roll-extension/</code></pre>
@@ -257,7 +257,4 @@ Create the following 5 files:
 * link_roll/app/views/admin/links/index.html.erb
 * link_roll/app/views/admin/links/new.html.erb
 * link_roll/app/views/admin/links/edit.html.erb
-* link_roll/app/views/admin/links/_form.html.erb
-* link_roll/app/views/admin/links/remove.html.erb
-
-The code for each of these is pasted at the bottom of this article. Copy the appropriate 
+* link_roll/app/views/admin/lin
