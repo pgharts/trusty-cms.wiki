@@ -25,7 +25,7 @@ The <a href="http://radiantcms.org/mailing-list/">mailing list</a> is a great pl
 
 h2. IRC
 
-Having trouble using or installing Radiant? Want to share a success story? You can chat with members of the user and developer community in real time in the #radiantcms channel on irc.freenode.net. You'll need an IRC Client. There's a nice "list of them":http://wiki.rubyonrails.com/rails/pages/IRC over on the Ruby on Rails wiki. 
+Having trouble using or installing Radiant? Want to share a success story? You can chat with members of the user and developer community in real time in the #radiantcms channel on irc.freenode.net. You'll need an IRC Client. There's a nice "list of them":http://wiki.rubyonrails.com/rails/pages/IRC over on the Ruby on Rails wiki. Additionally, there is the online service "Mibbit":http://www.mibbit.com/ which gives you and IRC Client in your web browser.
 
 h2. Contributions
 
