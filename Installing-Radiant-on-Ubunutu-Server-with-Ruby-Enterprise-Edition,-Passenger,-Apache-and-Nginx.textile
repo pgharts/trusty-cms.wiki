@@ -196,6 +196,7 @@ h2(#nginx-proxy). Nginx reverse proxy setup
 
 Now that the test site is running it's time to put Nginx in front of it. The configuration is pretty straightforward.
 
+<pre><code>
   nano /etc/nginx/sites-available/radiant
   server {
     listen                80;
@@ -213,6 +214,8 @@ Now that the test site is running it's time to put Nginx in front of it. The con
       proxy_set_header    X-Forwarded-For $proxy_add_x_forwarded_for;
     }
   }
+</code></pre>
+
 
 Notice Nginx serves all requests for static files, if you're serving other kinds of files just add them to the list; and just to squeeze every bit of speed out of Nginx we've disabled logging. If you're prefer to log requests for static files edit as you see fit. On the other hand, I don't see any reason to log requests to Apache in both the Nginx and Apache logs so enabling logging on proxy requests doesn't seem useful.
 
