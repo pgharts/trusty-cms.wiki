@@ -1,16 +1,29 @@
-When you try to install the radiant gem, if you get this error: 
+It is generally recommended to use the Ubuntu package management system only to get a basic Ruby environment. Then you will use <code>gem</code> to install all your ruby packages.
+
+So to get started, you will need to install these Ubuntu packages: 
 
 <code>
-    extconf.rb:8:in `require’: no such file to load — mkmf (LoadError)
+  $ sudo aptitude install ruby-dev libopenssl-ruby rubygems
 </code>
 
-Then you should install the Ruby development package like this:
+You will also need to install the development package of your database client library, for example in the case of sqlite3:
+<code>
+   $ sudo aptitude install libsqlite3-dev
+</code>
+
+You can now install Rails and Radiant using the <code>gem</gem> command:
 
 <code>
-    $ sudo aptitude install ruby-dev
+   $ sudo gem install rails radiant
 </code>
 
-Once the radiant gem has been installed successfully, you need to add the directory containing the <code>radiant</code> command to your <code>PATH</code>. If you're using Bash, you can add a line like this to your <code>.bashrc</code> file:
+You will also need to install the Ruby wrapper for your database client library, for example:
+
+<code>
+   $ sudo gem install sqlite3-ruby
+</code>
+
+Once radiant has been installed successfully, you need to add the directory containing the <code>radiant</code> command to your <code>PATH</code>. If you're using Bash, you can add a line like this to your <code>.bashrc</code> file:
 
 <code>
     export PATH=$PATH:/var/lib/gems/1.8/gems/radiant-0.8.0/bin
