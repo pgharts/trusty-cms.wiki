@@ -86,8 +86,8 @@ h2(#extensions). Extensions
 ** "Globalize2 Extension":http://blip.tv/file/2764221/ - page translation ("part two screencast":http://blip.tv/file/2799309/)
 ** [[Language Redirect Extension]] - redirect visitors based on language
 ** [[Mailer Extension]] - great for "Contact Us" style mail forms
-** [[MailTo Extension]] 
-** [[Multi Site Extension]] - host multiple domains with a single Radiant instance
+** [[MailTo Extension]]
+** [[Multi Site Extension]] - host multiple domains with a single Radiant instance - see also: [[vhost extension]]
 ** [[Page Attachments Extension]] - upload files to pages - see also: [[Paperclipped Extension]]
 ** [[Paperclipped Extension]] - Great for managing assets such as images, movies, pdf, etc.
 ** [[Reorder Extension]] - change the order of pages
@@ -114,7 +114,7 @@ h2(#howto). How Tos
 
 * [[Accessing Radiant's User Model]]
 * [[Using Radiant as a blog]]
-* [[Hosting Multiple Websites using mod_proxy]] - see also: [[Multi Site Extension]]
+* [[Hosting Multiple Websites using mod_proxy]] - see also: [[Multi Site Extension]] and [[vhost extension]]
 * [[Making a Sitemap]]
 * [[Elegant Page Level CSS]]
 * [[Output All Page Parts]]
