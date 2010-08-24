@@ -1,4 +1,4 @@
-When trying to install the radiant gem, if you get this error: 
+When you try to install the radiant gem, if you get this error: 
 
 <code>
     extconf.rb:8:in `require’: no such file to load — mkmf (LoadError)
@@ -8,4 +8,10 @@ Then you should install the Ruby development package like this:
 
 <code>
     $ sudo aptitude install ruby-dev
+</code>
+
+Once the radiant gem has been installed successfully, you need to add the directory containing the <code>radiant</code> command to your <code>PATH</code>. If you're using Bash, you can add a line like this to your <code>.bashrc</code> file:
+
+<code>
+    export PATH=$PATH:/var/lib/gems/1.8/gems/radiant-0.8.0/bin
 </code>
