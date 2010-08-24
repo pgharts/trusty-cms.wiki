@@ -43,11 +43,9 @@ If you just want a quick and easy overview of the installation process take a lo
 * *Radiant Hosting Providers*
 ** "AVLUX":avlux specializes in Radiant hosting, hosts the Radiant site, and includes complete setup and support with all hosting plans.
 ** "Radiant CMS Hosting":radiantcmshosting is a small, inexpensive hosting outfit.
-** "Radiant Machine":radiantmachine is a full-service hosting solution for Radiant CMS from the creators of Radiant CMS.
 
 [avlux]http://avlux.net
 [radiantcmshosting]http://radiantcmshosting.com/
-[radiantmachine]http://radiant-machine.com/blog/
 
 h2(#basics). The Basics
 
