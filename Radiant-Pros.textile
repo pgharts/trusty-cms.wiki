@@ -279,7 +279,6 @@ h2. Jason Garber
   <dd>
     <ul>
       <li>"Eastern Mennonite University":http://www.emu.edu/</li>
-      <li>"Virginia Society for Human Resources Management":http://virginiashrmstateconference.com</li>
       <li>"Little Grill Collective":http://littlegrillcollective.com</li>
       <li>"RedCloth.org":http://redcloth.org</li>
       <li>"The WeatherVane - EMU student newspaper":http://weathervane.emu.edu/</li>
