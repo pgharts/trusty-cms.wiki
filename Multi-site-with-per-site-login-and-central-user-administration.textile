@@ -16,9 +16,6 @@ radiant --database [mysql|postresql|sqlite3|sqlserver|db2] path/to/project
 sudo rake radiant:freeze:edge && rake radiant:update && rake db:migrate
 </code>
 
-
-</code>
-
-<li>Install a regular Radiant version 9.x latest version.<li>
+<li>Install a regular Radiant version 9.x latest version.</li>
 <li>Install multi_site extension|</li>
 </ul>
