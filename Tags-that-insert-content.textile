@@ -1,0 +1,33 @@
+The simplest of uses for a Radius tag is to insert some content directly in place. For example, the @<r:title/>@ tag, can be used to fetch the title of the current page. Say we had a page called "About us", we might start the page like this:
+
+<pre><code><h1><r:title/></h1>
+<p>Lorem ipsum dolor...</code></pre>
+
+Which would be output as follows:
+
+<pre><code><h1>About us</h1>
+<p>Lorem ipsum dolor...</code></pre>
+
+The nice thing about using the @<r:title/>@ tag, instead of just writing "About us" in the page body, is that if you were to rename the page (e.g. to just "About"), then the heading would be automatically updated.
+
+h2. Single and double tags
+
+*Single tags are self-closing. A couple of examples from HTML include @<img/>@ and @<br/>@.*
+
+The @<r:link/>@ tag is useful for creating a hyperlink to the current page. It can be used in a couple of ways. If you call @<r:link/>@ as a single, self-closing tag, it behaves in a similar fashion to the @<r:title/>@ tag: it inserts the page title, but this time wrapped as a link pointing to the URL of the current page. For a page called "About us", whose URL is @/about-us@, the following:
+
+<pre><code><r:link/></code></pre>
+
+would output:
+
+<pre><code><a href="/about-us">About us</a></code></pre>
+
+If you want to specify the link text, you can just expand it into a double-tag:
+
+<pre><code><r:link>Read more about us</r:link></code></pre>
+
+which gives:
+
+<pre><code><a href="/about-us">Read more about us</a></code></pre>
+
+If you were to update the slug for this page to just @/about@, then any @<r:link>@ tags referring to this page would automatically have their @href@ attribute updated to point to the updated URL.
