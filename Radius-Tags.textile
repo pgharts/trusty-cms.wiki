@@ -1,0 +1,24 @@
+*Introductory paragraph to go here...*
+
+Radiant comes with a useful selection of Radius tags right out the box. This article aims to outline the behavior of a representative cross-section of these tags. Some of them just insert content. Others behave like conditional statements, or allow you to iterate over a collection. Once you have grasped the basics of Radius, you should find that the other tags are fairly self-explanatory.
+
+h2. A few things about Radius
+
+By now, you are hopefully beginning to see some of the power of Radius tags. They do have their limitations though. 
+
+In general, you can use a Radius tag wherever it would be appropriate to use an HTML tag. As the examples so far have shown, it is possible to nest Radius tags *within* other Radius tags, so long as they maintain a relationship as parent/child. On the other hand, it is not acceptable to use a Radius tag to define the *attribute* of another Radius tag. The following example (is pointless anyway, and) would throw an error:
+
+<pre><code># DON'T DO THIS, it breaks!
+<r:children>
+  <r:each limit="<r:count/>"></r:each>
+</r:children></code></pre>
+
+You might be wondering, in that case, how can I use variables or constants within the attributes of a Radius tag? The answer is that you can't.
+
+The syntax of Radius is designed so that it fits within the namespace of XML. So if your text editor has syntax highlighting, then the illegal example above will probably *look* wrong. In the same way that you can't place a Radius tag within the attribute of another Radius tag, HTML doesn't let you put its own tags inside their attributes. 
+
+The following may come as something of a surprise then: you can use Radius tags within the attributes of HTML tags. Radiant will parse the following example just fine:
+
+<pre><code><a href="<r:url/>"><r:title/></a></code></pre>
+
+This is a contrived example, because the @<r:link/>@ tag by itself would produce exactly the same output. However, you may find some circumstances where this quirk comes in useful.
