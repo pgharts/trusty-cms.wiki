@@ -1,0 +1,10 @@
+It is recommended to use the Gentoo package management system to install radiant.
+
+<code>
+  $ sudo emerge radiant
+</code>
+
+You will also need to install support for the specific database you want to use, for example in the case of sqlite3:
+<code>
+   $ sudo emerge sqlite3-ruby
+</code>
