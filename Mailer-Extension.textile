@@ -12,8 +12,8 @@ h2. Introduction
 
 As with many extensions, Mailer is primarily accessed through [[Radius Tags]], these tags roughly correspond to the @form@ and @input@ tags you would use in HTML. Here is a form for a single text input:
 
-<pre><code><r:mailer:form name="simple_text_input">
-  <r:text name="text"/>
+<pre><code><r:mailer:form name='simple_text_input'>
+  <r:text name='text'/>
 </r:mailer:form></code></pre>
 
 The @name@ attributes on the @<r:mailer>@ tags are used to refer to the contents of the mailer while you're processing the form, as we'll see later when we start sending mail.
@@ -24,7 +24,7 @@ So you need three page parts for a Mailer form; one named @mailer@ that contains
 
 h2. Configuration
 
-Before you can start sending mail there are a couple of adjustments needed in @config/environment.rb@. Find the line @config.frameworks -= [ :action_mailer ]@ and change it to just @config.frameworks -= []@. Then head to the bottom of the file and find the line @ResponseCache.defaults[:logger] = ActionController::Base.logger@. Below that line but before the next @end@ add your the email settings for the account you'll use to send mail. For example here is what it might look like to use authenticated SMTP:
+Before you can start sending mail there are a couple of adjustments needed in @config/environment.rb@. Find the line @config.frameworks -= [ :action_mailer ]@ and change it to just @config.frameworks -= []@. Then head to the bottom of the file and find the @config.after_initialize@ block. Inside that block add your the email settings for the account you use to send mail. For example here is what it might look like to use authenticated SMTP:
 
 <pre><code>ActionMailer::Base.smtp_settings = {
   :address => "smtp.example.com",
@@ -42,10 +42,10 @@ Create a new page at the top level of your site (i.e. a child of your "Home" pag
 
 Let's start in the "email" part. For this demonstration I'll keep the mail template simple, but when you're building your own remember you can create templates as elaborate as your inbox can handle; using a part named "email_html" instead of just "email" enables you to use HTML, Markdown or Textile (and CSS) to create complex templates. Here's my simple template:
 
-<pre><code>from: <r:mailer:get name="name"/>, <r:mailer:get name="email"/>
+<pre><code>from: <r:mailer:get name='name'/>, <r:mailer:get name='email'/>
 
 message:
-<r:mailer:get name="message"/></code></pre>
+<r:mailer:get name='message'/></code></pre>
 
 Again tags are used to generate bits of the final content. As you can probably tell, here we "@:get@" the various pieces of user entered data and insert them into the template. Keep in mind the @name@ of the attribute you @:get@ has to match the values in your mailer form. If your name input was called @full_name@ you'd need to @:get@ the @full_name@ instead.
 
@@ -56,17 +56,16 @@ from_field: email
 recipients:
   - you@example.com</code></pre>
 
-An interesting thing to note here is the @from_field: email@ line, which grabs the email address the user entered and addresses the message from their address. That means when you receive an email and hit reply you'll be replying to the sender instead of noreply@example.com
+An interesting thing to note here is the @from_field: email@ line which gets the user entered email address.
 
 And the actual mailer:
 
-<pre><code><r:mailer:form name="contact">
+<pre><code><r:mailer:form name='contact'>
   <fieldset>
     <legend>Enter your contact information and message.</legend>
-    <r:text name="name"/> <label for="name">Name</label><br>
-    <r:text name="email"/> <label for="email">Email</label><br>
-    <label for="message">Message</label><br>
-    <r:textarea name="message"/><br>
+    <label><r:text name='name'/> Name</label><br>
+    <label><r:text name='email'/> Email</label><br>
+    <r:textarea name='message'/><br>
     <input type="submit" value="Send">
   </fieldset>
 </r:mailer:form></code></pre>
@@ -92,13 +91,11 @@ That's better, but have you noticed there isn't any validation on this form? I m
 <pre><code><r:mailer:form name='contact'>
   <fieldset>
     <legend>Enter your contact information and message.</legend>
-    <r:if_error on="name"><span>Name is required.</span></r:if_error>
-    <r:text name="name" required="true"/> <label for='name'>Name</label><br>
-    <r:if_error on="email"><span>Email is required.</span></r:if_error>
-    <r:text name="email" required="true"/> <label for='email'>Email</label><br>
-    <label for='message'>Message</label><br>
-    <r:if_error on="message"><span>Message is required.</span></r:if_error>
-    <r:textarea name="message" required="true"/><br>
+    <r:if_error on='name'><p class="error">Name is required</p></r:if_error>
+    <label><r:text name='name' required='true'/> Name</label><br>
+    <r:if_error on='email'><p class="error">Email is required</p></r:if_error>
+    <label><r:text name='email' required='true'/> Email</label><br>
+    <r:textarea name='message'/><br>
     <input type="submit" value="Send">
   </fieldset>
 </r:mailer:form></code></pre>
@@ -110,13 +107,11 @@ It still doesn't check for properly formatted email addresses but it at least en
 <pre><code><r:mailer:form name="contact">
   <fieldset>
     <legend>Enter your contact information and message.</legend>
-    <r:if_error on="name"><span>Name is required.</span></r:if_error>
-    <r:text name="name" required="true" class="required"/> <label for="name">Name</label><br>
-    <r:if_error on="email"><span>Email is required.</span></r:if_error>
-    <r:text name="email" required="true" class="required email"/> <label for="email">Email</label><br>
-    <label for="message">Message</label><br>
-    <r:if_error on="message"><span>Message is required.</span></r:if_error>
-    <r:textarea name="message" required="true" class="required"/><br>
+    <r:if_error on='name'><p class="error">Name is required</p></r:if_error>
+    <label><r:text name='name' required='true' class='required'/> Name</label><br>
+    <r:if_error on='email'><p class="error">Email is required</p></r:if_error>
+    <label><r:text name='email' required='true' class='requried email'/> Email</label><br>
+    <r:textarea name='message'/><br>
     <input type="submit" value="Send">
   </fieldset>
 </r:mailer:form></code></pre>
