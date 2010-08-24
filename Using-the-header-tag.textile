@@ -61,8 +61,8 @@ You might look at the example above and decide that it is unnecessary to repeat 
 
 <pre><code><r:find url="/blog">
   <r:children:each order="desc">
-    <r:header name="year" restart="month"><h2><r:date format="%Y"></h2></r:header>
-    <r:header name="month"><h3><r:date format="%B"></h3></r:header>
+    <r:header name="year" restart="month"><h2><r:date format="%Y"/></h2></r:header>
+    <r:header name="month"><h3><r:date format="%B"/></h3></r:header>
     <h4><r:title/></h4>
   </r:children:each>
 </r:find></code></pre>
@@ -91,9 +91,9 @@ Using the example site map above, this snippet would output the following:
 
 The @<r:header name="year">@ tag compares its contents with the contents rendered within on the previous iteration, and the @<r:header name="month">@ tag does the same. Each distinctly named instance of the @<r:header>@ tag is unaffected by other instances of the same tag.
 
-The first five pages all render @<h2><r:date format="%Y"></h2>@ as @<h2>2008</h2>@, so this is only output on the first pass. The sixth page was published a year before, so the contents of @<r:header name="year">@ are different from the preceding value, and are output to the page. 
+The first five pages all render @<h2><r:date format="%Y"/></h2>@ as @<h2>2008</h2>@, so this is only output on the first pass. The sixth page was published a year before, so the contents of @<r:header name="year">@ are different from the preceding value, and are output to the page. 
 
-Now lets focus on the @<r:header name="month">@ tag, because this is where things get interesting. The sixth page was published in November 2007, whereas the seventh page was published in November 2006. These two pages are adjacent in the list, so when comparing @<r:header name="month"><h3><r:date format="%B"></h3></r:header>@ we should find the same value: @<h3>November</h3>@. This means that the final page would not output its month, giving something like the following:
+Now lets focus on the @<r:header name="month">@ tag, because this is where things get interesting. The sixth page was published in November 2007, whereas the seventh page was published in November 2006. These two pages are adjacent in the list, so when comparing @<r:header name="month"><h3><r:date format="%B"/></h3></r:header>@ we should find the same value: @<h3>November</h3>@. This means that the final page would not output its month, giving something like the following:
 
 <pre><code><h2>2007</h2>
 <h3>November</h3>
