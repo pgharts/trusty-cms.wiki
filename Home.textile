@@ -172,11 +172,11 @@ h3. Radiant Users Mailing List
 
 h3. IRC
 
-Having trouble using or installing Radiant? Want to share a success story? You can chat with members of the user and developer community in real time in the "#radiantcms":radiantcms channel on irc.freenode.net. You'll need an IRC Client. There's a nice "list of them":irc over on the Ruby on Rails wiki. Additionally, there is the online service "Mibbit":mibbit which gives you an IRC Client in your web browser.
+Having trouble using or installing Radiant? Want to share a success story? You can chat with members of the user and developer community in real time in the "#radiantcms":radiantcms channel on irc.freenode.net. You'll need an IRC Client. There's a nice "list of them":irc over on the Ruby on Rails wiki. Additionally, there is "Freenode Webchat":webchat which gives you an IRC Client in your web browser.
 
 [radiantcms]irc://irc.freenode.net/#radiantcms
 [irc]http://wiki.rubyonrails.com/rails/pages/IRC
-[mibbit]http://www.mibbit.com/
+[webchat]http://webchat.freenode.net/?channels=radiantcms
 
 h2(#users). Radiant in Action
 
