@@ -93,7 +93,7 @@ The Blog extension takes the features of siblings_tags, adds to them and provide
 
 Refer to the [[Blog Extension]] page for more information.
 
-h2. Separate category archives
+h2. Separate category's archive
 
 Without extensions. All articles in one branch. Create an empty new page part, named like a category, in the example kubuntu. Then the category can be listed using something like this:
 
