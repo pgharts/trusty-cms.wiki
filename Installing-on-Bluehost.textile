@@ -1,3 +1,28 @@
+**** now bluehost propose the installation of radiant directly for al list og gem***
+
+Go to Ruby Gem Installer
+
+cherche radiant
+radiant (0.8.1)  	 
+radiant_helper (1.0.8) 		
+
+Install and....
+
+Installation "radiant" Ruby Gem
+
+INFO:  `gem install -y` is now default and will be removed
+INFO:  use --ignore-dependencies to install only the gems you list
+Successfully installed radiant-0.8.1
+1 gem installed
+Installing ri documentation for radiant-0.8.1...
+Installing RDoc documentation for radiant-0.8.1...
+
+best olivier
+**************************************************
+
+
+
+
 I've noticed a lot of people asking about this one (probable because Bluehost is so cheap :) Its pretty similar to many others, but there are a few tricks.
 
 h2. SSH Access, and installing the gem
