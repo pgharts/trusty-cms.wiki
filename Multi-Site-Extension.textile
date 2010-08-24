@@ -81,7 +81,28 @@ If you use this approach, you will have to update the "Domain pattern" for the s
 
 h3. Using Passenger
 
-_To be completed..._
+Some modification in apache :
+sudo vim /etc/apache2/sites-enabled/000-default
+<pre>
+<VirtualHost *:80>
+     ServerName www.mainhost.com
+     ServerAlias test-1.host.com test-2.host.com test-3.host.com
+     DocumentRoot /github/radiant/public
+     RailsEnv development #Use to run application in development mode
+        <Directory />
+            Options FollowSymLinks
+            AllowOverride None
+        </Directory>
+ </VirtualHost>
+</pre>
+
+Configure you host :
+
+*linux
+sudo vim /etc/hosts
+<pre>127.0.0.1       test-1.host.com
+127.0.0.1       test-2.host.com
+127.0.0.1       test-3.host.com</pre>
 
 h3(#domain-patterns). Making "Domain patterns" that work for live and development domains
 
