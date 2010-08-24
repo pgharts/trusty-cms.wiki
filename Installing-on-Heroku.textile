@@ -16,7 +16,7 @@ git clone git://github.com/radiant/radiant.git vendor/radiant
 cd vendor/radiant
 git submodule init
 git submodule update
-rm -rf `find . -mindepth 3 -name .git`
+rm -rf `find . -name .git`
 rm .gitmodules
 cd ../../
 rake gems:install
@@ -43,7 +43,7 @@ git commit -m 'initial commit'
 
 Now you're ready to prepare your application for deployment to Heroku. Start by creating a @.gems@ file in the root of your project which includes the following (note: the Rails gem is not actually needed for Radiant but Heroku's Bamboo stack currently requires it to be listed in your manifest or else your push will be rejected):
 
-<pre><code>rails
+<pre><code>rails --version 2.3.5
 rdiscount
 RedCloth
 will_paginate --version '~> 2.3.11'
