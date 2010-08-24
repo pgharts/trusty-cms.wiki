@@ -1,6 +1,6 @@
 h2. Getting Ready
 
-If you don't want use your Radiant project to follow along with or haven't yet installed Radiant feel free to use the "live demo site":demo. The "*Username*" is "*admin*" and the "*Password*" is "*radiant*"; and don’t worry about breaking anything the entire demo site is reset to a pristine state on the hour. The demo site currently has the [[Roasters template]] installed instead of the "Empty" template that we'll use here, but you should be able to just delete or modify anything in your way.
+If you don't want to use your Radiant project to follow along with or haven't yet installed Radiant feel free to use the "live demo site":demo. The "*Username*" is "*admin*" and the "*Password*" is "*radiant*"; and don’t worry about breaking anything the entire demo site is reset to a pristine state on the hour. The demo site currently has the [[Roasters template]] installed instead of the "Empty" template that we'll use here, but you should be able to just delete or modify anything in your way.
 
 [demo]http://demo.radiantcms.org/admin/login
 
