@@ -64,9 +64,9 @@ h2. Page Type
 
 The Page Type menu is set to "normal" for most cases. However, you can set up blog-style pages using the [[Archive|Archive Extension]] setting, see [[Using Radiant as a Blog]] for more information about setting up archives.
 
-Another page type, "File Not Found", lets you create a [[custom error page|Custom Error Pages]] to use whenever a "404 Not Found" error is being raised. Finally, the "Env Dump" page type is special and used for debugging - it dumps the environment variables under which the Radiant application is running rather than rendering the page contents.
+Another page type, "File Not Found", lets you create a [[custom error page|Custom File Not Found Page]] to use whenever a "404 Not Found" error is being raised. Finally, the "Env Dump" page type is special and used for debugging - it dumps the environment variables under which the Radiant application is running rather than rendering the page contents.
 
-Other Page Types may be added as you [[Install Extensions|Installing Extensions]], refer to that extensions documentation for more information on using those types.
+Other Page Types may be added as you [[install extensions|Installing Extensions]], refer to that extension's documentation for more information on using those types.
 
 h2. Status
 
