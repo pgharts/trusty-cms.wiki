@@ -5,9 +5,18 @@ The purpose of this page is to document the setup of radiant with multisite and 
 <h1>Installation</h1>
 <ul>
 <code>
-% rake radiant:freeze:edge
-% rake radiant:update
-% rake db:migrate
+sudo gem install radiant
+</code>
+
+<code>
+radiant --database [mysql|postresql|sqlite3|sqlserver|db2] path/to/project
+</code>
+
+<code>
+sudo rake radiant:freeze:edge && rake radiant:update && rake db:migrate
+</code>
+
+
 </code>
 
 <li>Install a regular Radiant version 9.x latest version.<li>
