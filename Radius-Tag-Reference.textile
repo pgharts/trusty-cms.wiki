@@ -75,7 +75,7 @@ h3. Usage
 h2(#children-each). @<r:children:each>@
 
 Cycles through each of the children. Inside this tag all page attribute tags
-are mapped to the current child page.
+are mapped to the current child page. Note [offset] requires [limit].
 
 h3. Usage
 
