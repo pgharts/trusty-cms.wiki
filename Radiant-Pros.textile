@@ -192,6 +192,26 @@ h2. Gorilla
   </dd>
 </dl>
 
+h2. Jason Garber
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"radiantcmshosting.com":http://radiantcmshosting.com</dd>
+
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li>"Virginia Society for Human Resources Management":http://virginiashrmstateconference.com</li>
+      <li>"Little Grill Collective":http://littlegrillcollective.com</li>
+      <li>"RedCloth.org":http://redcloth.org</li>
+      <li>"The WeatherVane - EMU student newspaper":http://weathervane.emu.edu/</li>
+      <li>"Four Feet to the Yard":http://www.fourfeettotheyard.com</li>
+      <li>"The Table":http://thetablefellowship.net</li>
+      <li>"Garber Surveying Service":http://www.garbersurveying.com</li>
+    </ul>
+  </dd>
+</dl>
+
 h2. Malamute.dk v/Jørn Schou-Rode
 
 <dl>
