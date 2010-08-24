@@ -35,7 +35,7 @@ h2. ahorn gmbh – agentur für gestaltung und medienproduktion
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
-     <li>"http://www.kohler-gartendesign.de":http://www.kohler-baumkontrolle.de</li>
+     <li>"http://www.kohler-gartendesign.de":http://www.kohler-gartendesign.de</li>
      <li>"http://www.maier-fleischereibedarf.de":http://www.maier-fleischereibedarf.de</li>
    </ul>
   </dd>
