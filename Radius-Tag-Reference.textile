@@ -438,7 +438,7 @@ h3. Usage
   <r:option>...</r:option>
   <r:option>...</r:option>
   ...
-<r:random></code></pre>
+</r:random></code></pre>
 
 h2(#option). @<r:option>@
 
