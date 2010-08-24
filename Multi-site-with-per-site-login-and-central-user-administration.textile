@@ -8,7 +8,7 @@ The purpose of this page is to document the setup of radiant with multisite and 
 <code>
 sudo gem install radiant
 </code>
-
+<li> Edit database.yml inside /config</li>
 <code>
 radiant --database [mysql|postresql|sqlite3|sqlserver|db2] path/to/project
 </code>
@@ -24,8 +24,12 @@ Setup of the multisite and per-site admin
 <ul>
 <li>Install spanners multi site extension</li>
 <code>
-git submodule add git://github.com/spanner/radiant-multi-site-extension.git vendor/extensions/multi_site<br>
+git submodule add git://github.com/spanner/radiant-multi-site-extension.git vendor/extensions/multi_site
+</code>
+<code>
 rake radiant:extensions:multi_site:migrate<br>
+</code>
+<code>
 rake radiant:extensions:multi_site:update<br>
 </code>
 <li>Install spanners scoped admin extension</li>
