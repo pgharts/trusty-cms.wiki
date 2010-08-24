@@ -14,6 +14,8 @@ h2. Installing Page Attachments
 
 <pre><code>./script/extension install page_attachments</code></pre>
 
+(If this fails see the "manual installation instructions":installing-extensions#manual)
+
 Restart your application and/or web server.
 
 h2. Using page_attachments
