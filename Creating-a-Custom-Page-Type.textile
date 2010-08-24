@@ -75,7 +75,8 @@ Create a partial called @/vendor/extensions/tennis/app/views/admin/pages/_player
 <pre><code>- if @page.is_a?(PlayerPage)
   %table.fieldset
     - ['player_first_name', 'player_last_name', 'player_rank'].each do |field|
-      = render :partial => "meta_row", :object => {:field => field, :type => "text_field", :args => [{:class => 'textbox', :maxlength => 100}]}</code></pre>
+      = render :partial => "meta_row",:locals => {:f => self}, :object => {:field => field, :type => "text_field", :args => [{:class => 'textbox', :maxlength => 100}]}</code></pre>
+
 
 This is a quite advanced example of how a partial could look. It it is written in HAML, since all the rest of Radiant uses it, but you can change the ending to @.html.erb@ and use the ERb you know. The first line makes sure the rest is only rendered when the page is a @PlayerPage@. This is needed, since the "shards" functionality currently only allow developers to add functionality for any page type, and we don't want these fields to show up on our ordinary pages. The third line loops through a collection of the three fields we want to be able to edit here. The fourth line uses the existing Radiant partial @meta_row@ to render each field as a nice looking row.
 
