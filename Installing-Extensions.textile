@@ -34,7 +34,7 @@ rake radiant:extensions:help:update</code></pre>
 
 Then restart your application server.
 
-*If you're getting @Could not load extension from file@ errors read the "Note of extension naming":#naming below.*
+*If you're getting @Could not load extension from file@ errors read the "Note on extension naming":#naming below.*
 
 h2(#ray). Using Ray
 
