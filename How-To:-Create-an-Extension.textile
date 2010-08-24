@@ -9,7 +9,7 @@ Compatible with Radiant 0.8.x, 0.9.0
 
 h2. Your Radiant Application
 
-1. If you don't have a Radiant application, or you want to test this with a sample one, create a Radiant application. If you already have one, go direction to "Creating an Extension."
+1. For the sake of a complete example we create a Radiant site. If you already have one you'd like to use, skip to "Creating the Extension."
 
 <code><pre>radiant --database [yourdbtype] /path/to/project/sample</pre></code>
 
