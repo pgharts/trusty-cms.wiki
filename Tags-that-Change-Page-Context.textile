@@ -70,6 +70,8 @@ it would output:
 
 When you use the @<r:find/>@ tag, you should be aware that it is slightly brittle. If you were to change the slug for the "About" page or the "Location" page, then you would have to update the @url@ attribute of the @<r:find/>@ tag above to make it find the corresponding page. On the other hand, if you were to hard code the output of the above example (rather than using the Radius version), you would also have to update the @href@ attribute of the @<a/>@ tags.
 
+See Also: [[Tags that Work with Collections]]
+
 h2. All tags that change the scope
 
 * @<r:page>...</r:page>@
