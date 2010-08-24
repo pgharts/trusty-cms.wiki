@@ -4,4 +4,4 @@ h2. Subscription Systems.
 
 h3. Spreedly
 
-"http://www.spreedly.com":http://www.spreedly.com is a site which manages subscriptions for your. There is also a "Radiant extension":http://github.com/pelargir/radiant-spreedly-extension/tree/master that more tightly integrates management into your radiant admin system
+"http://www.spreedly.com":http://www.spreedly.com is a site which manages subscriptions for you. There is also a "Radiant extension":http://github.com/pelargir/radiant-spreedly-extension/tree/master that more tightly integrates management into your radiant admin system
