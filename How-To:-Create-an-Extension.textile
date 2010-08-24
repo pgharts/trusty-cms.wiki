@@ -43,8 +43,8 @@ and
 
 8. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension:
 replace: 
-<notextile><code>
-  &35; define_routes do |map|<br />
+<notextile>
+  #   define_routes do |map|<br />
   &35;   map.namespace :admin, :member => { :remove => :get } do |admin|<br />
   &35;     admin.resources :queen<br />
   &35;   end<br />
