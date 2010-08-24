@@ -1,3 +1,3 @@
-*_this article is incomplete if you have successfully deployed Radiant to A Small Orange documenting your experience here would be a tremendous help to the Radiant and A Small Orange communities alike._*
+*_this article is incomplete if you have successfully deployed Radiant to HostingRails documenting your experience here would be a tremendous help to the Radiant and the HostingRails communities alike._*
 
 "This may help":http://www.hostingrails.com/forums/wiki_thread/18
