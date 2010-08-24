@@ -10,7 +10,7 @@ From the root of your Radiant project run:
 
 To complete installation, you need to 'install' it by using its Rake task - from the root of your Radiant site run:
 
-<pre><code>rake production radiant:extensions:copy_move:install</code></pre>
+<pre><code>rake production radiant:extensions:copy_move:update</code></pre>
 
 This copies the images that *Copy/Move* uses to the public folder and runs and migrations necessary. Once this is done, you are restart your application server.
 
