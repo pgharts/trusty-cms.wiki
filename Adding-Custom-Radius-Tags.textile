@@ -80,7 +80,7 @@ Create a new directory at @spec/lib@ of your extension, and then create a new fi
 <pre><code>require File.dirname(__FILE__) + '/../spec_helper'
 
 describe 'CustomTags' do
-  scenario :pages
+  dataset :pages
 
   describe '<r:box>' do
     it 'should render the correct HTML' do
@@ -105,8 +105,8 @@ Let's unpack this a bit.
 
 * @require@ grabs and loads the radiant spec framework.  This loads up your radiant instance, and gives you access to all kinds of methods and matchers will need in any specs you may write.
 * @describe CustomTags@ tells us we will be creating a module or class named "CustomTags" (same as our extension name, imagine that).  What goes inside the this describe block are specifications that this class will implement.
-* @scenario :pages@ loads up an RSpec scenario defined by Radiant.  It makes ready a small library of page objects that you can mess around with.  In Radiant a page object is what does the rendering of tags, so we need one if we are going to spec our own tag rendering.
-* @describe <r:box>@ sets up a description content for just this tag.  As you implement other tags in the future, they can have their own section too.
+* @dataset :pages@ loads up an RSpec scenario defined by Radiant.  It makes ready a small library of page objects that you can mess around with.  In Radiant a page object is what does the rendering of tags, so we need one if we are going to spec our own tag rendering.
+* @describe '<r:box>'@ sets up a description content for just this tag.  As you implement other tags in the future, they can have their own section too.
 * @tag=@ defines the text we would type into the radiant page administration screen in order to trigger the tag.
 * @expected=@ defines what we want the output of the tag to be.
 * @pages(:home).should render(tag).as(expected)@ performs the test.  @pages@ is a method added by the @:pages@ scenario that allows us access to page object.  The easiest one to find is the @:home@ page object.  Radiant defines a @render(tag).as(expected)@ matcher for testing tag rendering.  All you have to do is plug in the values and it will let you know if your rendering succeeded or failed.
@@ -188,10 +188,10 @@ You may not always want to specify an icon and a title.  Perhaps your box has a 
 
 Add this to your existing @custom_tags_spec.rb@
 
-<pre><code>it "should have a default icon and allow a blank title" do
-      tag = '<r:box>Content</r:box>'
+<pre><code>  it "should have a default icon and allow a blank title" do
+    tag = '<r:box>Content</r:box>'
 
-      expected = %{<div class="box">
+    expected = %{<div class="box">
   <h2>
     <img src="/images/icons/sadface.png" />
 
@@ -201,8 +201,8 @@ Add this to your existing @custom_tags_spec.rb@
   </div>
 </div>}
 
-      pages(:home).should render(tag).as(expected)
-    end</code></pre>
+    pages(:home).should render(tag).as(expected)
+  end</code></pre>
 
 *(at least firefox does not render the four spaces in the empty title line, so be sure to include them in your spec test)*
 
