@@ -1,3 +1,7 @@
+h2(#license). What License is Radiant released under?
+
+The current MIT license text can be found at "http://github.com/radiant/radiant/blob/master/LICENSE":http://github.com/radiant/radiant/blob/master/LICENSE
+
 h2(#pro-con). Does Radiant Have what I need?
 
 h3. Pros
