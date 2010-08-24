@@ -105,7 +105,7 @@ end</code></pre>
 
 Let's unpack this a bit.
 
-* @require@ grabs and loads the radiant spec framework.  This loads up your radiant instance, and gives you access to all kinds of methods and matchers will need in any specs you may write.
+* @require@ grabs and loads the radiant spec framework.  This loads up your radiant instance, and gives you access to all kinds of methods and matchers useful in any specs you may write.
 * @describe CustomTags@ tells us we will be creating a module or class named "CustomTags" (same as our extension name, imagine that).  What goes inside the this describe block are specifications that this class will implement.
 * @dataset :pages@ loads up an RSpec scenario defined by Radiant.  It makes ready a small library of page objects that you can mess around with.  In Radiant a page object is what does the rendering of tags, so we need one if we are going to spec our own tag rendering.
 * @describe '<r:box>'@ sets up a description content for just this tag.  As you implement other tags in the future, they can have their own section too.
