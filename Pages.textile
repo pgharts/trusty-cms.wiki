@@ -10,7 +10,7 @@ h3. Required Attributes
 
 * *Title* - free form text
 * *Slug* - URL for the page, generated from the page title by default
-* *Breadcrumb* - automatically mirrors the page title
+* *Breadcrumb* - automatically mirrors the page title by default
 
 You can access these page attributes with the @<r:title/>@, @<r:breadcrumb/>@ and @<r:slug/>@ [[Radius Tags]].
 
