@@ -48,7 +48,7 @@ If you just want a quick and easy overview of the installation process take a lo
 
 [avlux]http://avlux.net
 [radiantcmshosting]http://radiantcmshosting.com/
-
+[blog]http://health002.stemmed.sagrado.edu/
 h2(#basics). The Basics
 
 * *[[Getting Started]]*
