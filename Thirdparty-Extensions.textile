@@ -143,7 +143,7 @@ promotion to Production.  Requires radiant edge as of rel. 0.6.9</dd>
 <dt>Language Redirect <small>("git":http://github.com/intinig/radiant_language_redirect_extension/tree/master)</small></dt>
 <dd>Redirects the browser to a different page root based on the accepted locale.</dd>
 
-<dt>Maruku Text Filter <small>("archive":http://www.bjornmichelsen.com/projects/radiant/extensions/maruku_filter/maruku_filter_v01.tar, "docs":http://www.bjornmichelsen.com/projects/radiant/extensions/maruku_filter/)</small></dt>
+<dt>Maruku Text Filter <small>("git":http://github.com/michelsen/radiant-maruku/tree/master)</small></dt>
 <dd>A Markdown variant extension for Radiant</dd>
 
 <dt>MetaWeblog API
