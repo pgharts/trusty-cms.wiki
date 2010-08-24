@@ -1,6 +1,6 @@
 The aim of this article is to give a person unfamiliar with Git a rough guide on how to access extensions, etc. from GitHub.
 
-This guide is based on the "absolutely excellent guide written by Kyle Cordes":1 and that should be the reference you should go to if you need more information. GitHub also has a "useful guide to Git on Windows":2. And, Scott Chacon has made a "Git on Windows":3 screencast over at "GitCasts":4.
+This guide is based on the "absolutely excellent guide written by Kyle Cordes":1 and that should be the reference you should go to if you need more information. GitHub also has a "useful guide to Git on Windows":2. And, Scott Chacon has made a "Git on Windows":3 screencast over at "GitCasts":4, which demonstrates setting up msysgit and some basic Git on Windows workflow.
 
 h2. Installing msysgit
 
