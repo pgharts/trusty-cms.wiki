@@ -527,6 +527,26 @@ h2. Sofa Design
   <dd>"http://www.sofa-design.net/":http://www.sofa-design.net/</dd>
 </dl>
 
+h2. Spurr&#8217;d, Inc.
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"www.spurrd.com":http://spurrd.com</dd>
+  <dd>Paul du Coudray</dd>
+  
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li>"www.lowdownapp.com":http://lowdownapp.com/</li>
+      <li>"www.myschoolbinder.com":http://myschoolbinder.com</li>
+      <li>"www.diopa.org":http://diopa.org (with "Sean Cribbs":http://prime-motif.com)</li>
+      <li>"www.taosnewmexico.com/":http://www.taosnewmexico.com/</li>
+      <li>"www.spurrd.com":http://spurrd.com</li>
+      <li>"www.artofthesong.org":http://artofthesong.org/</li>
+    </ul>
+  </dd>
+</dl>
+
 h2. Steven Southard
 
 <dl>
