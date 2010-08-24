@@ -4,7 +4,7 @@ h2. Installation
 
 From the root of your Radiant project run:
 
-<pre><code>./script/install copy_move</code></pre>
+<pre><code>./script/extension install copy_move</code></pre>
 
 (If that fails try the "manual installation method":installing-extensions#manual)
 
