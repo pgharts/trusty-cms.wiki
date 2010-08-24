@@ -69,6 +69,7 @@ Refer to the [[Comments Extension]] page for more information.
 h2. Tagging
 
 Refer to the [[Tags Extension]] page for more information.
+Also available is the "Taggable Extension":http://github.com/spanner/radiant-taggable-extension .
 
 h2. Next/Previous Radius Tags
 
