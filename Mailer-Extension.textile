@@ -4,6 +4,16 @@ If this is a brand new Radiant installation or you haven't previously installed 
 
 !{max-width:667px}http://img.skitch.com/20090410-byq6upwr81j88c2nq7b9y2gf5j.png!
 
+h2. Installation
+
+From the root of your Radiant project run:
+
+<pre><code>./script/extension install mailer</code></pre>
+
+(If this fails see the "manual installation instructions":installing-extensions#manual)
+
+Then restart your application server.
+
 h2. Introduction
 
 As with many extensions, Mailer is primarily accessed through [[Radius Tags]], these tags roughly correspond to the @form@ and @input@ tags you would use in HTML. Here is a form for a single text input:
