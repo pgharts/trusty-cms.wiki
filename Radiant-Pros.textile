@@ -458,6 +458,24 @@ h2. supergloo, inc
   </dd>
 </dl>
 
+h2. Steven Southard
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>
+    "http://www.stevensouthard.com/":http://www.stevensouthard.com
+  </dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li><a href="http://www.daddyhinkles.com/">daddyhinkles.com</a></li>
+      <li><a href="http://www.hennyspoodles.com/">hennyspoodles.com</a></li>
+      <li><a href="http://www.stevensouthard.com/">stevensouthard.com</a></li>
+    </ul>
+  </dd>
+</dl>
+
+
 
 h2. Voltaic Commerce
 
