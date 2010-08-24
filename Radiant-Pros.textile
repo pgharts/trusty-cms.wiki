@@ -201,7 +201,7 @@ h2. Digital Pulp, Inc.
   </dd>
 </dl>
 
-h2. Benny Degezelle
+h2. Gorilla webdesign
 
 <dl>
   <dt>Company Info</dt>
@@ -340,4 +340,4 @@ h2. PeRo ICT Solutions
 <dl>
   <dt>Company Info</dt>
   <dd>Peter Berkenbosch</dd> 
-  <d
+  %3
