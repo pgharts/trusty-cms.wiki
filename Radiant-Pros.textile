@@ -201,6 +201,7 @@ h2. Digital Pulp, Inc.
       <li>"The Visiting Nurse Service of New York":http://www.vnsny.org</li>
       <li>"Communications of the ACM":http://cacm.acm.org</li>
       <li>"Partners in Care":http://www.partnersincareny.org</li>
+      <li>"ShoreBank":http://www.sbk.com</li>
     </ul>
   </dd>
 </dl>
