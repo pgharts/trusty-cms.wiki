@@ -59,7 +59,7 @@ h2(#naming). Note on extension directory naming
 
 If you used Radiant's built-in @./script/extension install@ command or Ray you can ignore this section as it only applies to manual installation.
 
-In order to correctly load extensions, Radiant needs that the extension's directory name matches the extension's (class) name.
+In order to correctly load extensions, Radiant needs the extension's directory name to match the extension's (class) name.
 
 The matching rule is the standard Rails camelcase <-> snakecase rule. For example, for an extension called "Foo" the extension directory name must be named "foo".  And for an extension named "FooBar", the directory name must be "foo_bar".  If you fail to follow this convention, Radiant will fail to load the extension and the application won't start. You'll get an error when migrating the database like:
 
