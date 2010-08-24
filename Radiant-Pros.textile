@@ -18,6 +18,8 @@ h2. AgileStyle Inc.
       <li><a href="http://www.aspb.ab.ca">http://www.aspb.ab.ca</a></li>
       <li><a href="http://www.canadianaerialapplicators.com">http://www.canadianaerialapplicators.com</a></li>
       <li><a href="http://www.casawise.ca">http://www.casawise.ca</a></li>
+      <li><a href="http://www.cslacongress2010.ca">http://www.cslacongress2010.ca</a></li>
+      <li><a href="http://www.raqabellydance.com">http://www.raqabellydance.com</a></li>
     </ul>
   </dd>
 </dl>
