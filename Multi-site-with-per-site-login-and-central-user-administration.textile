@@ -3,37 +3,34 @@ The purpose of this page is to document the setup of radiant with multisite. Wit
 
 <h2>Radiant edge installation</h2>
 
-<li>Install a regular Radiant version 9.x edge latest version and edit database.yml</li>
+#Install a regular Radiant version 9.x edge latest version and edit database.yml
 
-<code> 
-	sudo gem install radiant
-  	radiant --database [mysql|postresql|sqlite3|sqlserver|db2] 
-  	path/to/project
-  	cd /path/to/project
- 	vi /config/database.yml
-    rake radiant:freeze:edge 
-    rake radiant:update
-  	rake db:migrate
-</code>
+<code> sudo gem install radiant </code>
+<code> radiant --database [mysql|postresql|sqlite3|sqlserver|db2] path/to/project </code>
+<code> cd /path/to/project </code>
+<code> vi /config/database.yml </code>
+<code> rake development db:bootstrap </code>
+<code> rake radiant:freeze:edge && rake radiant:update && rake db:migrate </code>
 
 <h2> Setup hosts file &amp; Git </h2>
 
-<li>Edit your hosts file ( on OSX /etc/hosts) and add below line </li>
+#Edit your hosts file ( on OSX /etc/hosts) and add like below line to add domains 
 
 <code> sudo vi /etc/hosts </code>
 <code>127.0.0.1  domain1 domain2 domain3 admin </code>
 
-<li>Inside your /path/to/project initialize GIT</li>
+#Inside your /path/to/project initialize GIT
 
 <code> git init .</code>
 
 <h2>Multisite and scoped admin extensions</h2>
-<li>Install spanners multi site extension</li>
+#Install spanners multi site extension
 
 <code> git submodule add git://github.com/spanner/radiant-multi-site-extension.git vendor/extensions/multi_site </code> 
-<code> rake radiant:extensions:multi_site:migrate </code> <code> rake radiant:extensions:multi_site:update </code>
+<code> rake radiant:extensions:multi_site:migrate </code> 
+<code> rake radiant:extensions:multi_site:update </code>
 
-<li>Install spanners scoped admin extension</li>
+#Install spanners scoped admin extension
 
 <code> git submodule add git://github.com/spanner/radiant-scoped-admin-extension.git vendor/extensions/scoped_admin </code> 
 <code> rake radiant:extensions:scoped_admin:migrate</code>
@@ -41,7 +38,7 @@ The purpose of this page is to document the setup of radiant with multisite. Wit
 <h2>Setup radiant and create domains</h2>
 Now the basics are setup, we should create our domains inside radiant, first we start the radiant project inside /path/to/project
 
-<li>Start radiant</li>
+#Start radiant
 
 <code> /script/server -e production</code>
-<li>Go to the multisite page</li>
+#Go to the multisite page
