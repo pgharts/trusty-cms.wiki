@@ -98,7 +98,7 @@ production:
 
 All we care about is the production environment but having the other two as sqlite databases allows tests to pass and avoid potential problems if you forget to specify production when installing extensions. 
 
-Because we're working from the command line you'll need to edit @config/database.yml@ using something like vim or emacs. If you feel more comfortable you can use FTP to get and end the file locally.
+Because we're working from the command line you'll need to edit @config/database.yml@ using something like vim or emacs. If you feel more comfortable you can use FTP to get and edit the file locally.
 
 Once your configuration is setup we can bootstrap the site. For me, radiant didn't work well as a gem so I always freeze radiant:
 
