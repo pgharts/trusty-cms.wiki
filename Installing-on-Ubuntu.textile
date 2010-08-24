@@ -5,6 +5,7 @@ When trying to install the radiant gem, if you get this error:
 </code>
 
 Then you should install the Ruby development package like this:
+
 <code>
     $ sudo aptitude install ruby-dev
 </code>
