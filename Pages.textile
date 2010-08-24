@@ -70,7 +70,7 @@ Other Page Types may be added as you [[Install Extensions|Installing Extensions]
 
 h2. Status
 
-The Status menu determines the page's visibility. You can also set up Radiant tags that iterate over children of a particular page returning only those with a particular status. Only "Published" pages will be visible on the live site by default. "Draft" and "Reviewed" states can be used if you are creating documentation as part of a team to track a page's peer review progress, as well as possibly within the site itself using the aforementioned Radiant tags. "Hidden" pages are, as their name suggests, not visible on the live site and also stand aside from the draft/reviewed/published progression. All this said, for many sites you probably won't want to do anything except set the page status to "Published" once you've filled in the body text.
+The Status menu determines the page's visibility. You can also set up Radiant tags that iterate over children of a particular page returning only those with a particular status. Only "Published" pages will be visible on the live site by default. "Draft" and "Reviewed" states can be used if you are creating documentation as part of a team to track a page's peer review progress, as well as possibly within the site itself using the aforementioned Radiant tags. "Hidden" pages are, as their name suggests, not visible on the live site and also stand aside from the draft/reviewed/published workflow. All this said, for many sites you probably won't want to do anything except set the page status to "Published" once you've filled in the body text.
 
 If a page isn’t showing up or links to it give a "page not found" response make sure its status is set to "published"!
 
