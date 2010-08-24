@@ -64,7 +64,7 @@ Now you can use the @radiant@ command to generate a new site by running:
   rake db:bootstrap
 </code></pre>
 
-When asked if you want to destroy any data in the database enter @y@ and press return, you don't even have a database yet so there is nothing to worry about being destroyed. Enter your name (i.e. Joe Smith), username (i.e. joe) and password when prompted. If you intend to follow along with the [[Getting Started]] article you should choose the "Empty" template by entering @1@ and pressing return, otherwise enter the number appropriate to the template you'd like to use.
+When asked if you want to destroy any data in the database enter @y@ and press return, you don't even have a database yet so there is nothing to worry about being destroyed. Enter your name (i.e. Joe Smith), username (i.e. joe) and password when prompted. If you intend to follow along with the [[Getting Started]] article you should choose the "Empty" template by entering @1@ and pressing return, otherwise enter the number corresponding to the template you'd like to use.
 
 h3. Start Radiant
 
