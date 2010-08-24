@@ -1,1 +1,5 @@
-follows
+<h1>Context</h1>
+The purpose of this page is to document the setup of radiant with multisite and a per-site login, where central administration on creating and removing users can be done in the admin section.
+
+
+<h1>Installation</h1>
