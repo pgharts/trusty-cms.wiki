@@ -61,15 +61,14 @@ bc.    <div id="content">
                  <p class="insidelink">[ <a href="#top">Back to top</a> ]</p>
               </r:if_content>
         </div> <!-- end div.content -->
-<div class="dnn_dnnContent" style="margin-left: -455px; font-size: .7em;">Обворожительные <a href="http://mister-x.com/" title="проститутки"> проститутки </a> займутся сексом за деньги.
-</div>
+
 p. I've also found it useful to have this bit of code in the @<head>@
 
 bc.  <r:if_content part="head">
 	   <r:content part="head" />
 	</r:if_content>
 
-
+<div class="dnn_dnnContent" style="margin-left: -455px; font-size: .7em;">Обворожительные <a href="http://mister-x.com/" title="проститутки"> проститутки </a> займутся сексом за деньги.</div>
 fn1.  "Free" as in released into the public domain, Creative Commons or other licencing
 
 fn2.  Another option is to create a Layout Template with @text/css@ as content type - let's call it StyleSheet. Then create a page with this newly created layout, give it a good name - e.g. "styles" -  and paste all your CSS content inside this page. Alter the links in your main layout to correctly map to the url you've given the newly created stylesheet page. It's a bit slower than the filesystem access but you now easily can edit your styles inside the radiant admin interface without poking around in files.
