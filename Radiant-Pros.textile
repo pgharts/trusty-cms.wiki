@@ -18,6 +18,29 @@ h2. AgileStyle Inc.
   </dd>
 </dl>
 
+h2. ahorn gmbh – agentur für gestaltung und medienproduktion
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.ahorngmbh.de":http://www.ahorngmbh.de</dd>
+ <dd>Based in Germany, St. Leon-Rot near Waldorf</dd>
+  <dd>
+    <ul>
+     <li>Webdesign, Typography</li>
+     <li>HTML/CSS/Javascript (Front-End Development)</li>
+     <li>Expertise in upcoming web standards such as HTML5</li>
+     <li>Pioneering the mobile web</li>
+   </ul>
+  </dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+     <li>"http://www.kohler-baumkontrolle.de":http://www.kohler-baumkontrolle.de</li>
+     <li>"http://www.fruehlingbitte-naturseifen.de":http://www.fruehlingbitte-naturseifen.de</li>
+   </ul>
+  </dd>
+</dl>
+
 h2. AVLUX Enterprises, LLC
 
 <dl>
@@ -81,16 +104,6 @@ h2. Chariot Solutions
   </dd>
 </dl>
 
-h2. marginLeft
-
-<dl>
-    <dt>Company Info</dt>
-    <dd>"marginLeft.com":http://www.marginleft.com</dd>
-    <dd>mail [at] marginleft [dot] com</dd>
-    <dt>Radiant Sites</dt>
-    <dd><ul><li><a href="http://crsf.umaine.edu">Center for Research on Sustainable Forests</a></li>
-            <li><a href="http://www.fusesource.com">Fuse Source - Progress Software</a><em> Collaboration with Chariot Solutions</em></li></ul></dd></dl>
-
 h2. Co+Høgh
 
 <dl>
@@ -108,6 +121,35 @@ h2. Co+Høgh
       <li><a href="http://www.nrgi-innovation.dk/">www.nrgi-innovation.dk</a></li>
     </ul>
 
+  </dd>
+</dl>
+
+h2. Datanomisch LTD
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.datanomisch.de/":http://www.datanomisch.de/</dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li>"http://www.cbr-companies.de/":http://www.cbr-companies.de/</li>
+      <li>"http://www.alster-lasik.de/":http://www.alster-lasik.de/</li>
+      <li>"http://www.hg-ingenieure.de/":http://www.hg-ingenieure.de/</li>
+      <li>"http://www.datanomisch.de/":http://www.datanomisch.de/</li>
+    </ul>
+  </dd>
+</dl>
+
+h2. Denis Pankratov
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.crime-research.org/":http://www.crime-research.org/</dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li>"http://www.safahalal.ru/":http://www.safahalal.ru/</li>
+    </ul>
   </dd>
 </dl>
 
@@ -175,6 +217,16 @@ h2. Manic Development
     </ul>
   </dd>
 </dl>
+
+h2. marginLeft
+
+<dl>
+    <dt>Company Info</dt>
+    <dd>"marginLeft.com":http://www.marginleft.com</dd>
+    <dd>mail [at] marginleft [dot] com</dd>
+    <dt>Radiant Sites</dt>
+    <dd><ul><li><a href="http://crsf.umaine.edu">Center for Research on Sustainable Forests</a></li>
+            <li><a href="http://www.fusesource.com">Fuse Source - Progress Software</a><em> Collaboration with Chariot Solutions</em></li></ul></dd></dl>
 
 h2. Nedforce
 
@@ -325,6 +377,25 @@ h2. Scullytown
   </dd>
 </dl>
 
+h2. Screen Concept
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.screenconcept.ch":http://www.screenconcept.ch</dd>
+  <dd>Wir machen Unternehmen und Marken intuitiv erlebbar.</dd>
+  <dd>info AT screenconcept DOT ch</dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+     <li>"http://www.echt-vonrotz.ch":www.echt-vonrotz.ch</li>
+     <li>"http://www.mbbarter.ch":www.mbbarter.ch</li>
+     <li>"http://www.vorstadt14.ch":http://www.vorstadt14.ch</li>
+     <li>"http://www.schnellmann-group.ch":www.schnellmann-group.ch</li>
+     <li>"http://www.screenconcept.ch":http://www.screenconcept.ch</li>
+   </ul>
+  </dd>
+</dl>
+
 h2. Simplificator GmbH
 
 <dl>
@@ -383,56 +454,3 @@ h2. Voltaic Commerce
     </ul>
   </dd>
 </dl>
-
-
-h2. Datanomisch LTD
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.datanomisch.de/":http://www.datanomisch.de/</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"http://www.cbr-companies.de/":http://www.cbr-companies.de/</li>
-      <li>"http://www.alster-lasik.de/":http://www.alster-lasik.de/</li>
-      <li>"http://www.hg-ingenieure.de/":http://www.hg-ingenieure.de/</li>
-      <li>"http://www.datanomisch.de/":http://www.datanomisch.de/</li>
-    </ul>
-  </dd>
-</dl>
-
-h2. Denis Pankratov
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.crime-research.org/":http://www.crime-research.org/</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"http://www.safahalal.ru/":http://www.safahalal.ru/</li>
-    </ul>
-  </dd>
-</dl>
-
-h2. ahorn gmbh – agentur für gestaltung und medienproduktion
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.ahorngmbh.de":http://www.ahorngmbh.de</dd>
- <dd>Based in Germany, St. Leon-Rot near Waldorf</dd>
-  <dd>
-    <ul>
-     <li>Webdesign, Typography</li>
-     <li>HTML/CSS/Javascript (Front-End Development)</li>
-     <li>Expertise in upcoming web standards such as HTML5</li>
-     <li>Pioneering the mobile web</li>
-   </ul>
-  </dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-     <li>"http://www.kohler-baumkontrolle.de":http://www.kohler-baumkontrolle.de</li>
-     <li>"http://www.fruehlingbitte-naturseifen.de":http://www.fruehlingbitte-naturseifen.de</li>
-   </ul>
-  </dd>
-</dl> 
