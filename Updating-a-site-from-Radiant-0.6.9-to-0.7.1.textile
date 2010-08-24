@@ -5,6 +5,7 @@ h2. The simple upgrade path
 The following instructions are taken from the "release notes for Radiant 0.7.1":http://radiantcms.org/blog/archives/2009/02/15/radiant-0-7-1---engraving-release-bugfixes/
 
 <ol>
+<li>To install use the gem command (with ‘sudo’ as necessary): <pre><code>gem install radiant</code></pre></li>
 <li>Change the RADIANT_GEM_VERSION constant in config/environment.rb to “0.7.1” or remove it altogether.</li>
 <li>Update the Radiant assets in your project:<pre><code>rake radiant:update</code></pre></li>
 <li>Copy your customizations back into config/environment.rb, if necessary.</li>
