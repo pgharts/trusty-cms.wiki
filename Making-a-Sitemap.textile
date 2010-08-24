@@ -61,21 +61,26 @@ h3. Step Three
 Like with the basic Sitemap page, the magic happens in the @xml_sitemapper@ snippet which needs to be created with the following content:
 
 <pre><code><r:children:each by="title" order="asc">
-  <r:unless_content part="no-map">
-    <url>
-      <loc>http://yourdomain.com<r:url /></loc>
-      <lastmod><r:date format="%Y-%m-%d" /></lastmod>
-      <changefreq>
-        <r:if_content part="changefreq">
-          <r:content part="changefreq" />
-        </r:if_content>
-        <r:unless_content part="changefreq">weekly</r:unless_content>
-      </changefreq>
-    </url>
-    <r:snippet name="xml_sitemapper" />
-  </r:unless_content>
+	<r:unless_content part="no-map">
+		<url>
+			<loc>http://yourdomain.com<r:url /></loc>
+			<lastmod><r:date format="%Y-%m-%d" /></lastmod>
+			<changefreq>
+				<r:if_content part="changefreq">
+					<r:content part="changefreq" />
+				</r:if_content>
+				<r:unless_content part="changefreq">weekly</r:unless_content>
+			</changefreq>
+			<r:if_content part="priority">
+				<priority>
+					<r:content part="priority" />
+				</priority>
+			</r:if_content>
+		</url>
+		<r:snippet name="xml_sitemapper" />
+	</r:unless_content>
 </r:children:each></code></pre>
 
-The @no-map@ page part has the same meaning of the simpler sitemapper snippet, while the @changefreq@ page part is used to override the default for the changefreq property (weekly). Don't forget to change the part @http://yourdomain.com<r:url/>@ to match your domain name.
+The @no-map@ page part has the same meaning of the simpler sitemapper snippet. The @changefreq@ page part is used to override the default for the changefreq property (weekly). The @priority@ page part is used to override the default for the (optional) priority property (0.5), when this page part is added, fill in a value in the range of (0.0 to 1.0). Don't forget to change the part @http://yourdomain.com<r:url/>@ to match your domain name.
 
 In some cases the recursive nature of this recipe may produce a SQL error: "stack level too deep" as it does on my Dreamhost'ed Radiant site. See "MySQL SystemStackError: stack level too deep:":http://lists.radiantcms.org/pipermail/radiant/2007-September/006434.html for a discussion. I don't know a work-around for the Dreamhost case because I have no control over the DB server.
