@@ -128,7 +128,7 @@ promotion to Production.  Requires radiant edge as of rel. 0.6.9</dd>
 <dt>Flickr Tags <small>("github":http://github.com/santry/flickr_tags)</small></dt>
 <dd>Provides a tag for embedding a Flickr slideshow like the one in "my portfolio":http://seansantry.com/portfolio.</dd>
 
-<dt>Gallery <small>("home":http://gravityblast.com/projects/radiant-gallery/, "git":http://github.com/pilu/radiant-gallery/tree/master)</small></dt>
+<dt>Gallery <small>("home":http://gravityblast.com/projects/radiant-gallery/, "git":http://github.com/hairballopolis/radiant-gallery/)</small></dt>
 <dd>The Gallery extension allows Radiant to manage galleries of images.</dd>
 
 <dt>Guestbook <small>("home":http://www.alchemy25.de/projects/guestbook/)</small></dt>
