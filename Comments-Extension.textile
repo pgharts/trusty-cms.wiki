@@ -7,6 +7,10 @@ Add git hub as a gem source (if you have not already). Then install the will pag
 <pre><code>sudo gem sources -a http://gems.github.com
 sudo gem install mislav-will_paginate</code></pre>
 
+Now add following to config/environment.rb:
+
+<pre><code> config.gem 'will_paginate', :version => '~> 2.3.11', :source => 'http://gemcutter.org'</code></pre>
+
 For Site5 (and possibly other shared hosting):
 Navigate to vendor/plugins
 <pre><code>git clone git://github.com/mislav/will_paginate.git</code></pre>
@@ -16,13 +20,25 @@ h2. Install fastercsv
 
 <pre><code>sudo gem install fastercsv</code></pre>
 
+h2. Other
+
+Comments needs action mailer, so uncomment "config.frameworks -= [ :action_mailer ]" in /config/environment.rb.
+
 h2. Install the Comments Extension
 
 <pre><code>./script/extension install comments</code></pre>
 
 (If this fails follow the "manual installation instructions":installing-extensions#manual)
 
-This will have created three snippets you can use and added the ability to enable or disable comments on every page. Not to mention comment administration. For more info check out the "readme.":http://github.com/ntalbott/radiant-comments/tree/master
+This will have created three snippets you can use.
+
+h2. Enable Comments
+
+Add comments snippet to layout.
+
+Enable comments on the page you want to.
+
+For more info check out the "readme.":http://github.com/ntalbott/radiant-comments/tree/master
 
 (This and some other repositories are a bit outdated for radiant 0.7.1, I'm using "sjlombardo's fork":http://github.com/sjlombardo/radiant-comments/tree/master successfully)
 
