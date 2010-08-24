@@ -39,12 +39,12 @@ Installing Ruby Enterprise Edition is pretty simple. Start by installing the pac
 
 Although REE doesn't actually depend on @libsqlite3-dev@ I threw it in so that when the REE installer gets to the "installing useful libraries" phase it will be able to successfully install the @sqlite3-ruby@ Gem.
 
-Now we're ready to download and install REE. *20090201* is the current release, but make sure you check the "Phusion website for a more recent release":ree_download it appears a new release is coming up soon.
+Now we're ready to download and install REE. *20090610* is the current release, but make sure you check the "Phusion website for a more recent release":ree_download it appears a new release is coming up soon.
 
   cd /usr/local/src
-  wget http://rubyforge.org/frs/download.php/51100/ruby-enterprise-1.8.6-20090201.tar.gz
-  tar xzvf ruby-enterprise-1.8.6-20090201.tar.gz
-  cd ruby-enterprise-1.8.6-20090201
+  wget http://www.rubyenterpriseedition.com/ruby-enterprise-1.8.6-20090610.tar.gz
+  tar xzvf ruby-enterprise-1.8.6-20090610.tar.gz
+  cd ruby-enterprise-1.8.6-20090610
   ./installer
 
 I install REE into @/opt/ree@ and will assume that location for the rest of the article. Now we need to tell the system to look in the REE @bin@ directory.
