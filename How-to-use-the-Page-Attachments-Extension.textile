@@ -47,7 +47,7 @@ If you're using ImageScience as a user without a home directory, you may see thi
 
 This is caused by RubyInline not having a place to store its generated files and can be easily fixed by specifying a path in your environment file like so:
 
-<pre><code>ENV['INLINEDIR'] = File.join(RAILS_ROOT,'tmp','ruby_inline')</pre></code>
+<pre><code>ENV['INLINEDIR'] = File.join(RAILS_ROOT,'tmp','ruby_inline')</code></pre>
 
 h4. Admin::PagesController undefined
 
