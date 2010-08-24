@@ -31,7 +31,7 @@ The syntax of Radius is designed so that it fits within the namespace of XML. So
 
 *Radius tags fall into four categories:*
 
-* *[[Tags that Insert Content]]* are the self-closing style tags, like @<r:title/>@, and refer to the different "page attributes":pages#attributes. @<r:link>@ is a notable exception the self-closing rule since it can act as both a self-closing and container element.
+* *[[Tags that Insert Content]]* are the self-closing style tags, like @<r:title/>@, and refer to the different "page attributes":pages#attributes or content. @<r:link>@ is a notable exception the self-closing rule since it can act as both a self-closing and container element.
 * *[[Tags that Change the Scope]]* are the container style tags, like @<r:parent>...</r:parent>@, and control from which page the contained tags get their content.
 * *[[Conditional Tags]]* are the container style tags that begin with @<r:if_@ or @<r:unless_@, like, @<r:if_content>we have a body part</r:if_content>@ and only render their containing elements when the condition is successfully met.
 * *[[Tags that Work with Collections]]* are the container style tags that don't fit into another category, like @<r:children>...</r:children>@ and operate on one or more pages at a time.
