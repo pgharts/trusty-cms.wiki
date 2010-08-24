@@ -6,4 +6,4 @@ Layouts are written in whatever language is appropriate for the content type you
 
 h2. Edit Layout UI
 
-!{max-width:667px}http://img.skitch.com/20090409-ky14hct5cfcuuwjg5kjd71pnc.jpg!
+!{max-width:667px}http://img.skitch.com/20090409-g9pt1394cx8utmm14g58x5bq55.png!
