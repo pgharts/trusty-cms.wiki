@@ -32,6 +32,7 @@ If you just want a quick and easy overview of the installation process take a lo
 ** [[A Small Orange|Installing on A Small Orange]]
 ** [[Bluehost|Installing on Bluehost]]
 ** [[Dreamhost Using SSH|Installing on Dreamhost Using SSH]]
+** [[Installing on Heroku]]
 ** [[HostingRails|Installing on HostingRails]]
 ** [[Prime Hosting|Installing on Prime Hosting]]
 ** [[Site5|Installing on Site5]]
