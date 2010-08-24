@@ -1,0 +1,153 @@
+After you have installed Radiant, you need to do a few things to create your first page and to style it.  This article shows you how to set up a simple site that is created using the "empty" template of Radiant.
+
+This article was first posted on "http://notepad.onghu.com/2007/5/26/hello-world-using-radiant-cms":http://notepad.onghu.com/2007/5/26/hello-world-using-radiant-cms.
+
+h2. Pre-requisites
+
+# Install Radiant as per [[Creating your first Radiant project]]
+# Create one project with any of the blog templates (option 2 or 3 when db:bootstrap asks which database template to use) this is where we shall steal some code from. Remember to create the database and adjust the database properties in the @database.yml@
+# Create your 'empty project'. Remember to create the database and adjust the database properties in the @database.yml@
+
+If there's a need, I could elaborate the first 3 steps further but I think it should be quite easy to follow those steps through.
+
+*Those steps were a bit confusing to me, and i'm a quite experienced radianteer.. rewrote them a bit, use what you like. Benny*
+
+*MS: Noted - will compare & re-arrange these a bit*
+
+h2. Adding to the Empty Project
+
+Since it took me a while to figure out how to create the first Radiant page, I decided to document that process here for reference.
+
+If you have created a Radiant site and run db:bootstrap and started the server, you are ready to log in.  Go to the admin location of your website, at /admin (so if you're running it locally, http://localhost:3000/admin).
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/01_go_to%20the_site.png!
+
+Using the password and user name that you created for the administrator in the steps above, log in to the site.  You will see the blank Radiant site page.
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/02_default_radiant.png!
+
+h2. Step 1: Create a new layout
+
+Click on the "Layouts" tab.  This brings up an empty list of layouts.
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/03_create_layout.png!
+
+Then, click on "New Layout".  This will bring up the page for editing the Layout.
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/04_edit_layout.png!
+
+Give your new layout a name such as "page_style" and fill in stuff that you can copy from a standard HTML web page.  Ideally, you should also use some Radius tags in the creation.  To cut short the guesswork at this point, I basically stole from the Blog Radiant project that I had installed.  This is the cut down code that I copied from there.
+
+<pre><code><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html>
+  <head>
+    <title><r:title /></title>
+    <link href="/rss/" rel="alternate" title="RSS" type="application/rss+xml" />
+    <link rel="stylesheet" type="text/css" href="/styles.css" />
+  </head>
+  <body>
+    <div id="page">
+      <div id="main">
+        <div id="content-wrapper">
+          <div id="content">
+            <r:unless_url matches="^/$"><h1><r:title /></h1></r:unless_url>
+            <r:content />
+            <r:if_content part="extended">
+            <div id="extended">
+              <r:content part="extended" />
+            </div>
+            </r:if_content>
+            <r:if_url matches="^/articles/\d{4}/\d{2}/\d{2}/.+"><r:unless_url matches="-archives/$">
+                <p class="info">Posted by <r:author /> on <r:date /></p>
+                </r:unless_url>
+            </r:if_url>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html></code></pre>
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/05_create_layout.png!
+
+You could also use Snippets, but we're not going to go there yet.  Click on "Create Layout" to, err, create the layout.  It should now show the "page_style" layout in the list of layouts.
+
+h2. Step 2: Create a layout for the stylesheet
+
+Click on "New Layout" and give it a name such as "stylesheet".  Then, click on the "More" link below the Name field and enter @text/css@ in the Content-type field there.  In the Body of the layout, simply enter the following which means that the content of the file that uses this layout is passed up.
+
+<pre><code><r:content /></code></pre>
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/06_stylesheet.png!
+
+After you click on "Create Layout" it will be saved and will be shown in the list.
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/07_our_layouts.png!
+
+h2. Step 3: Add the main page
+
+You already have a layout that can be used as the base layout for pages in your site.  Go to the "Pages" tab of your admin site - the list is empty since we have not created any pages yet.
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/08_add_pages.png!
+
+Click on "New homepage" to create the first page.  Give the page a title, something like "Hello, World" and then fill out things that will be rendered as the page.  I have set the formatting filter to "Textile" and added some text as below
+
+<pre><code>h1. Hello!
+
+This is the first page in the sample site.  
+It uses Radiant and uses @Textile@ for the markup.
+
+h2. Creating a List
+
+Using @Textile@, a list is easily created.  I'd like to say Hello to
+
+ * My family
+ * My friends
+ * My world
+
+h1. Another Level 1 heading</code></pre>
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/09_new_home_page.png!
+
+Now, in the bottom bar, select the Layout as "page_style", the Page Type as "Normal" and the Status as "Published".  With that done, you can click in the top right corner to "View Site" - it will bring up a simple page that shows that things are working!  The formatting will look like the default formatting that your web browser applies to the various headings and body.
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/10_first_look_website.PNG!
+
+h2. Step 5: Add a style sheet
+
+In modern web design, it is essential to format the pages with styles.  So, that's a step that we must also look at.  There's only one more thing that needs to be done.
+
+In the "pages" view, we need to create a page that will be the stylesheet for the site.  If you look at the layout that we created, there is a line that says:
+
+<pre><code><link rel="stylesheet" type="text/css" href="/styles.css" /></code></pre>
+
+That means the page is already set up to serve up a stylesheet called styles.css which should be applied to the page.  Only, we haven't created it yet.
+
+In the "pages" view, click on the "Add Child" item of the "Hello World" page to create a new page.  This will be the stylesheet.  Give it the name "Styles" and click on "More" below the text field for the name to show the other properties.  Very importantly, change the Slug to @styles.css@ - this is the name that it will be served up as.  Use no filter, set the layout to "stylesheet" and the status to "published".  Click on the "extended" tab and then on the "-" sign in the right hand corner to delete that tab.  Put the following styling code into the body.  To keep it simple, I just added the styling for the headings since we have a few in our default page.
+
+<pre><code>p {
+  margin: 0px 0px 0.5em 0px;
+  padding: 0px;
+  line-height: 1.3em;
+  font-family: arial, sans serif;
+  font-size: 120%;
+  color: rgb(88,144,168) }
+h1 {
+  margin: 1.0em 0px 0.5em 0px;
+  font-weight: bold;
+  font-size: 160%;
+  color: rgb(64,64,255) }
+h2 {
+  margin: 1.0em 0px 0.5em 0px;
+  font-weight: bold;
+  font-size: 150%;
+  color: rgb(128,128,255) }</code></pre>
+
+Click on "Create Page" to save the stylesheet.
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/11_adding%20stylesheet.png!
+
+Now, we are done.  Click on the "View Site" button to see your site in color!!  You might need to refresh the page in your browser just in case it's being cached.  I know it doesn't look fantastic but it gives you a feeling on how to go on from here.  Hope this helps you!
+
+!{max-width:667px}http://www.onghu.com/radiant_summer/art1/12_second_look_website.png!
