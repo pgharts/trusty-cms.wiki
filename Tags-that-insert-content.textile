@@ -47,6 +47,20 @@ The @between@ tag specifies what should be inserted in-between each of the links
   <r:between> | </r:between>
 </r:navigation></code></pre>
 
+If you need to use external URLs in your navigation, the colon in @http://@ will confuse the parser, so either use Decimal-Entity Notation:
+
+<pre><code><r:navigation urls="Home: /|Git: http&#58;//www.github.com"></code></pre>
+
+Also comes in handy with port numbers:
+
+<pre><code><r:navigation urls="Home: /|External: http&#58;//www.mysite.com&#58;8000"></code></pre>
+
+Or, use a double slash:
+
+<pre><code><r:navigation urls="Home: /|Photographs: //www.externalsite.com"></code></pre>
+
+The double-slash option is probably more standards-compliant as it is simply an RFC 2396 "Network-Path Reference".
+
 h3. Title
 
 Say we had a page called "About us", we might start the page like this:
