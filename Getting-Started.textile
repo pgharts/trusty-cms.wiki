@@ -24,7 +24,7 @@ Radiant is organized in a very intuitive and structured way. If you're a develop
 
 h2. Site Creation
 
-Radiant supplies no page template data at all when running from the "Empty" template, so you have to do some work to get going - create a layout (typically using HTML), [[Snippets]] if need be, then populate the site with [[pages]].
+Radiant supplies no page template data at all when running from the "Empty" template, so you have to do some work to get going - create a [[layout|Layouts]] (typically using HTML), [[Snippets]] if need be, then populate the site with [[pages]].
 
 As with any site, getting a good layout template sorted will help a lot in the long term with making things easier to maintain and aiding easy changes in the site look and feel for purposes of modernization, corporate rebranding, or simply a change for change's sake.
 
