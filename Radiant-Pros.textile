@@ -250,7 +250,7 @@ h2. InVisible GmbH
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
-      <li>"bike-zermatt.ch":http://bike-zermatt.ch/</li>
+      <li>"bike-zermatt.ch":http://bikezermatt.ch/</li>
       <li>"casabar.ch":http://casabar.ch</li>
       <li>"friesi-krippe.ch":http://friesi-krippe.ch</li>
       <li>"revoca.ch":http://revoca.ch</li>
