@@ -56,22 +56,22 @@ If you're using Thin run:
 
 Visit "http://localhost:3000/":http://localhost:3000/
 
-h3. Radiant Extensions
+h2. Radiant Extensions
 
 Radiant has developed an incredible extension platform, complete with an installer that fetches extensions, unpacks them, and installs them using one of several methods (git, copy, svn). However, it is not compatible with Windows yet. You can temporarily fix it in two perhaps complicated steps:
 
 h4. Modify the Registry::Extensions classes
 
-The Radiant file @C:\Ruby\lib\ruby\gems\1.8\gems\radiant-0.8.1\lib\radiant\extension\script.rb@ contains a handful of @system()@ calls as well as @``@. Each of these which includes a @;@ needs to be modified. I did so like in this example:
+The Radiant file @C:\Ruby\lib\ruby\gems\1.8\gems\radiant-0.8.1\lib\radiant\extension\script.rb@ contains a handful of @system()@ calls as well as @``@ calls. Each of these which includes a @;@ needs to be modified. I did so like in this example:
 
-<pre><code>def checkout
+<pre><code>    def checkout
       self.path = File.join(Dir.tmpdir, name)
       system "cd #{Dir.tmpdir}; #{checkout_command}"
     end</code></pre>
 
 changes to
 
-<pre><code>def checkout
+<pre><code>    def checkout
       self.path = File.join(Dir.tmpdir, name)
       if RUBY_PLATFORM =~ /mingw/i
         system "cd #{Dir.tmpdir} & #{checkout_command}"
