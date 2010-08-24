@@ -1,6 +1,6 @@
 Radiant's cache is supposed to be invalidated automatically and/or every five minutes. However, there are situations where the automatic invalidation and/or five minute delay is not immediate enough. In these situations simply navigate to the root of your Radiant project and delete the @cache@ directory.
 
-<pre><code>cd /home/deploy/radiant_site
+<pre><code>cd /home/deploy/radiant_site/tmp
 rm -r cache</code></pre>
 
 h2. Clearing the page cache from within your code
