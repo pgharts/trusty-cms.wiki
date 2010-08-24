@@ -540,7 +540,7 @@ h2. Spurr&#8217;d, Inc.
       <li>"www.lowdownapp.com":http://lowdownapp.com/</li>
       <li>"www.myschoolbinder.com":http://myschoolbinder.com</li>
       <li>"www.diopa.org":http://diopa.org (with "Sean Cribbs":http://prime-motif.com)</li>
-      <li>"www.taosnewmexico.com/":http://www.taosnewmexico.com/</li>
+      <li>"www.taosnewmexico.com":http://www.taosnewmexico.com/</li>
       <li>"www.spurrd.com":http://spurrd.com</li>
       <li>"www.artofthesong.org":http://artofthesong.org/</li>
     </ul>
