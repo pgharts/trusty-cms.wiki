@@ -11,5 +11,5 @@ Extensions are vertical slices of a Rails application, or mini-applications if y
 
 * [[Installing Extensions]]
 * [[Uninstalling Extensions]]
-* [[Creating Your Own Extensions]]
+* [[Creating Extensions]]
 * [[Ideas For Future Extensions]]
