@@ -1,6 +1,6 @@
 h1. Radiant Wiki
 
-A new wiki homepage has been proposed, it is currently a work in progress. You can see/edit it [[here|Home edit]] post your comments/suggestions "here":http://groups.google.com/group/radiantcms-dev/browse_thread/thread/3451247214b576cd.
+A new wiki homepage has been proposed, it is currently a work in progress. You can see/edit it [[here|Home edit]] and post your comments/suggestions "here":http://groups.google.com/group/radiantcms-dev/browse_thread/thread/3451247214b576cd.
 
 h2. Documentation
 
