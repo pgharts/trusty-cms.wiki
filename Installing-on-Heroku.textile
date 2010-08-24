@@ -1,0 +1,3 @@
+The Heroku blog has an "article":a covering the few simple steps it takes to get running there.
+
+[a]http://blog.heroku.com/archives/2009/3/26/radiant_cms_in_5_minutes_or_less/
