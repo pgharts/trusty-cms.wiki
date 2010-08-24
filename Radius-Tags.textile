@@ -14,7 +14,7 @@ Radiant comes with a useful selection of Radius [[tags|Radius Tag Reference]] ri
 
 h2. Basic Usage
 
-In general, you can use a Radius tag wherever it would be appropriate to use an HTML tag, practically this means that tags can only be used in [[page|Pages]], [[layout|Layouts]] or [[snippet|Snippets]] content, but not in names or titles.
+In general, you can use a Radius tag wherever it would be appropriate to use an HTML tag, this means that tags can only be used in [[page|Pages]], [[layout|Layouts]] or [[snippet|Snippets]] content, but not in names or titles.
 
 As the @<r:parent>@ example above shows, it is possible to nest Radius tags *within* other Radius tags, so long as they are separate elements. However, *using a Radius tag as the the attribute of another Radius tag is _NOT ALLOWED_*. For example:
 
