@@ -1,6 +1,6 @@
 h2. Don't repeat yourself
 
-There is another [[Conditional tags]] built in to Radiant which diverges from the @if_XXX@ or @unless_XXX@ naming convention. It is called @<r:header>@, whose condition would roughly translate as: *if this value differs from the predecessor*. This is useful if, when iterating over a collection of pages, you want to avoid repeating some value which might be common to two or more consecutive pages.
+There is another [[Conditional Tags]] built in to Radiant which diverges from the @if_XXX@ or @unless_XXX@ naming convention. It is called @<r:header>@, whose condition would roughly translate as: *if this value differs from the predecessor*. This is useful if, when iterating over a collection of pages, you want to avoid repeating some value which might be common to two or more consecutive pages.
 
 We shall use the following site map for illustration:
 
