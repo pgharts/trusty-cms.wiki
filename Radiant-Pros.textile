@@ -189,7 +189,7 @@ h2. PeRo ICT Solutions
 <dl>
   <dt>Company Info</dt>
   <dd>Peter Berkenbosch</dd> 
-  <dd>email: "peter@pero-ict.nl":mailto:peter@pero-ict.nl</dd> 
+  <dd>email:peter [at] pero-ict.nl</dd> 
   <dd>web: "www.pero-ict.nl":http://www.pero-ict.nl</dd>
   <dt>Radiant Sites</dt>
   <dd>
