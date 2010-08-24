@@ -4,6 +4,7 @@ Radiant is a no-fluff, open source content management system designed for small 
 # "The Basics":#basics
 # "Extensions":#extensions
 # "How Tos":#howto
+# "Upgrading a Radiant site to a new version":#upgrading
 # "Troubleshooting":#troubleshooting
 # "Getting Help":#help
 # "Radiant in Action":#users
@@ -128,6 +129,11 @@ h2(#howto). How Tos
 * [[Clear the Page Cache]]
 * [[Running on JBoss Rails]]
 * [[Using RubyMine debugger]]
+
+h2(#upgrading). Upgrading a Radiant site to a new version
+
+* [[Updating a site from Radiant 0.6.9 to 0.7.1]]
+
 
 h2(#troubleshooting). Troubleshooting
 
