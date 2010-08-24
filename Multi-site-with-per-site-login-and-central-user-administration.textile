@@ -23,13 +23,13 @@ Install Multi site extension
 </h2>
 <ul>
 <code>
-git submodule add git://github.com/spanner/radiant-multi-site-extension.git vendor/extensions/multi_site
-rake radiant:extensions:multi_site:migrate
-rake radiant:extensions:multi_site:update
+git submodule add git://github.com/spanner/radiant-multi-site-extension.git vendor/extensions/multi_site<br>
+rake radiant:extensions:multi_site:migrate<br>
+rake radiant:extensions:multi_site:update<br>
 </code>
 <li>Install scoped admin extension</li>
 <code>
-git submodule add git://github.com/spanner/radiant-scoped-admin-extension.git vendor/extensions/scoped_admin
+git submodule add git://github.com/spanner/radiant-scoped-admin-extension.git vendor/extensions/scoped_admin<br>
 rake radiant:extensions:scoped_admin:migrate
 </code>
 </ul>
