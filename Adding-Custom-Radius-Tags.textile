@@ -216,3 +216,4 @@ Failure, good.  In the rendered output, the tag is returning @/images/icons/.png
   include Radiant::Taggable
 
   desc "Creates an HTML box with a title%
+</code></pre>
