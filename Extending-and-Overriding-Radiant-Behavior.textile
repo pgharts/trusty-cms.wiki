@@ -92,7 +92,7 @@ h2. Overriding existing methods
 
 Before going to overriding methods, you should always consider using "alias_method_chain":http://weblog.rubyonrails.org/2006/4/26/new-in-rails-module-alias_method_chain first. @alias_method_chain@ will allow you to do stuff before and after a method is called, thus effectively controlling what gets into the original method, and what is returned from the original method.
 
-However, sometimes that is not enough, and we want a completely new behavior from the method. Let's say you need to make some fundamental changes to how the Radiant @SiteController@ renders pages. This is a Bad Thing, but grown-up developers are allowed to do Bad Things if they understand the consequences. The "file_based_layout ":http://ext.radiantcms.org/extensions/14-file-based-layout extension overrides the private @show_uncached_page@ method of @SiteController@ like this:
+However, sometimes that is not enough, and we want a completely new behavior from the method. Let's say you need to make some fundamental changes to how the Radiant @SiteController@ renders pages. This is a Bad Thing, but grown-up developers are allowed to do Bad Things if they understand the consequences. The "file_based_layout":http://ext.radiantcms.org/extensions/14-file-based-layout extension overrides the private @show_uncached_page@ method of @SiteController@ like this:
 
 <pre><code>module FileBasedLayout
   module SiteControllerExt
