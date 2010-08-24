@@ -93,3 +93,40 @@ ln -s ~/radapp/public ~/public_html</code></pre>
 Now point your browser to http://your.website.com/. It should be RadiantCMS! To edit pages, go to http://your.website.com/admin.
 
 It should be possible to place that symbolic link inside your public_html folder (instead of replacing it), but in my quick testing it, I can't seem to setup Radiant to recognize that it's in a subdirectory.  If you figure it out, add that information here.
+
+h2.  Deploy main domain to subdirectory 
+
+Site5's default domain points to ~/public_html/ if you currently have domain pointers pointing to ~/public_html/foldername symlinking directly to the public_html folder isn't an option.
+
+Here is a quick dirty work around.
+
+edit / create ~/public_html/.htaccess
+<pre><code>
+Options All
+RewriteEngine On
+RewriteBase /
+RewriteCond %{HTTP_HOST} ^domain.tld
+RewriteCond %{REQUEST_URI} !^/symlinkfoldername/(.*) [NC]
+RewriteRule ^(.*)$ /symlinkfoldername/$1
+</code></pre>
+
+Now  edit your .htaccess file located in the public directory of your rails app
+nano ~/appname/public/.htaccess
+
+<pre><code>
+PassengerEnabled on
+RailsEnv production
+PassengerAppRoot /home/username/appdir/
+Options    all
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/symlinkfoldername/
+RewriteRule ^(.*)$ / 
+</code></pre>
+
+Here is a little explaination on what the above does.
+
+requests to your main domain.tld are pointed to ~/public_html - This cannot be changed.
+The .htaccess file redirects incomming request to the symlinked folder pointing to your public folder of your rails application.
+The .htaccess file in your public dir, redirects the requst /symlinked folder to the root of your application /
+
+If you do not add both .htaccess files you will get a 404 stating the domain.tld/symlinkfoldername doesn't exist.
