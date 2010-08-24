@@ -4,7 +4,7 @@ Currently most extension development happens on "GitHub":gh so if it's possible 
 
 GitHub is also a good "secondary source of extensions":gs that aren't yet in the registry, however, if the extension isn't in the registry the built-in extension management scripts can't install it. To ease the installation of extensions directly from GitHub there is the the "Ray extension":ry.
 
-h2. Using the built-in scripts
+h2(#script). Using the built-in scripts
 
 Once you've located the extension you want from the registry installing it as easy as:
 
@@ -18,7 +18,7 @@ For example if you wanted the help extension you would run:
 
 Then you just restart your application server and you're ready to go.
 
-h2. Manual installation
+h2(#manual). Manual installation
 
 If the extension you're trying to install uses Git or Subversion or something else you don't have installed but does provide a direct download link you can easily install the extension with your system's existing tools.
 
@@ -35,7 +35,7 @@ Then restart your application server.
 
 *If you're getting @Could not load extension from file@ errors read the "Note of extension naming":#naming below.*
 
-h2. Using Ray
+h2(#ray). Using Ray
 
 First you need Ray installed, if you have Git installed run:
 
