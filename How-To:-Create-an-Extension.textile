@@ -22,15 +22,17 @@ If necessary, configure the database in
 To test, check that the generator created your extension by going to @/path/to/project/sample/vendor/extensions@. The extension directory queen should be there, with subdirectories.
 
 4. Now, you have a choice to either code your Rails app directly in the extension directory, or make it elsewhere, outside of the Radiant application, and copy it over. For more info on this choice, check the bottom of this how-to (*).
-- 4a. In @/path/to/project/@, type @rails tmp_app@
-- 4b. Within that root, type:
+4a. In @/path/to/project/@, type @rails tmp_app@
+4b. Within that root, type:
 @script/generate scaffold queen name:string email:string kingdom:string@
 
 5. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
-@cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2 @ *note: includes layout directory
-@cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
+@
+cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2
+cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
 cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/
-cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/@
+cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/
+@
 
 7. In your Radiant home directory (@/path/to/project/sample/@)
 @rake radiant:extensions:queen:migrate@
