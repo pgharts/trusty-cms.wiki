@@ -1,6 +1,6 @@
 This describes how to take an existing "site" and convert it to a Radiant Template, CSS and snippets.
 
-#  Find a "free" [1] example web sit you want to use.<br/>You may want to alter the graphics or colour scheme.<br/>I recomend that you go to Andreas Viklund's site http://andreasviklund.com/ and download a FREE template.  Get a zip file and unpack it.
+#  Find a "free" [1] example web site you want to use.<br/>You may want to alter the graphics or colour scheme.<br/>I recomend that you go to Andreas Viklund's site http://andreasviklund.com/ and download a FREE template.  Get a zip file and unpack it.
 # Put ..<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	The HTML in a named template	<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	The CSS in public/stylesheet	<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	The images in /public/images
 # Go to the template.<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	   Go the &#60;head&#62; section<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	   Edit the reference to the stylesheet to match where you put   the stylesheet.<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	   Go through the &#60;body&#62; to find references to images and edit them to   match where you put the images.
 # Create the "/" page.<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	   Set its template to be named template you created in #1
