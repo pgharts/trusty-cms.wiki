@@ -1,6 +1,6 @@
 This guide is based on the "absolutely excellent guide written by Kyle Cordes":1 and that should be the reference you should go to if you need more information. GitHub also has a "useful guide to Git on Windows":2. The aim of this article is to give a person unfamiliar with Git a rough guide on how to access extensions, etc. from GitHub.
 
-For Windows, the client software is called msysgit (Got on MSys) which you can get from "http://code.google.com/p/msysgit/":http://code.google.com/p/msysgit/
+For Windows, the client software is called msysgit (Git on MSys) which you can get from "http://code.google.com/p/msysgit/":http://code.google.com/p/msysgit/
 
 # Download the most recent version
 # Run the installer
