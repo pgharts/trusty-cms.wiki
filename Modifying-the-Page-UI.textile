@@ -1,4 +1,4 @@
-*This article is an update of the deprecated [[Using the Shards extension|Shards Extension]] and is likely out of date in parts or in whole.*
+*This article is an update of the deprecated Using the Shards extension article and is likely out of date in parts or in whole.*
 
 This article explains in detail how to add, remove and replace various user interface elements in the Radiant administration pages. See [[Creating a Custom Page Type]] for an example of when you might would want to do that. This article assumes that you know the basics of Radiant extensions, and have created an extension of your own. See [[Adding Custom Radius Tags]] for an introduction to extensions.
 
