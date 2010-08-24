@@ -1,8 +1,14 @@
-h2. "New Extension Registry":http://ext.radiantcms.org
+h2. Extension Registry
 
-The latest version of Radiant has the ability to install extensions with @script/extension install extension_name@. This will look to "http://ext.radiantcms.org":http://ext.radiantcms.org to find the extension you need. All extension developers are encouraged to list their extensions at "http://ext.radiantcms.org":http://ext.radiantcms.org
+The latest version of Radiant has the ability to install extensions with @script/extension install extension_name@. This will look to "http://ext.radiantcms.org":ext to find the extension you need.
 
-For help installing extensions see the [[Extensions|Installing Extensions]] page of the [[Radiant Handbook]].
+*All extension developers are encouraged to list their extensions at "http://ext.radiantcms.org":ext instead of, or in addition, to this page*.
+
+[ext]http://ext.radiantcms.org
+
+Refer to the [[Extension Registry]] page for more information.
+
+*This page is obsolete, extension authors are encouraged to register their extensions at the [[Extension Registry]]*. The following list is left in place during the transition to the Extension Registry.
 
 h2. Extensions from the Radiant GitHub Repository
 
@@ -255,7 +261,3 @@ up on a site-wide calendar and having exact information on when the meeting was 
 <dt>WYSIWYM Text Editor (WYMeditor) <small>("home":http://www.gorilla-webdesign.be/artikel/48-WYM+on+Radiant, "svn":svn://zuurstof.openminds.be/home/kaizer/svn/rails_stuff/radiant_extensions/wym_editor_filter)</small></dt>
 <dd>Adds WYMeditor as a text filter. Requires the shards extension for Radiant versions &lt;= 0.6.6</dd>
 </dl>
-
-h2. Ideas For Future Extensions
-
-See [[Extension Ideas|Ideas for future extensions]].
