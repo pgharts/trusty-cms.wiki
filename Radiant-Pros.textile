@@ -286,6 +286,7 @@ h2. InVisible GmbH
       <li>"revoca.ch":http://revoca.ch</li>
       <li>"theologischepraxis.ch":http://theologischepraxis.ch</li>
       <li>"zermattsoundz.ch":http://zermattsoundz.ch/</li>
+      <li>"zollinger-samen.ch":http://zollinger-samen.ch/ Radiant with custom catalogue / shop extensions</li>
     </ul>
   </dd>
 </dl>
