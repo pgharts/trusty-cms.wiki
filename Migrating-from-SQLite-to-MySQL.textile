@@ -55,3 +55,13 @@ h2. Download the Goods
 h2. One More Thing... (about non-standard ActiveRecord class names)
 
 This script will fail when it encounters non-standard class names for certain tables. For example, in Radiant the table 'config' is mapped to the class Radiant::Config. The solution is the 'exceptions' hash. Just add the odd entries in there and the script will know what to do with them.
+
+h2. And One More Thing...
+
+If you get error message when you tried to transfer the DB, edit 
+"vendor/plugins/db_backup/tasks/backup.rake"
+Just add " 'extension_meta','schema_migrations' " at the end of line 8, like this.
+
+<pre><code>ActiveRecord::Base.connection.tables.sort.reject! do |tbl|
+['schema_info', 'sessions', 'public_exceptions','extension_meta','schema_migrations'].include?(tbl)
+end</pre>
