@@ -8,3 +8,4 @@ A number of articles about creating extensions exist on the wiki. Please add you
 * [[Extending and Overriding Radiant Behavior]]
 * [[Creating a Custom Page Type]]
 * [[Using Radiant Layouts to Style Extension Controllers]]
+* [[How-To: Create An Extension]]
