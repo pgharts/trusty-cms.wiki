@@ -35,7 +35,7 @@ So let's create the extension skeleton. Type this in a command prompt set to you
 You should see that it created a bunch of files in @vendor/extensions/custom_tags@.  This is where your extension now lives.  Open up your favorite code editor and look around in that directory.  You should see the following items:
 
 * @README@: Contains a description of your extension.  What it does, how you use it, who to thank, that sort of thing.
-* @custom_tags_extension.rb@: Extension initialization file.  All ruby code in here is ran when the server starts up.  It's used to load necessary files and inject functionality into Radiant.
+* @custom_tags_extension.rb@: Extension initialization file.  All ruby code in here is run when the server starts up.  It's used to load necessary files and inject functionality into Radiant.
 * @app@: Works just like the @app@ folder in any rails application.  It's got @controllers@, @helpers@, @models@ and @views@.  Any classes added to these directories will be loaded and available in your radiant instance.
 * @db@: Stores migrations.  If your extension modifies or adds to the database structure the migrations that make those changes will go in here.
 * @lib@: Any code libraries that dont strictly fit in the Rails model/view/controller approach will go here.  Any rake tasks that your extension may need to add would go in the @lib/tasks@ folder.
