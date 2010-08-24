@@ -332,4 +332,8 @@ h2. Paceline Group
   <dd>
     <ul>
       <li>"spencerbrownphoto.com":http://spencerbrownphoto.com/</li>
-      <li>"sumayaagha.com":http://sumayaagh
+      <li>"sumayaagha.com":http://sumayaagha.com</li>
+      <li><a href="http://globaleducationsafaris.org/">globaleducationsafaris.org</a></li>
+</ul>
+</dd>
+</dl>
