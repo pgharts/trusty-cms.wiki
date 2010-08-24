@@ -16,7 +16,7 @@ This is an overview of installing Radiant with the focus being on putting Apache
 
 It may be helpful if you don't have your real domain name setup to point at your Radiant site to setup *example.com* to point at it. Open your @/etc/hosts@ file and add:
 
-  123.45.67.890 example.com
+<pre><code>123.45.67.890 example.com</code></pre>
 
 You'd want to use your slice's IP address.
 
