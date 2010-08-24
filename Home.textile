@@ -29,7 +29,7 @@ Having trouble using or installing Radiant? Want to share a success story? You c
 
 h2. Contributions
 
-Tickets are fine, but patches are better. If you want to change something in Radiant or fix a bug you've run across, there's no faster way to make it happen than to do it yourself.  When developing your patch, keep in mind the "Radiant Ethic":http://wiki.radiantcms.org/The_Radiant_Ethic.
+Tickets are fine, but patches are better. If you want to change something in Radiant or fix a bug you've run across, there's no faster way to make it happen than to do it yourself.  When developing your patch, keep in mind the "Radiant Ethic":the-radiant-ethic.
 
 # Before you start:
 #* Subscribe to the "Radiant-Dev mailing list":http://groups.google.com/group/radiantcms-dev and discuss your proposed feature/patch there 
