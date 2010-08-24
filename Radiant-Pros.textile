@@ -357,3 +357,26 @@ h2. Denis Pankratov
     </ul>
   </dd>
 </dl>
+
+h2. ahorn gmbh – agentur für gestaltung und medienproduktion
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.ahorngmbh.de":http://www.ahorngmbh.de</dd>
+ <dd>Based in Germany, St. Leon-Rot near Waldorf</dd>
+  <dd>
+    <ul>
+     <li>Webdesign, Typography</li>
+     <li>HTML/CSS/Javascript (Front-End Development)</li>
+     <li>Expertise in upcoming web standards such as HTML5</li>
+     <li>Pioneering the mobile web</li>
+   </ul>
+  </dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+     <li>"http://www.kohler-baumkontrolle.de":http://www.kohler-baumkontrolle.de</li>
+     <li>"http://www.fruehlingbitte-naturseifen.de":http://www.fruehlingbitte-naturseifen.de</li>
+   </ul>
+  </dd>
+</dl> 
