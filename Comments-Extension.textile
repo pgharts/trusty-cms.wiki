@@ -34,7 +34,9 @@ This will have created three snippets you can use.
 
 h2. Enable Comments
 
-Add comments snippet to layout.
+In your site layout (or another appropriate place), use the following code to display comment form:
+
+<pre><code><r:snippet name="comments" /></code></pre> 
 
 Enable comments on the page you want to.
 
