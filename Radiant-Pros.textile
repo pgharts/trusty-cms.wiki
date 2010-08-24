@@ -103,8 +103,12 @@ h2. Digital Pulp, Inc.
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
-      <li>"redken.com":http://www.redken.com</li>
-      <li>Many Others...</li>
+      <li>"Redken":http://www.redken.com</li>
+      <li>"Jack Kent Cooke Foundation":http://www.jkcf.org</li>
+      <li>"John Simon Guggenheim Memorial Foundation":http://www.gf.org</li>
+      <li>"The Visiting Nurse Service of New York":http://www.vnsny.org</li>
+      <li>"Communications of the ACM":http://cacm.acm.org</li>
+      <li>"Partners in Care":http://www.partnersincareny.org</li>
     </ul>
   </dd>
 </dl>
