@@ -1,21 +1,6 @@
 Professionals and companies specializing in Radiant construction and implementation. 
 
 
-<dl>
-  <dt>Company Info</dt>
-  <dd> Based out of Adana, TURKEY.<br />
-    &quot;http://www.dilek.com&quot;:http://www.dilek.com </dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://www.dilek.com">http://www.dilek.com</a></li>
-      <li><a href="http://www.anavarza.com/">http://www.anavarza.com</a></li>
-      <li><a href="http://www.serasyazilim.com">http://www.serasyazilim.com</a></li>
-      <li><a href="http://www.cinsiyet.gen.tr">http://www.cinsiyet.gen.tr</a></li>
-      <li><a href="http://www.seyhanrotary.org">http://www.seyhanrotary.org</a></li>
-    </ul>
-  </dd>
-</dl>
 <p>&nbsp;</p>
 h2. ahorn gmbh – agentur für gestaltung und medienproduktion
 
