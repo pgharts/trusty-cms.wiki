@@ -1,153 +1,124 @@
-After you have installed Radiant, you need to do a few things to create your first page and to style it.  This article shows you how to set up a simple site that is created using the "empty" template of Radiant.
+As you can see the Radiant administrative interface is a familiar tabbed interface, where each tab reveals a subset of functionality, by default you land on the [[Pages]] tab after successfully logging in.
 
-This article was first posted on "http://notepad.onghu.com/2007/5/26/hello-world-using-radiant-cms":http://notepad.onghu.com/2007/5/26/hello-world-using-radiant-cms.
+!{max-width:667px}http://img.skitch.com/20090410-ek3asqrfhpu9wfdauwdcq8dw55.png!
 
-h2. Pre-requisites
+Any [[extensions|What are Extensions?]] you [[install|Installing Extensions]] may add new tabs to the admin interface that contain the functionality specific to that extension. To see what extensions you have installed click the *Extensions* link at the top of the screen. Radiant comes with the *Archive*, *Markdown* and *Textile* extensions by default.
 
-# Install Radiant as per [[Creating your first Radiant project]]
-# Create one project with any of the blog templates (option 2 or 3 when db:bootstrap asks which database template to use) this is where we shall steal some code from. Remember to create the database and adjust the database properties in the @database.yml@
-# Create your 'empty project'. Remember to create the database and adjust the database properties in the @database.yml@
+h2. Getting Ready
 
-If there's a need, I could elaborate the first 3 steps further but I think it should be quite easy to follow those steps through.
+If you don't want use your Radiant project to follow along with or haven't yet installed Radiant feel free to use the "live demo site":demo. The "*Username*" is "*admin*" and the "*Password*" is "*radiant*"; and don’t worry about breaking anything the entire demo site is reset to a pristine state on the hour. The demo site currently has the [[Roasters template]] installed instead of the "Empty" template that we'll use here, but you should be able to just delete or modify anything in your way.
 
-*Those steps were a bit confusing to me, and i'm a quite experienced radianteer.. rewrote them a bit, use what you like. Benny*
+[demo]http://demo.radiantcms.org/admin/login
 
-*MS: Noted - will compare & re-arrange these a bit*
+If you would prefer to install your own copy of Radiant to follow along there are "installation instructions":install for a variety of systems. The "Empty" template is recommended for this article; afterwards a deeper understanding can be had by investigating the "Styled Blog" and "Roasters" templates. Not to mention existing implementations of common features; news feed, blog archive, Google Map and Disqus comments to name a few.
 
-h2. Adding to the Empty Project
+[install]http://wiki.github.com/radiant/radiant/home-edit#install
 
-Since it took me a while to figure out how to create the first Radiant page, I decided to document that process here for reference.
+h2. Your First Page
 
-If you have created a Radiant site and run db:bootstrap and started the server, you are ready to log in.  Go to the admin location of your website, at /admin (so if you're running it locally, http://localhost:3000/admin).
+If you don't have any [[pages]] yet click the *New Homepage* button, otherwise click the name of the top most page in the tree (probably "Home" or something similar) if there is any content in the *body* "part":pages#parts in there just delete it.
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/01_go_to%20the_site.png!
+Give your new page a *title* and enter some content into the *body* part, set the *Status* to *published* and click *Create Page*, if you're editing an existing page make sure you set the *Layout* to *inherit*.
 
-Using the password and user name that you created for the administrator in the steps above, log in to the site.  You will see the blank Radiant site page.
+!{max-width:667px}http://img.skitch.com/20090410-dsqfpmsdctppyhq8rb8tbfkqj7.png!
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/02_default_radiant.png!
+Click the *View Site* link at the top of the page to see what your new page looks like. It probably doesn't look like much, it's just plain HTML. You could create an entire site in this way just letting the user agent do as it will with your content. However you probably want to use things like CSS, Javascript, page tracking tools and all the other things you're accustomed to using to develop websites, and Radiant is there for you.
 
-h2. Step 1: Create a new layout
+Refer to the [[Pages]] page for more details on the *Edit Page UI*, about page "*attributes*":pages#attributes and "*parts*":pages#parts.
 
-Click on the "Layouts" tab.  This brings up an empty list of layouts.
+h2. A Basic Layout
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/03_create_layout.png!
+A [[layout|Layouts]] is the outermost block you use to build your site, with [[pages]] being the innermost and [[snippets]] somewhere in the middle. Refer to the [[Layouts]] page for a more lengthy explanation.
 
-Then, click on "New Layout".  This will bring up the page for editing the Layout.
+Click on the *Layouts* tab. Now click the *New Layout* button.
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/04_edit_layout.png!
+Give your layout a name and enter a basic structure for your site using HTML. For this simple example I've used the following:
 
-Give your new layout a name such as "page_style" and fill in stuff that you can copy from a standard HTML web page.  Ideally, you should also use some Radius tags in the creation.  To cut short the guesswork at this point, I basically stole from the Blog Radiant project that I had installed.  This is the cut down code that I copied from there.
-
-<pre><code><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html>
-  <head>
-    <title><r:title /></title>
-    <link href="/rss/" rel="alternate" title="RSS" type="application/rss+xml" />
-    <link rel="stylesheet" type="text/css" href="/styles.css" />
-  </head>
-  <body>
-    <div id="page">
-      <div id="main">
-        <div id="content-wrapper">
-          <div id="content">
-            <r:unless_url matches="^/$"><h1><r:title /></h1></r:unless_url>
-            <r:content />
-            <r:if_content part="extended">
-            <div id="extended">
-              <r:content part="extended" />
-            </div>
-            </r:if_content>
-            <r:if_url matches="^/articles/\d{4}/\d{2}/\d{2}/.+"><r:unless_url matches="-archives/$">
-                <p class="info">Posted by <r:author /> on <r:date /></p>
-                </r:unless_url>
-            </r:if_url>
-          </div>
-        </div>
-      </div>
-    </div>
-  </body>
+<pre><code><!DOCTYPE html>
+<html lang="en-us" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8"/>
+  <title>Demonstration</title>
+  <link rel="stylesheet" href="/stylesheet" media="all" title="Default" charset="utf-8"/>
+</head>
+<body>
+  <r:snippet name="header_footer">
+    <h1><r:title/></h1>
+    <r:content/>
+  </r:snippet>
+</body>
 </html></code></pre>
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/05_create_layout.png!
+!{max-width:667px}http://img.skitch.com/20090410-krggasknkqqe4qdpispii6duab.png!
 
-You could also use Snippets, but we're not going to go there yet.  Click on "Create Layout" to, err, create the layout.  It should now show the "page_style" layout in the list of layouts.
+Now return to the *Pages* tab and the page you edit earlier, on that page select your new layout from the menu, while you're in there choose *Markdown* or *Textile* from the *Filter* menu if you hadn't already.
 
-h2. Step 2: Create a layout for the stylesheet
+!{max-width:667px}http://img.skitch.com/20090410-phwj4382h84dkdqm6p47ux3chh.png!
 
-Click on "New Layout" and give it a name such as "stylesheet".  Then, click on the "More" link below the Name field and enter @text/css@ in the Content-type field there.  In the Body of the layout, simply enter the following which means that the content of the file that uses this layout is passed up.
+Save your changes and click the *View Site* link. If you used the layout code from earlier you'll notice a handy error message noting that we're missing a [[snippet|Snippets]], otherwise you should see your site.
 
-<pre><code><r:content /></code></pre>
+h2. A Simple Snippet
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/06_stylesheet.png!
+For the benefit of those using the code from above (or anyone interested in the [[snippet yielding]] technique used there) we'll cover making a snippet that inserts our site's "used on every page" header and footer elements.
 
-After you click on "Create Layout" it will be saved and will be shown in the list.
+Click on the *Snippets* tab. Now click the *New Snippet* button.
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/07_our_layouts.png!
+Give your snippet a name. For the above layout to work I've used the following:
 
-h2. Step 3: Add the main page
+<pre><code><div class="header">
+  <h1>A Simple Demonstration Site</h1>
+</div>
 
-You already have a layout that can be used as the base layout for pages in your site.  Go to the "Pages" tab of your admin site - the list is empty since we have not created any pages yet.
+<r:yield/>
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/08_add_pages.png!
+<div class="footer">
+  <small>legal information</small>
+</div></code></pre>
 
-Click on "New homepage" to create the first page.  Give the page a title, something like "Hello, World" and then fill out things that will be rendered as the page.  I have set the formatting filter to "Textile" and added some text as below
+!{max-width:667px}http://img.skitch.com/20090410-eh5jg6hhfdk4162w93uis449f6.png!
 
-<pre><code>h1. Hello!
+Save your changes and click the *View Site* link. Now you have a common header and footer that will be applied to any page you send through your layout.
 
-This is the first page in the sample site.  
-It uses Radiant and uses @Textile@ for the markup.
+Refer to the [[Snippets]] page for the more information on snippets.
 
-h2. Creating a List
+h2. Create a Stylesheet in Radiant
 
-Using @Textile@, a list is easily created.  I'd like to say Hello to
+Go back to the *Pages* tab and click the *Add Child* button next to topmost page in your tree. We're going to use this page to contain our stylesheet. Note: *If you prefer to store your stylesheets and other assets on the file system for performance or other reasons that works fine too, just place your files in the appropriate directory within the @public@ directory in your Radiant project* See Also: [[Using Sass]]. For ease and demonstration we're going to do it directly within the Radiant Admin UI.
 
- * My family
- * My friends
- * My world
+Give your stylesheet page a name and insert your CSS code, here is some simple CSS used in this demonstration:
 
-h1. Another Level 1 heading</code></pre>
-
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/09_new_home_page.png!
-
-Now, in the bottom bar, select the Layout as "page_style", the Page Type as "Normal" and the Status as "Published".  With that done, you can click in the top right corner to "View Site" - it will bring up a simple page that shows that things are working!  The formatting will look like the default formatting that your web browser applies to the various headings and body.
-
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/10_first_look_website.PNG!
-
-h2. Step 5: Add a style sheet
-
-In modern web design, it is essential to format the pages with styles.  So, that's a step that we must also look at.  There's only one more thing that needs to be done.
-
-In the "pages" view, we need to create a page that will be the stylesheet for the site.  If you look at the layout that we created, there is a line that says:
-
-<pre><code><link rel="stylesheet" type="text/css" href="/styles.css" /></code></pre>
-
-That means the page is already set up to serve up a stylesheet called styles.css which should be applied to the page.  Only, we haven't created it yet.
-
-In the "pages" view, click on the "Add Child" item of the "Hello World" page to create a new page.  This will be the stylesheet.  Give it the name "Styles" and click on "More" below the text field for the name to show the other properties.  Very importantly, change the Slug to @styles.css@ - this is the name that it will be served up as.  Use no filter, set the layout to "stylesheet" and the status to "published".  Click on the "extended" tab and then on the "-" sign in the right hand corner to delete that tab.  Put the following styling code into the body.  To keep it simple, I just added the styling for the headings since we have a few in our default page.
-
-<pre><code>p {
-  margin: 0px 0px 0.5em 0px;
-  padding: 0px;
-  line-height: 1.3em;
-  font-family: arial, sans serif;
-  font-size: 120%;
-  color: rgb(88,144,168) }
+<pre><code>html {
+  font-family: sans-serif }
 h1 {
-  margin: 1.0em 0px 0.5em 0px;
-  font-weight: bold;
-  font-size: 160%;
-  color: rgb(64,64,255) }
-h2 {
-  margin: 1.0em 0px 0.5em 0px;
-  font-weight: bold;
-  font-size: 150%;
-  color: rgb(128,128,255) }</code></pre>
+  text-transform: uppercase }
+p {
+  line-height: 1.5 }
+.header {
+  background-color: black;
+  color: white }
+.footer {
+  background-color: inherit;
+  color: #888888;
+  font-size: 75% }</code></pre>
 
-Click on "Create Page" to save the stylesheet.
+You can save your new stylesheet page now but it's still not quite ready to be used. We need to create a new layout which we can use to wrap our actual CSS code, the same way we use layouts to wrap our content. The difference here is that instead of using the layout for structure we're going to use it for serving a different MIME type, namely @text/css@.
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/11_adding%20stylesheet.png!
+Click on the *Layouts* tab. Now click the *New Layout* button.
 
-Now, we are done.  Click on the "View Site" button to see your site in color!!  You might need to refresh the page in your browser just in case it's being cached.  I know it doesn't look fantastic but it gives you a feeling on how to go on from here.  Hope this helps you!
+Give your layout a name, click the *More* link then enter @text/css@ in the body enter the following:
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art1/12_second_look_website.png!
+<pre><code><r:content/></code></pre>
+
+!{max-width:667px}http://img.skitch.com/20090410-rri5ticp8iifhf6qwpip6qjwfh.png!
+
+Now save the layout.
+
+Return to your stylesheet page and set the layout to the new layout you made for wrapping stylesheets.
+
+!{max-width:667px}http://img.skitch.com/20090410-eise29h5s5jfnt9xgc8cmijfd8.png!
+
+Save the page and click the *View Site* link to see your site with the stylesheet applied.
+
+h2. Where to Next?
+
+If you're still feeling uneasy with the building block concept of Radiant reading all the wiki has to offer on [[Pages]], [[Layouts]] and [[Snippets]] should help. If you're ready to jump in, you probably want to know all there is to know about [[Radius Tags]].
