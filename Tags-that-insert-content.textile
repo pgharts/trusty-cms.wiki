@@ -1,6 +1,6 @@
 The simplest of uses for a Radius tag is to insert some "page attribute":pages#attributes or "page part content":pages#parts directly in place.
 
-Where square brackets are used below, they indicate that the thing contained inside is optional (otherwise it is required), and things inside square brackets separated by a bar are the possible options when the field is not free form or a regular expression. If you decide to include it, don't include the square brackets - e.g.:
+Where square brackets are used below, they indicate that the thing contained inside is optional (otherwise it is required), and things inside square brackets separated by a bar are the possible options when the field is not free form. If you decide to include it, don't include the square brackets - e.g.:
 
 <pre><code><r:content [part="part_name"]/></code></pre>
 
