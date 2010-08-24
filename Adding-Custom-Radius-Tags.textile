@@ -122,7 +122,7 @@ It should fail.  This is good.  In spec (or test) driven development, you implem
 
 h2. Defining the Radius Tag
 
-The spec failure should say something about "undefined tag 'box'".  So its time to define our tag.  Our approach will be to create a module that defines the tags, and then include that module into Radiant.  Add a file to @vendor/extensions/custom_tags/lib/custom_tags.rb@ with this content:
+The spec failure should say something about "undefined tag 'box'".  So it's time to define our tag.  Our approach will be to create a module that defines the tags, and then include that module into Radiant.  Add a file to @vendor/extensions/custom_tags/lib/custom_tags.rb@ with this content:
 
 <pre><code>module CustomTags
   include Radiant::Taggable
@@ -133,7 +133,7 @@ The spec failure should say something about "undefined tag 'box'".  So its time 
   end
 end</code></pre>
 
-In order to define tags, you need to include Radiant's @Radiant::Taggable@ module.  This mainly gives you access to the @tag@ method that allows declaration of new radius tags.  The @tag@ method accepts a name for the tag, and a block that defines what the block does.  For now, just return an empty string, since our spec failures have not told us what to do there yet.  The @desc@ method works like @rake@ tasks; you simply provide a string that details how to use your tag and what it does.
+In order to define tags, you need to include Radiant's @Radiant::Taggable@ module.  This mainly gives you access to the @tag@ method that allows declaration of new radius tags.  The @tag@ method accepts a name for the tag, and a block that defines what the tag does.  For now, just return an empty string, since our spec failures have not told us what to do there yet.  The @desc@ method works like @rake@ tasks; you simply provide a string that details how to use your tag and what it does.
 
 Run your specs again.  The message should be the same.  We have a module that defines a tag, but Radiant doesn't know that.  We need to include our module into Radiant so the tags it defines become usable.  In your initialization file @custom_tags_extension.rb@ add the following line to your @activate@ method.
 
