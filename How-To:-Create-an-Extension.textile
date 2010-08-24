@@ -105,6 +105,7 @@ To fully integrate an extension with Radiant you should download the "share_layo
 
 
 h2(#read). More Reading
+
 What can you do with extensions? The popular Radiant extension development is usually around:
 * Altering the Admin interface
 ** [[Altering Tabs in the Admin UI]]
