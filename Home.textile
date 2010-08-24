@@ -123,6 +123,7 @@ h2(#howto). How Tos
 * [[Using Multiple PostgreSQL Schemas]]
 * [[Running on Edge]]
 * [[Clear the Page Cache]]
+* [[Running on JBoss Rails]]
 
 h2(#troubleshooting). Troubleshooting
 
