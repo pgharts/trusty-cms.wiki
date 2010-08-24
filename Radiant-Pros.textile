@@ -439,27 +439,6 @@ h2. PeRo <span class="caps">ICT</span> Solutions
 </dd>
 </dl>
 
-h2. Prime Motif, Inc.
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://prime-motif.com":prime-motif.com</dd>
-  <dd>Sean Cribbs, President</dd>
-  <dd>seancribbs AT gmail <span class="caps">DOT</span> com</dd>
-  <dt>Radiant Sites</dt>
-<dd>
-<ul>
-      <li>"http://radiantmachine.com":radiantmachine.com</li>
-      <li>"http://blog.railsmachine.com":blog.railsmachine.com</li>
-      <li>"http://con-way.com":con-way.com</li>
-      <li>"http://diopa.org":diopa.org (with "http://spurrd.com":Spurr&#8217;d)</li>
-      <li>"http://myschoolbinder.com":myschoolbinder.com (with "http://spurrd.com":Spurr&#8217;d)</li>
-      <li>"http://redken.com":redken.com (with "http://digitalpulp.com":Digital Pulp)</li>
-      <li>"http://seancribbs.com":seancribbs.com</li>
-</ul>
-</dd>
-</dl>
-
 h2. Ptomato
 
 <dl>
