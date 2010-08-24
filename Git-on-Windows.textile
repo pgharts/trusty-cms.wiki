@@ -2,6 +2,8 @@ The aim of this article is to give a person unfamiliar with Git a rough guide on
 
 This guide is based on the "absolutely excellent guide written by Kyle Cordes":1 and that should be the reference you should go to if you need more information. GitHub also has a "useful guide to Git on Windows":2. And, Scott Chacon has made a "Git on Windows":3 screencast over at "GitCasts":4.
 
+h2. Installing msysgit
+
 For Windows, the client software is called msysgit (Git on MSys) which you can get from "http://code.google.com/p/msysgit/":http://code.google.com/p/msysgit/
 
 # Download the most recent version
