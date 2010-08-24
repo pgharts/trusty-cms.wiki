@@ -26,5 +26,5 @@ You will also need to install the Ruby wrapper for your database client library,
 Once radiant has been installed successfully, you need to add the directory containing the <code>radiant</code> command to your <code>PATH</code>. If you're using Bash, you can add a line like this to your <code>.bashrc</code> file:
 
 <code>
-    export PATH=$PATH:/var/lib/gems/1.8/gems/radiant-0.8.0/bin
+    export PATH=$PATH:/var/lib/gems/1.8/gems/radiant-0.8.1/bin
 </code>
