@@ -1,5 +1,3 @@
-The comment extension has a few steps. There are quite a few forks of this extensions floating around on git hub, but I had the best luck with "this fork.":http://github.com/ntalbott/radiant-comments.
-
 h2. Install Will_Paginate
 
 I recommend installing will_paginate as a gem on your system, but for other methods check out the "will paginate wiki.":http://github.com/mislav/will_paginate/wikis/installation
@@ -9,9 +7,7 @@ Add git hub as a gem source (if you have not already). Then install the will pag
 <pre><code>sudo gem sources -a http://gems.github.com
 sudo gem install mislav-will_paginate</code></pre>
 
-h2. Install The Comments Extension
-
-Next up, cloning and installing the comments extension.
+h2. Install the Comments Extension
 
 <pre><code>./script/extension install comments</code></pre>
 
