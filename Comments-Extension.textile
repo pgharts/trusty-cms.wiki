@@ -20,6 +20,8 @@ h2. Install the Comments Extension
 
 This will have created three snippets you can use and added the ability to enable or disable comments on every page. Not to mention comment administration. For more info check out the "readme.":http://github.com/ntalbott/radiant-comments/tree/master
 
+(This and some other repositories are a bit outdated for radiant 0.7.1, I'm using "sjlombardo's fork":http://github.com/sjlombardo/radiant-comments/tree/master successfully)
+
 h2. Set Akismet
 
 "Akismet":http://akismet.com/ is a spam blocking system with no CAPTCHA. Akismet provides a free service to personal users, all you need is a "WordPress login":http://wordpress.com/signup/ and API key. (You get the api key in your welcome email when you sign up!)
