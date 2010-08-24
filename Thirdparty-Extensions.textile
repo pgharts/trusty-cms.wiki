@@ -163,7 +163,7 @@ promotion to Production.  Requires radiant edge as of rel. 0.6.9</dd>
 <dd>Adds Keywords and Description meta-tag fields to the edit-page form.  Makes it easy to add additional meta-fields (title tag, robots, whatever).</dd>
 
 <dt>Multilingual Pages (Radiant I18N) <small>("git":git://github.com/yeah/radiant-multilingual-pages-extension.git, "readme":http://github.com/yeah/radiant-multilingual-pages-extension/tree)</small></dt>
-<dd>Provides multilingual pages for Radiant. A multilingual page has one slug for every language. Use slugs like about-us-en, about-us-de or about-us, ueber-uns and translate away using <code><r:translate en="Welcome" de="Willkommen" /></code> and <code><r:if_language lang="en"><p>Some english text</p></r:if_language></code>. Language selection menus and support for non-multilingual pages included. Cache-safe.</dd>
+<dd>Provides multilingual pages for Radiant. A multilingual page has one slug for every language. Use slugs like about-us-en, about-us-de or about-us, ueber-uns and translate away using &lt;r:translate en="Welcome" de="Willkommen" /&gt; and &lt;r:if_language lang="en"&gt;&lt;p&gt;Some english text&lt;/p&gt;&lt;/r:if_language&gt;. Language selection menus and support for non-multilingual pages included. Cache-safe.</dd>
 
 
 <dt>Nested Layouts <small>("git":http://github.com/moklett/radiant-nested-layouts-extension/tree/master)</small></dt>
