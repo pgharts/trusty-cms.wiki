@@ -287,6 +287,22 @@ h2. InVisible GmbH
   </dd>
 </dl>
 
+h2. Magic Solutions
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://magicbg.com/":http://magicbg.com.com/</dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li>"http://magicbg.com/":http://magicbg.com/</li>
+      <li>"http://hotelbeklemeto.com/":http://hotelbeklemeto.com/</li>
+      <li>"http://wygbulgaria.com/":http://wygbulgaria.com/</li>
+    </ul>
+  </dd>
+</dl>
+
+
 h2. Malamute.dk v/Jørn Schou-Rode
 
 <dl>
