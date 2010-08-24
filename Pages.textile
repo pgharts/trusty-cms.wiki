@@ -1,5 +1,9 @@
 Pages contain the content that fills in the scaffolding created by layouts and snippets. The very first parent page you create is the one that gets served by Radiant when you visit the root of your site. Any parent page can have one or more child pages, which in turn can have children. This allows you to structure the layout of your documents for management purposes. There is no necessary direct correlation between the parent and child structure you set up in Radiant and the structure of navigation that you build in the site itself, though if a particular structure makes sense for managing the pages, it usually makes sense for navigating them too.
 
+h2. Edit Page UI
+
+!{max-width:667px}http://img.skitch.com/20090409-1k5tw4d5gkeshhak7iexd512kg.jpg!
+
 h2. Attributes
 
 h3. Required Attributes
@@ -34,10 +38,6 @@ h3. Optional Attributes
 These attributes can be accessed with the @<r:meta:description/>@ and @<r:meta:keywords/>@ [[Radius Tags]].
 
 These optional attributes are generally used by search engines and other automated software to deduce what your page is about.
-
-h2. Edit Page UI
-
-!{max-width:667px}http://img.skitch.com/20090409-1k5tw4d5gkeshhak7iexd512kg.jpg!
 
 h2(#parts). Page Parts
 
