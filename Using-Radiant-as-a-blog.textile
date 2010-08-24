@@ -85,8 +85,6 @@ Next up, cloning and installing the comments extension.
 
 (If this fails follow the "manual installation instructions":installing-extensions#manual)
 
-The restart your application server.
-
 This will have created three snippets you can use and added the ability to enable or disable comments on every page. Not to mention comment administration. For more info check out the "readme.":http://github.com/ntalbott/radiant-comments/tree/master
 
 h3. Set Akismet
