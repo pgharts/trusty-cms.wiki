@@ -38,6 +38,7 @@ If you just want a quick and easy overview of the installation process take a lo
 ** [[Site5|Installing on Site5]]
 ** [[Slicehost|Installing on Slicehost]]
 ** [[TextDrive|Installing on TextDrive]]
+** "Media Temple":http://is.gd/zfmt
 * *Radiant Hosting Providers*
 ** "AVLUX":avlux specializes in Radiant hosting, hosts the Radiant site, and includes complete setup and support with all hosting plans.
 ** "Radiant CMS Hosting":radiantcmshosting is a small, inexpensive hosting outfit.
