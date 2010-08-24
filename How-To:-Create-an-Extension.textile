@@ -29,10 +29,10 @@ To test, check that the generator created your extension by going to @/path/to/p
 5. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
 <notextile>
 <code>
-cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2
-cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
-cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/
-cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/
+cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2<br />
+cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/<br />
+cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/<br />
+cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/<br />
 <code>
 </notextile>
 
@@ -42,22 +42,23 @@ and
 @rake radiant:extensions:queen:update@
 
 8. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension:
+replace: 
 <notextile>
 <code>
-replace:
-  # define_routes do |map|
-  #   map.namespace :admin, :member => { :remove => :get } do |admin|
-  #     admin.resources :queen
-  #   end
+  # define_routes do |map|<br />
+  #   map.namespace :admin, :member => { :remove => :get } do |admin|<br />
+  #     admin.resources :queen<br />
+  #   end<br />
   # end
 </code>
 </notextile>
 with:
-@
-define_routes do |map|
-    map.resources :queens
+<notextile><code>
+define_routes do |map|<br />
+    map.resources :queens<br />
 end
-
+</code>
+</notextile>
 @
 8. In your Radiant application (sample) root, restart the server:
 @/path/to/project/sample/script/server@
