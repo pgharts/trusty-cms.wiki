@@ -11,7 +11,7 @@ The purpose of this page is to document the setup of radiant with multisite. Wit
 
 
   <pre><code>sudo gem install radiant
-  	radiant --database [mysql|postresql|sqlite3|sqlserver|db2] path/to/project
+  	radiant -d [mysql|postresql|sqlite3|sqlserver|db2] path/to/project
   cd path/to/project
   vi config/database.yml
     rake radiant:freeze:edge 
