@@ -1,8 +1,6 @@
-h2. This is a work in progress.
+*This is a work in progress.*
 
 This is a quick run down of extensions used to publish blogs with Radiant. However, Radiant is a very flexible system and there are other ways of doing things.
-
-This entry will be followed up with a more extensive start to finish piece for less experienced Radiant users.
 
 h2. Basic Blog Features
 
@@ -66,87 +64,30 @@ If you intend to blog on specific categories and would like to navigate each cat
 
 h2. Comments
 
-The comment extension has a few steps. There are quite a few forks of this extensions floating around on git hub, but I had the best luck with "this fork.":http://github.com/ntalbott/radiant-comments
-
-h3. Install Will_Paginate
-
-I recommend installing will_paginate as a gem on your system, but for other methods check out the "will paginate wiki.":http://github.com/mislav/will_paginate/wikis/installation
-
-Add git hub as a gem source (if you have not already). Then install the will paginate gem.
-
-<pre><code>sudo gem sources -a http://gems.github.com
-sudo gem install mislav-will_paginate</code></pre>
-
-h3. Install The Comments Extension
-
-Next up, cloning and installing the comments extension.
-
-<pre><code>./script/extension install comments</code></pre>
-
-(If this fails follow the "manual installation instructions":installing-extensions#manual)
-
-This will have created three snippets you can use and added the ability to enable or disable comments on every page. Not to mention comment administration. For more info check out the "readme.":http://github.com/ntalbott/radiant-comments/tree/master
-
-h3. Set Akismet
-
-"Akismet":http://akismet.com/ is a spam blocking system with no CAPTCHA. Akismet provides a free service to personal users, all you need is a "WordPress login":http://wordpress.com/signup/ and API key. (You get the api key in your welcome email when you sign up!)
-
-To add the key, simply open up environment.rb and add the following at the very bottom of the file after the end of the Initializer block:
-
-<pre><code>Radiant::Config['comments.akismet_key'] = "your key here"
-Radiant::Config['comments.akismet_url'] = "your blog url here"</code></pre>
-
-You should now have comments working.
+Refer to the [[Comments Extension]] page for more information.
 
 h2. Tagging
 
-The tags extension allows us to tag our posts (and all other pages) and provides some handy Radiant tags to display tags.
-
-The tags extension is not available through the extension registry so you will need to refer to the "manual installation instructions":installing-extensions#manual. More information might be available on the "Tags extension page":http://github.com/jomz/radiant-tags-extension
-
-This extension allows two options, complex and simple tags. With simple tags each tag is delimitated by a space, while with complex
-tags the semi-colon is used. So to use multi word tags you need to use complex tags. To do so add the following to your environment.rb.
-
-<pre><code>Radiant::Config['tags.complex_strings'] = true</code></pre>
-
-This extension also adds a "Tag Search" page type, where you will end up when you click on a tag. You have to create this page and set the path to it in the config file. It defaults to /search/by-tag/. Changing it to tags:
-
-<pre><code>Radiant::Config['tags.results_page_url'] = "/tags/"</code></pre>
-
-This extension also provides lots of great Radius tags for tag clouds, listing tags, etc. check out the "help page":http://github.com/jomz/radiant-tags-extension/tree/master/HELP.md for more info.
+Refer to the [[Tags Extension]] page for more information.
 
 h2. Next/Previous Radius Tags
 
 You have multiple options for navigating between blog posts.
 
-The first creates next/previous tags for each blog entry.
+h3. Blog Tags Extension
 
-<pre><code>./script/extension install blog_tags</code></pre>
+The Blog Tags extension creates next/previous tags for each blog entry.
 
-(If this fails follow the "manual installation instructions":installing-extensions#manual)
+Refer to the [[Blog Tags Extension]] page for more information.
 
-You can then use the following tags on your article layout/snippet/page.
+h3. Siblings Tags Extension
 
-<pre><code><r:previous><r:link/></r:previous>
-<r:next><r:link/></r:next>
-<r:time_ago_in_words/></code></pre>
+The Siblings Tags extension does a similar task but sets them in a namespace of @siblings:next@ and @siblings:previous@ (as well as other tags).
 
-The "readme":http://github.com/santry/blogtags/tree/master has more info.
+Refer to the [[Siblings Tags Extension]] page for more information.
 
-The second does a similar task but sets them in a namespace of @siblings:next@ and @siblings:previous@ (as well as other tags).
+h3. Blog Extension
 
-<pre><code>./script/extension install siblings_tags</code></pre>
+The Blog extension takes the features of siblings_tags, adds to them and provides a way to loop through each page by author.
 
-(If this fails follow the "manual installation instructions":installing-extensions#manual)
-
-For more details see the @siblings_tags@ "README":http://github.com/nelstrom/radiant-sibling-tags-extension/tree/master#readme file.
-
-The third combines the features of siblings_tags, adds to them, and provides a way to loop through each page by author.
-
-<pre><code>./script/extension install blog</code></pre>
-
-(If this fails follow the "manual installation instructions":installing-extensions#manual)
-
-Additionally, with the @blog@ extension you'll have the @siblings:each_before@ and @siblings:each_after@ to loop through only the pages before or after the current page. You can also list other pages by the current author with @pages:each@ to display the latest blog posts for a particular author.
-
-The Blog extension adds more features to the @author@ tag to allow you to output not only the author's name, but email address as well, and provides a @bio@ text field that each author may edit individually without the need to create a page to hold that author's bio.
+Refer to the [[Blog Extension]] page for more information.
