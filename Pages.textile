@@ -2,7 +2,7 @@ Pages contain the content that fills in the scaffolding created by layouts and s
 
 h2. Edit Page UI
 
-!{max-width:667px}http://img.skitch.com/20090409-1k5tw4d5gkeshhak7iexd512kg.jpg!
+!{max-width:667px}http://img.skitch.com/20090409-xq7en2ins5kkpdtbri2sprdm8f.png!
 
 h2. Attributes
 
