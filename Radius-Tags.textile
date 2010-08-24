@@ -3,14 +3,14 @@ At the heart of Radiant are Radius tags; sometimes just called tag(s) for brevit
 <pre><code>This page's title is: <r:title/>
 This page's URL is: <r:url/></code></pre>
 
-And here’s the same example except with the addition of a [[tag that changes scope|Tags that Change the Scope]] so that the current page shows the title and URL of it's parent page.
+And here’s the same example except with the addition of a [[tag that changes scope|Tags that Change Page Context]] so that the current page shows the title and URL of it's parent page.
 
 <pre><code><r:parent>
   My parent's title is: <r:title/>
   My parent's URL is: <r:url/>
 </r:parent></code></pre>
 
-Radiant comes with a useful selection of Radius [[tags|Radius Tag Reference]] right out the box and [[adding your own tags|Adding Custom Radius Tags]] is straightforward. As we've already seen in the previous example some tags can [[insert content|Tags that Insert Content]] others can [[change the context we're in|Tags that Change the Scope]], behave like [[conditional statements|Conditional Tags]] or allow you to [[iterate over collections|Tags that Work with Collections]]. Once you understand the basics of Radius, you should find that the [[tags|Radius Tag Reference]] not covered explicitly are fairly self-explanatory.
+Radiant comes with a useful selection of Radius [[tags|Radius Tag Reference]] right out the box and [[adding your own tags|Adding Custom Radius Tags]] is straightforward. As we've already seen in the previous example some tags can [[insert content|Tags that Insert Content]] others can [[change the context we're in|Tags that Change Page Context]], behave like [[conditional statements|Conditional Tags]] or allow you to [[iterate over collections|Tags that Work with Collections]]. Once you understand the basics of Radius, you should find that the [[tags|Radius Tag Reference]] not covered explicitly are fairly self-explanatory.
 
 h2. Basic Usage
 
