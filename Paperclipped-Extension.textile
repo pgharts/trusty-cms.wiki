@@ -32,6 +32,8 @@ Then restart your application server.
 
 h2. Configuration Options
 
+Note: While you may use [[Settings extension]], you can of course also set these using the console or by editing environment.rb, see: [[Customizing the Admin UI]].
+
 <pre><code>Radiant::Config["assets.additional_thumbnails"]
 Radiant::Config["assets.storage"]
 Radiant::Config["assets.s3.key"]
