@@ -192,3 +192,4 @@ The best way to learn about Radiant, by far, is to read the source. Ruby is extr
 
 * [[Contributing Code]]
 * [[The Radiant Ethic]]
+* [[Instance vs. Application mode]]
