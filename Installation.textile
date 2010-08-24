@@ -44,14 +44,16 @@ If you don't see any output you'll need to install the latest version of RubyGem
 [geminstall]http://www.ruby-lang.org/en/libraries/#installing-rubygems
 [tgz]http://rubyforge.org/frs/download.php/45905/rubygems-1.3.1.tgz
 
-h2(#radiant). Radiant
+h2(#radiant). The Radiant Gem
 
-Once you have Ruby and RubyGems installed Radiant can be installed by running:
+Once you have Ruby and RubyGems installed the Radiant gem can be installed by running:
 
 <pre><code>sudo gem install radiant</code></pre>
 
 This may prompt you to enter your system administrator password.
 
-Q: Does Radiant run on Rails? Do you need to install RoR separately?
+h2(#radiant_project). Creating a New Project
 
-Q2: Yes does it run on rails or not?
+Once you have the Radiant gem installed you can create a new project with the `radiant` command (which is similar to the `rails` command, but Radiant specific). Run the following command for details:
+
+<pre><code>radiant --help</code></pre>
