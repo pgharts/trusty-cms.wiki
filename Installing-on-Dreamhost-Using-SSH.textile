@@ -188,7 +188,7 @@ SNS solves this problem by giving you dedicated tabs for CSS and JavaScript and 
 In addition there are two related extensions that are useful. sns_minifier will apply CSS and JavaScript compression to your CSS and JavaScript to save on download times and bandwidth. sns_sass_filter lets you use the SASS language for your CSS. In my opinion minimizing your CSS and JavaScript is critical, but SASS is only a matter of preference. 
 
 <pre><code>rake production ray:extension:install name=sns
-rake production ray:extension:install name=sns_minifier</code></pre>
+rake production ray:extension:install name=sns-minifier</code></pre>
 
 h2. Other Extensions
 
