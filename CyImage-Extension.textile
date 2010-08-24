@@ -1,5 +1,5 @@
-Author: Constantine Yurevich
-Homepage: http://github.com/ConstantineYurevich/radiant-cy-image-extension
+*Author*: Constantine Yurevich
+*Homepage*: <a href="http://github.com/ConstantineYurevich/radiant-cy-image-extension">http://github.com/ConstantineYurevich/radiant-cy-image-extension</a>
 
 CyImage extension can be used to implement on-fly image resizing using ImageMagick directly on your Radiant pages.
 
