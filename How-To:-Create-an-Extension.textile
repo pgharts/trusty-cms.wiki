@@ -59,7 +59,7 @@ define_routes do |map|<br />
 end
 </code>
 </notextile>
-@
+
 8. In your Radiant application (sample) root, restart the server:
 @/path/to/project/sample/script/server@
 
