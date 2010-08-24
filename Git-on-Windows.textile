@@ -21,5 +21,4 @@ Refer to [[Installing Extensions]] for the details of installing extensions.
 
 In my case I use VCS not only for source codes, every kind of document I keep
 versions of it using SVN. That's why I think it's important to have a mechanism that
-ensures compaitibility between different OS and/or encodings.[[http://www.registry-cleaners.net/speed-up-my-pc
- speed up my pc]]
+ensures compaitibility between different OS and/or encodings. "speed up my pc" http://www.registry-cleaners.net/speed-up-my-pc
