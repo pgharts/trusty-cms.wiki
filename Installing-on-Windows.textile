@@ -19,7 +19,7 @@ gem install sqlite3  # Or a database that works for you
 gem install thin  # Or a web server that works for you
 gem install radiant</code></pre>
 
-note: thin would not install on windows, and I had to run: "gem install RedCloth -v 4.2 --platform=x86-mswin32-6" before being able to get radiant to install.
+note: thin would not install on windows, and I had to run: "gem install RedCloth -v 4.2 --platform=x86-mswin32-60" before being able to get radiant to install.
 
 h3. Application Server
 
