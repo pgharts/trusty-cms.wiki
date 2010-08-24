@@ -84,7 +84,7 @@ h2(#extensions). Extensions
 ** [[MailTo Extension]] 
 ** [[Multi Site Extension]] - host multiple domains with a single Radiant instance
 ** [[Page Attachments Extension]] - upload files to pages - see also: [[Paperclipped Extension]]
-** [[Paperclipped Extension]] - A file management/upload plugin from Thoughtbot.  Great for images, movies, pdf, etc.
+** [[Paperclipped Extension]] - Great for managing assets such as images, movies, pdf, etc.
 ** [[Reorder Extension]] - change the order of pages
 ** [[Scheduler Extension]] - automated expiration and publishing of pages
 ** [[Search Extension]] - let users search the content of your site
