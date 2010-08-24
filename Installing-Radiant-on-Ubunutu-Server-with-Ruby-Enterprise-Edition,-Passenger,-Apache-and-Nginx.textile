@@ -12,7 +12,13 @@ h2. Table of contents
 
 h2(#intro). Introduction
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+This is an overview of installing Radiant with the focus being on putting Apache+Passenger behind Nginx which serves requests for static files and leaves only dynamic requests to the backend.
+
+It may be helpful if you don't have your real domain name setup to point at your Radiant site to setup *example.com* to point at it. Open your @/etc/hosts@ file and add:
+
+  123.45.67.890 example.com
+
+You'd want to use your slice's IP address.
 
 h2(#ready). Getting ready
 
