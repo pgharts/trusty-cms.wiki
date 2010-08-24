@@ -143,7 +143,7 @@ promotion to Production.  Requires radiant edge as of rel. 0.6.9</dd>
 <dt>Help Inline <small>("git":http://github.com/saturnflyer/radiant-help_inline-extension/)</small></dt>
 <dd>Provide inline help to your users on (almost) every admin page with the ability to turn it off for each user.</dd>
 
-<dt>HomeDir <small>("home":http://abisso.org/projects/home_dir/, "svn":http://www.lilik.it/cgi-bin/viewcvs.cgi/home_dir/trunk/)</small></dt>
+<dt>HomeDir <small>("home":http://abisso.org/projects/home_dir/, "hg":http://bitbucket.org/nolith/home_dir/)</small></dt>
 <dd>This Radiant extension allow you to define /~user routes like apache userdir module.</dd>
 
 <dt>Language Redirect <small>("git":http://github.com/intinig/radiant_language_redirect_extension/tree/master)</small></dt>
