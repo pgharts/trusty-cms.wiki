@@ -1,5 +1,9 @@
 Create a new [[layout|Layouts]] called *Atom Feed* click the *More* link and enter @application/atom+xml@ for the context-type area. In the body enter:
 
+  <r:content/>
+
+Create a new [[page|Pages]] called "News Feed", click the *More* link and set the slug to @news.atom@ in the body part enter:
+
 <pre><code><?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us">
   <id>http://example.com/blog/</id>
@@ -37,4 +41,8 @@ Create a new [[layout|Layouts]] called *Atom Feed* click the *More* link and ent
   </r:find>
 </feed></code></pre>
 
-Adjust where necessary.
+Adjust where necessary. Add a "page page":pages#parts called *ignore*, set the layout to *Atom Feed*.
+
+Now wherever you have the HTML @<head>@ of your site, add:
+
+<pre><code><link href="/news.atom" rel="alternate" title="News Feed" type="application/atom+xml"></code></pre>
