@@ -148,10 +148,10 @@ Found a bug? Can't get something to work? Having a hard time understanding the d
 
 h3. Reporting Bugs or Requesting Features
 
-The best way to report a bug or request a feature is to write the fix or enhancement and then send a "pull request":pull. If you're not that familiar with [[Git]] or the Radiant codebase, you can also "file a ticket":ticket.
+The best way to report a bug or request a feature is to write the fix or enhancement and then send a "pull request":pull. If you're not that familiar with [[Git]] or the Radiant codebase, you can also "file an issue":issue.
 
 [pull]http://github.com/guides/pull-requests
-[ticket]http://radiant.lighthouseapp.com/projects/11883/tickets/new
+[issue]http://github.com/radiant/radiant/issues
 
 h3. Radiant Users Mailing List
 
