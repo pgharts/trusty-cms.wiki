@@ -86,6 +86,21 @@ h2. Create your MySql database
 
 Go to the "MySql Databases" tab in cPanel, and create a new database. Then create a user and password (with all permissions), and assign it to that database. Note that Bluehost appends your username to these, so you will end up with username_database and username_user. In the past I was only able to access MySql databases with my account username and password, but this appears to be fixed. 
 
+h2. "Unpack the Radiant Gem into your vendor directory"
+
+By unpacking the gem into the vendor directory, we can force Radiant to boot up using that specific version, rather than by loading the gem from the usual path. This workaround has some resemblance to the practice of running Radiant on edge, except we’ll be using a stable version, instead of the bleeding edge.
+
+<pre><code>cd vendor
+gem unpack radiant -v=0.8.1 #or whatever the latest version number is...
+# this creates a directory called radiant-0.8.1
+# rename it
+mv radiant-0.8.1/ radiant/
+</code></pre>
+
+You should now be able to run rake tasks and restart your server without seeing a message about “Missing the Radiant 0.8.1 gem”.
+
+Bluehost won't let you 'gem' radiant. It has to be unpacked into the vendor folder. If there's a better way, edit this document.
+
 h2. Run the rake task
 
 With your ssh connection, navigate into the main directory of your app, and then run:
