@@ -70,7 +70,7 @@ Once you have bootstrapped both databases, start up the test server in productio
 
 Now go to "http://localhost:3000/admin/" and login to verify that everything is working correctly.
 
-Once your are logged in click the "Extensions" link in the upper right corner to see the extensions that are currently installed:
+Once you are logged in click the "Extensions" link in the upper right corner to see the extensions that are currently installed:
 
 !{max-width:667px}http://farm2.static.flickr.com/1042/596617046_d3c0fe82b1.jpg!:http://www.flickr.com/photos/86701100@N00/596617046/
 
