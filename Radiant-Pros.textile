@@ -250,6 +250,7 @@ h2. Prime Motif, Inc.
       <li>"blog.railsmachine.com":http://blog.railsmachine.com</li>
       <li>"con-way.com":http://con-way.com</li>
       <li>"diopa.org":http://diopa.org (with "Spurr'd":http://spurrd.com)</li>
+      <li>"myschoolbinder.com":http://myschoolbinder.com (with "Spurr'd":http://spurrd.com)</li>
       <li>"redken.com":http://redken.com (with "Digital Pulp":http://digitalpulp.com)</li>
       <li>"seancribbs.com":http://seancribbs.com</li>
     </ul>
