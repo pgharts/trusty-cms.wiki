@@ -578,3 +578,13 @@ h2. Voltaic Commerce
 </ul>
 </dd>
 </dl>
+
+h2. Kadroit Software Corporation
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.kadroit.com/":http://www.kadroit.com/</dd>
+    <dt>About</dt>
+  <dd>Kadroit is a Canadian based company that provides Radiant CMS, Ruby on Rails, Web 2.0 Design, Social Network, Community Portal Development and eCommerce Application Development expertise.</dd>
+</dl>
+
