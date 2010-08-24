@@ -34,16 +34,17 @@ h2. Configuration Options
 
 Note: While you may use [[Settings extension]], you can of course also set these using the console or by editing environment.rb, see: [[Customizing the Admin UI]].
 
-<pre><code>Radiant::Config["assets.additional_thumbnails"]
+<pre><code>Radiant::Config["assets.additional_thumbnails"] #default: 'normal=normal=640x640>'
 Radiant::Config["assets.storage"]
 Radiant::Config["assets.s3.key"]
 Radiant::Config["assets.s3.secret"]
 Radiant::Config["assets.s3.bucket"]
 Radiant::Config["assets.s3.url"]
 Radiant::Config["assets.s3.path"]
-Radiant::Config["assets.content_types"]
-Radiant::Config["assets.skip_filetype_validation"]
-Radiant::Config["assets.max_asset_size"]</code></pre>
+Radiant::Config["assets.content_types"] #default: 'image/jpeg, image/pjpeg, image/gif, image/png, image/x-png, image/jpg, video/x-m4v, video/quicktime, application/x-shockwave-flash, audio/mpeg, video/mpeg;
+Radiant::Config["assets.display_size"] #default: 'original'
+Radiant::Config["assets.skip_filetype_validation"] #default: true
+Radiant::Config["assets.max_asset_size"] #default: 5</code></pre>
 
 h2. Usage
 
