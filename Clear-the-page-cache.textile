@@ -13,3 +13,7 @@ Use this code to clear the entire cache without relying on a particular Radiant 
 else
   Radiant::Cache.clear
 end</code></pre>
+
+h2. Circumvent cache in development
+
+Access dev.localhost.
