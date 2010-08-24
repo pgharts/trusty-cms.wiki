@@ -103,7 +103,7 @@ To fully integrate an extension with Radiant you should download the "share_layo
 
 3. Restart the server and test. Your Queen extension should have the look and feel of your other Radiant pages.
 
-h2(#look). Granting public access to your extension funktionality
+h2(#look). Granting public access to your extension functionality
 
 The default behavior for accessing your extension controllers requires a login. So if you want to have public functionality without a registration, add '"no_login_required"' as one of the first lines after the head of your controller.
 
