@@ -20,12 +20,17 @@ The "Ruby Lang":ruby website has instructions for installing Ruby on a variety o
 
 [ruby]http://www.ruby-lang.org/en/downloads/
 
+
 h3. Ruby Enterprise Edition
 
 An alternative to the official Ruby package is the "Ruby Enterprise Edition":ree from Phusion, the same company that created and maintains "Passenger":pss. The latest version of Ruby Enterprise Edition runs Radiant without issue. Refer to the <abbr title="Ruby Enterprise Edition">REE</abbr> documentation for installation instructions.
 
 [ree]http://www.rubyenterpriseedition.com/download.html
 [pss]http://modrails.com/install.html
+
+h2(#rails). What About Rails?
+
+You do not need Ruby on Rails installed in order to run Radiant. Radiant ships with its own version of Rails to make deployment easier.
 
 h2(#gem). RubyGems
 
