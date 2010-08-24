@@ -18,8 +18,3 @@ Refer to [[Installing Extensions]] for the details of installing extensions.
 [2]http://github.com/guides/using-git-and-github-for-the-windows-for-newbies
 [3]http://www.gitcasts.com/posts/11
 [4]http://www.gitcasts.com/
-
-In my case I use VCS not only for source codes, every kind of document I keep
-versions of it using SVN. That's why I think it's important to have a mechanism that
-ensures compaitibility between different OS and/or encodings. <a href="http://www.registry-cleaners.net/speed-up-my-pc
-">speed up my pc</a>
