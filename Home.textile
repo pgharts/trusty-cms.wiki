@@ -1,59 +1,155 @@
-h1. Radiant Wiki
+Radiant is a no-fluff, open source content management system designed for small teams. It is similar to Textpattern or MovableType, but is a general purpose content management system (not just a blogging engine).
 
-A new wiki homepage has been proposed, it is currently a work in progress. You can see/edit it [[here|Home edit]] and post your comments/suggestions "here":http://groups.google.com/group/radiantcms-dev/browse_thread/thread/3451247214b576cd.
+# "Installation":#install
+# "The Basics":#basics
+# "Extensions":#extensions
+# "How Tos":#howto
+# "Troubleshooting":#troubleshooting
+# "Getting Help":#help
+# "Radiant in Action":#users
+# "Radiant Pros":#pros
+# "Developers":#dev
 
-h2. Documentation
+h2(#install). Installation
 
-h3. General
+If you just want a quick and easy overview of the installation process take a look at the "Installing Radiant Screencast":mov (direct link to QuickTime movie), the "full post":post is on the "Radiant Blog":blog.
 
-A small [[Radiant Handbook]] is in the works, but is currently very rough. Please help us flesh out the details!
+[mov]http://radiant.s3.amazonaws.com/screencasts/01_install.mov
+[post]http://radiantcms.org/blog/archives/2008/09/05/first-screencast/
+[blog]http://radiantcms.org/blog/
 
-h3. Radius Tags
+*Don't want to get into a whole installation just to test it out?* There is a "live demonstration site":demo available for you to experiment with, the "*Username*" is "*admin*" and the "*Password*" is "*radiant*"; and don't worry about breaking anything the entire demo site is reset to a pristine state on the hour.
 
-Curious about the tags that are available to a Radiant site? Be sure to read Tag Primers "1":http://radiantcms.org/blog/archives/2006/05/11/tag-primer/ and "2":http://radiantcms.org/blog/archives/2006/06/15/tag-primer-2/. There is also a [[page in the handbook|Using Radiant]] which has some useful information. If you are really inquisitive, check out the source for "standard_tags.rb":http://github.com/radiant/radiant/tree/master/app/models/standard_tags.rb. The "Radius Quickstart Guide":http://radius.rubyforge.org/files/QUICKSTART.html also has some great pointers for creating tags.
+[demo]http://demo.radiantcms.org/admin/login
 
-h3. Extensions
+* [[Generic Installation Instructions|Installation]]
+* *By Operating System*
+** [[Gentoo|Installing on Gentoo]]
+** [[Mac OS|Installing on Mac OS]]
+** [[Ubuntu|Installing on Ubuntu]]
+** [[Windows|Installing on Windows]]
+* *By Web Host*
+** [[A Small Orange|Installing on A Small Orange]]
+** [[Bluehost|Installing on Bluehost]]
+** [[Dreamhost Using SSH|Installing on Dreamhost Using SSH]]
+** [[HostingRails|Installing on HostingRails]]
+** [[Prime Hosting|Installing on Prime Hosting]]
+** [[Site5|Installing on Site5]]
+** [[TextDrive|Installing on TextDrive]]
+* *Radiant Hosting Providers*
+** "AVLUX":avlux specializes in Radiant hosting, hosts this site, and includes complete setup and support with all hosting plans.
+** "Radiant CMS Hosting":radiantcmshosting is a small, inexpensive hosting outfit.
+** "Radiant Machine":radiantmachine is a full-service hosting solution for Radiant CMS from the creators of Radiant CMS.
 
-A beautiful tutorial ([[part 1|Creating Radiant Extensions A]] and [[part 2|Creating Radiant Extensions B]]) has been written that will help you create your first [[extension|Extensions]]. There is a (pre v0.6.8) list of [[third party extensions|Thirdparty Extensions]] to give you a head start on your current projects. There is a global "extensions registry":http://ext.radiantcms.org/extensions (created coincidentally with  the "v0.6.8 release":http://radiantcms.org/blog/archives/2008/07/27/radiant-0-6-8---incise-release/ ) of extensions with installer/uninstaller scripts.
+[avlux]:http://avlux.net
+[radiantcmshosting]http://radiantcmshosting.com/
+[radiantmachine]http://radiant-machine.com/blog/
 
-h3. How Tos and Tutorials
+h2(#basics). The Basics
 
-The Radiant Handbook contains a number of helpful [[How Tos]] and [[Tutorials]].
+* *[[Getting Started]]*
+* *[[Pages]]*
+* *[[Layouts]]*
+* *[[Snippets]]*
+* *[[Radius Tags]]*
+** [[Tags that Insert Content]]
+** [[Tags that Change Page Context]]
+** [[Tags that Work with Collections]]
+** [[Conditional Tags]]
+** [[Using the Header Tag]]
+** [[Tag Reference|Radius Tag Reference]]
+* *[[Customizing the Admin UI]]* - see also: [[Settings Extension]]
+** [[Custom File Not Found Page]] (404 response)
+** [[Additional Configuration Options]]
+* *[[FAQs|FAQ]]*
 
-h3. Read the Source Code
+h2(#extensions). Extensions
 
-The best way to learn about Radiant, by far, is to read the source. Ruby is extremely easy to read and Radiant is a straight forward Rails application. So don't be afraid of the source, dig in! The "app directory":http://github.com/radiant/radiant/tree/master/app is a good place to start.
+* *[[What are Extensions?|Extensions]]*
+* *[[Extension Registry]]*
+* *[[Thirdparty Extensions]]*
+* *[[Installing Extensions]]*
+* *[[Uninstalling Extensions]]*
+* *[[Using Extensions]]*
+** [[Blog Extension]] - several blogging features in one package
+** [[Blog Tags Extension]] - next/previous page navigation
+** [[Comments Extension]] - comments for your blog
+** [[Copy Move Extension]] - copy and move pages between parents
+** [[Gallery Extension]]
+** [[Language Redirect Extension]] - redirect visitors based on language
+** [[Mailer Extension]] - great for "Contact Us" style mail forms
+** [[MailTo Extension]] 
+** [[Multi Site Extension]] - host multiple domains with a single Radiant instance
+** [[Page Attachments Extension]] - upload files to pages - see also: [[Paperclipped Extension]]
+** [[Reorder Extension]] - change the order of pages
+** [[Scheduler Extension]] - automated expiration and publishing of pages
+** [[Search Extension]] - let users search the content of your site
+** [[Settings Extension]] - Radiant settings exposed to the admin UI
+** [[Siblings Tags Extension]] - next/previous page navigation
+** [[Simple Password Extension]]
+** [[Tags Extension]] - page tagging as in "web 2.0"
+* *[[Creating Your Own Extensions|Creating Extensions]]*
+** [[Adding Custom Radius Tags]]
+** [[Creating a Link Roll Extension]]
+** [[Removing the Scaffold from the Link Roll Extension]]
+** [[Altering Tabs in the Admin UI]]
+** [[Modifying the Page UI]]
+** [[Extending and Overriding Radiant Behavior]]
+** [[Creating a Custom Page Type]]
+** [[Using Radiant Layouts to Style Extension Controllers]]
 
-h3. See Radiant in Action
+h2(#howto). How Tos
 
-There are an increasing number of [[Radiant Users]] with live sites. Feel free to add your own site.
+* [[Accessing Radiant's User Model]]
+* [[Using Radiant as a blog]]
+* [[Hosting Multiple Websites using mod_proxy]] - see also: [[Multi Site Extension]]
+* [[Making a Sitemap]]
+* [[Elegant Page Level CSS]]
+* [[Output All Page Parts]]
+* [[Reset Your Admin Password]]
+* [[Set a Top Level Page per User]]
+* [[Setup Development Mode]]
+* [[Host a Podcast]]
+* [[Change a Page's Publication Date]]
+* [[Create an Atom Feed]]
+* [[Create a RSS Feed]]
+* [[Migrating from Mephisto]]
+* [[Migrating from SQLite to MySQL]]
+* [[Setup a MySQL Database]]
+* [[Setup a PostgreSQL Database]]
+* [[Setup a SQLite Database]]
+* [[Setup a SQL Server Database]]
+* [[Using Multiple PostgreSQL Schemas]]
+* [[Running on Edge]]
 
-h3. Radiant Pros
+h2(#troubleshooting). Troubleshooting
 
-Looking for some help with your website? [[Radiant Pros]] can help you get it done. 
+* [[Index Sitemap Column Headers Error]]
+* [[Undefined Method for Enumerable]]
+* [[Intermittent Errors with SQLite on Windows]]
+* [[No Secret Given to the Protect from Forgery Call]]
 
-h3. Radiant Hosts
+h2(#help). Getting Help
 
-* "AVLUX":http://avlux.net specializes in Radiant hosting, hosts this site, and includes complete setup and support with all hosting plans.
-* "Radiant CMS Hosting":http://radiantcmshosting.com/ is a small, inexpensive hosting outfit.
-* "Radiant Machine":http://radiant-machine.com/blog/ is a full-service hosting solution for Radiant CMS from the creators of Radiant CMS.
+Found a bug? Can't get something to work? Having a hard time understanding the documentation on the wiki?
 
-h3. Summer Reboot Radiant Documentation 
+h3. Reporting Bugs or Requesting Features
 
-[[Summer Reboot]] is an effort to create comprehensive documentation for Radiant, covering the main aspects of working with Radiant, including the use of common extensions, etc.  The documentation generated in this effort will be eventually merged into the [[Radiant Handbook]] once it has achieved a certain level of maturity.  Join in and help out if you have the time.
+The best way to report a bug or request a feature is to write the fix or enhancement and then send a "pull request":pull. If you're not that familiar with [[Git]] or the Radiant codebase, you can also "file a ticket":ticket.
 
-h2. Reporting Bugs or Requesting Features
+[pull]http://github.com/guides/pull-requests
+[ticket]http://radiant.lighthouseapp.com/projects/11883/tickets/new
 
-The best way to report a bug or request a feature is to write the fix or enhancement and then send a "pull request":http://github.com/guides/pull-requests.  If you're not that familiar with git or the Radiant codebase, you can also "file a ticket":http://radiant.lighthouseapp.com.
+h3. Radiant Users Mailing List
 
-h2. Mailing List
+"The mailing list":list is a great place to ask questions about Radiant.
 
-The <a href="http://radiantcms.org/mailing-list/">mailing list</a> is a great place to ask questions about Radiant. Search the archives:
+[list]http://radiantcms.org/mailing-list/
 
 <form method="get" action="http://www.google.com/custom">
 <p>
 <input type="text" name="q" maxlength="255" size="30" />
-<input type="submit" value="Google Search" />
+<input type="submit" value="Search the archives" />
 
 <input type="hidden" name="cof" value="S:http://radiantcms.org;AH:left;AWFID:58d5d515d673927f;" />
 <input type="hidden" name="domains" value="lists.radiantcms.org" />
@@ -61,25 +157,26 @@ The <a href="http://radiantcms.org/mailing-list/">mailing list</a> is a great pl
 </p>
 </form>
 
-h2. IRC
+h3. IRC
 
-Having trouble using or installing Radiant? Want to share a success story? You can chat with members of the user and developer community in real time in the #radiantcms channel on irc.freenode.net. You'll need an IRC Client. There's a nice "list of them":http://wiki.rubyonrails.com/rails/pages/IRC over on the Ruby on Rails wiki. Additionally, there is the online service "Mibbit":http://www.mibbit.com/ which gives you and IRC Client in your web browser.
+Having trouble using or installing Radiant? Want to share a success story? You can chat with members of the user and developer community in real time in the #radiantcms channel on irc.freenode.net. You'll need an IRC Client. There's a nice "list of them":irc over on the Ruby on Rails wiki. Additionally, there is the online service "Mibbit":mibbit which gives you and IRC Client in your web browser.
 
-h2. Contributions
+[irc]http://wiki.rubyonrails.com/rails/pages/IRC
+[mibbit]http://www.mibbit.com/
 
-Tickets are fine, but patches are better. If you want to change something in Radiant or fix a bug you've run across, there's no faster way to make it happen than to do it yourself.  When developing your patch, keep in mind [[The Radiant Ethic]].
+h2(#users). Radiant in Action
 
-# Before you start:
-#* Subscribe to the "Radiant-Dev mailing list":http://groups.google.com/group/radiantcms-dev and discuss your proposed feature/patch there 
-# Get Radiant ready for patching:
-#* @git clone git://github.com/radiant/radiant.git@
-#* Setup your environment in a way to be able to run the test suite 
-# Make a test-driven change:
-#* Add or change specifications that would prove that your change worked.
-#* Make the change to the source
-#* Verify that all existing specs still work as well as all the new ones you added by running rake 
-# Share your well-tested change:
-#* "Send a pull-request":http://github.com/guides/pull-requests or create a patch with your changes: @git format-patch --stdout > my_properly_named_patch.diff@
-#* *If you don't send a pull-request,* "create a new ticket":http://radiant.lighthouseapp.com/projects/11883-radiant/tickets/new with [PATCH] as the first word in the summary and upload (not paste) your diff.
-#* Announce your change on the "Radiant-Dev mailing list":http://groups.google.com/group/radiantcms-dev.
-#* Keep an eye on your patch in case there are any reservations raised before it can be applied. 
+There are an increasing number of [[Radiant Users]] with live sites. Feel free to add your own site.
+
+h2(#pros). Radiant Pros
+
+Looking for some help with your website? [[Radiant Pros]] can help you get it done.
+
+h2(#dev). Developers
+
+The best way to learn about Radiant, by far, is to read the source. Ruby is extremely easy to read and Radiant is a straight forward Rails application. So don't be afraid of the source, dig in! The "app directory":app is a good place to start.
+
+[app]http://github.com/radiant/radiant/tree/master/app
+
+* [[Contributing Code]]
+* [[The Radiant Ethic]]
