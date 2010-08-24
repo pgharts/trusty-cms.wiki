@@ -18,13 +18,14 @@ h2(#radiant). Your Radiant Application
 
 In your web root (@/path/to/project/@), create a new Radiant application by typing:
 
-<code><pre>radiant --database [yourdbtype] /path/to/project/sample</pre></code>
+@radiant --database [yourdbtype] /path/to/project/sample@
 
 If necessary, configure the database in
 
 @/path/to/project/sample/config/database.yml@
 
 2. Enter the Radiant application directory (@/path/to/project/sample@) and type:
+
 @Rake db:bootstrap@
 
 h2(#createextension). Creating the Extension
@@ -39,17 +40,22 @@ Now, you have a choice to either code your Rails app directly in the extension d
 2.  In @/path/to/project/@, type @rails tmp_app@
 
 3. Within that root, type:
+
 @script/generate scaffold queen name:string email:string kingdom:string@
 
 4. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
+
 <pre><code>cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2
 cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
 cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/
 cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/</code></pre>
 
 5. In your Radiant home directory (@/path/to/project/sample/@)
+
 @rake radiant:extensions:queen:migrate@
+
 and
+
 @rake radiant:extensions:queen:update@
 
 6. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension, replace: 
@@ -61,16 +67,19 @@ and
   # end</code></pre>
 
 with:
+
 <pre><code>define_routes do |map|
     map.resources :queens
 end</code></pre>
 
 7. In your Radiant application (sample) root, restart the server:
+
 @/path/to/project/sample/script/server@
 
 h2(#link). Linking To the Extension
 
 1. In a browser, go to @http://localhost:3000/admin@. Pick a page to edit, Home Page, for example, and type:
+
 @<a href="http://localhost:3000/queens/new">Create a Queen</a>@
 
 This last bit routes requests to localhost:3000/queens/new to the extension application, to create a new Queen.
@@ -82,9 +91,11 @@ h2(#look). Integrating the Look and Feel
 To fully integrate an extension with Radiant you should download the "share_layouts" extension:
 
 1. In @sample/vendor/extensions@, run :
+
 @git clone git://github.com/radiant/radiant-share-layouts-extension.git share_layouts@
 
 2. In @sample/vendor/extensions/queen/app/controllers/@, edit the file: @queen_controllers.rb@. In the beginning of the file, add line:
+
 @radiant_layout '[name of one of your Radiant layouts]'@
 
 (note: In the Radiant Admin window, create a layout if you do not already have one.)
