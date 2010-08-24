@@ -10,7 +10,7 @@ And here’s the same example except with the addition of a [[tag that changes s
   My parent's URL is: <r:url/>
 </r:parent></code></pre>
 
-Radiant comes with a useful selection of Radius [[tags|Tag Reference]] right out the box and [[adding your own tags|Adding Custom Radius Tags]] is straightforward. As we've already seen in the previous example some tags can [[insert content|Tags that Insert Content]] others can [[change the context we're in|Tags that Change the Scope]], behave like [[conditional statements|Conditional Tags]] or allow you to [[iterate over collections|Tags that Work with Collections]]. Once you understand the basics of Radius, you should find that the [[tags|Tag Reference]] not covered explicitly are fairly self-explanatory.
+Radiant comes with a useful selection of Radius [[tags|Radius Tag Reference]] right out the box and [[adding your own tags|Adding Custom Radius Tags]] is straightforward. As we've already seen in the previous example some tags can [[insert content|Tags that Insert Content]] others can [[change the context we're in|Tags that Change the Scope]], behave like [[conditional statements|Conditional Tags]] or allow you to [[iterate over collections|Tags that Work with Collections]]. Once you understand the basics of Radius, you should find that the [[tags|Radius Tag Reference]] not covered explicitly are fairly self-explanatory.
 
 h2. Basic Usage
 
