@@ -29,17 +29,17 @@ script
 vendor
 </code></pre>
 
-You're almost there!  RubyMine looks for three characteristics before deciding something is rails.  The existence of config/boot.rb, db/migrate/ and apps/.  A standard radiant install comes with two of these, all we have to do is make the last one.
+You're almost there!  RubyMine looks for three characteristics before deciding something is rails.  The existence of config/boot.rb, db/migrate/ and app/.  A standard radiant install comes with two of these, all we have to do is make the last one.
 
 <pre><code>
 cd footest
-mkdir apps/
+mkdir app/
 </code></pre>
 
 If you're using subversion to manage your project, there is no reason to commit this app directory back to the repository, as it's just for local testing.  You can set the ignore property on it.
 
 <pre><code>
-svn propedit svn:ignore ./apps
+svn propedit svn:ignore ./app
 </code></pre>
 
 At this point, your radiant app should be ready to go!
