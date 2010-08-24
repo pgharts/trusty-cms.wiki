@@ -19,17 +19,20 @@ sudo rake radiant:freeze:edge && rake radiant:update && rake db:migrate
 </ul>
 
 <h2> 
-Install Multi site extension 
+Setup of the multisite and per-site admin
 </h2>
 <ul>
+<li>Install spanners multi site extension</li>
 <code>
 git submodule add git://github.com/spanner/radiant-multi-site-extension.git vendor/extensions/multi_site<br>
 rake radiant:extensions:multi_site:migrate<br>
 rake radiant:extensions:multi_site:update<br>
 </code>
-<li>Install scoped admin extension</li>
+<li>Install spanners scoped admin extension</li>
 <code>
-git submodule add git://github.com/spanner/radiant-scoped-admin-extension.git vendor/extensions/scoped_admin<br>
+git submodule add git://github.com/spanner/radiant-scoped-admin-extension.git vendor/extensions/scoped_admin
+</code>
+<code>
 rake radiant:extensions:scoped_admin:migrate
 </code>
 </ul>
