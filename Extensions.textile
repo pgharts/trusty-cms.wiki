@@ -9,7 +9,7 @@ Part of what makes Radiant great is that it fulfills the need for most content-m
 
 Extensions are vertical slices of a Rails application, or mini-applications if you will, that are inserted into Radiant at runtime. In many ways, they tackle the same problem as Rails Engines or Merb Slices, which allow you to drop a pre-built application into your own and use it as if it were the same app. The execution of this feat has been quite arduous, and you can read more about it on "John's blog":http://www.wiseheartdesign.com/2006/12/6/rails-needs-something-better-than-engines/. Suffice it to say, with a minimal amount of boilerplate, you can have your own custom models, views, controllers, and libraries running inside Radiant. That’s the power of extensions.
 
-* "Installing Extensions":installing-extensions
-* "Uninstalling Extensions":uninstalling-extensions
-* "Creating Your Own Extensions":creating-your-own-extensions
-* "Ideas For Future Extensions":ideas-for-future-extensions
+* [[Installing Extensions]]
+* [[Uninstalling Extensions]]
+* [[Creating Your Own Extensions]]
+* [[Ideas For Future Extensions]]
