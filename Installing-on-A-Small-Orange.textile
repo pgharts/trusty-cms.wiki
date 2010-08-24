@@ -1,0 +1,11 @@
+*_this article is incomplete if you have successfully deployed Radiant to A Small Orange documenting your experience here would be a tremendous help to the Radiant and A Small Orange communities alike._*
+
+"A Small Orange":http://asmallorange.com has been a great web host so far. Radiant CMS is a content management system for publishing websites. I really recommend it for small teams, because it's simple to use and easy to set up. Here's a guide on how to set up RadiantCMS in a few minutes.
+
+Things you should already know how to do
+
+* Know how to use the shell
+* Know how to use ssh
+* Know how to use cpanel
+
+h2. Download The Source Code
