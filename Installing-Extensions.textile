@@ -83,5 +83,5 @@ How to know an extension's real name?  For that look inside the extension direct
 [gs]http://github.com/search?q=radiant+extension&type=Repositories
 [os]http://code.google.com/p/git-osx-installer/
 [wn]http://code.google.com/p/msysgit/
-[ry]http://wiki.github.com/johnmuhl/radiant-ray-extension
+[ry]http://johnmuhl.github.com/radiant-ray-extension/
 [20]http://wiki.github.com/johnmuhl/radiant-ray-extension/installation
