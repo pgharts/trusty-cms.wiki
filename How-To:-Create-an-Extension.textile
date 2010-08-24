@@ -7,13 +7,13 @@ compatible with Radiant 0.9.0
 
 1. If you don't have a Radiant application, or you want to test this with a sample one, create a Radiant application. If you already have one, you can skip steps 1-2.
 
-@code@radiant --database [yourdbtype] /path/to/project/sample @code@
+@code@ radiant --database [yourdbtype] /path/to/project/sample
 
 and configure the database in
-@code@/path/to/project/sample/config/database.yml@code@
+/path/to/project/sample/config/database.yml
 
 2. Enter the Radiant application directory (/path/to/project/sample) and type:
-@code@Rake db:bootstrap@code@
+Rake db:bootstrap
 
 3.   the Radiant application directory (/path/to/project/sample), run the generator to create the extension:
 script/generate extension queen
