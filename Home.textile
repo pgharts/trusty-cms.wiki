@@ -182,7 +182,7 @@ Having trouble using or installing Radiant? Want to share a success story? You c
 
 h2(#users). Radiant in Action
 
-There are an increasing number of [[Radiant Users]] with live sites. Feel free to add your own site.
+Due to incessant spam the [[Radiant Users]] page has been removed.
 
 h2(#pros). Radiant Pros
 
