@@ -5,16 +5,18 @@ This is a simple instruction set, useful as an exercise, that inserts a Rails ap
 "Integrating the Look and Feel":#look
 
 *Demo Information*
-- Sample app name: "sample"
+- Sample Radiant appication name: "sample"
 - Sample extension name: "queen"
-- Sample Rails app: "tmp_app"
+- Sample Rails application name: "tmp_app"
 
 Compatible with Radiant 0.8.x, 0.9.0
 
 
 h2(#radiant). Your Radiant Application
 
-1. For the sake of a complete example we create a Radiant site. If you already have one you'd like to use, skip to "Creating the Extension":#createextension
+1. For the sake of a complete example we create a Radiant site. If you already have one you'd like to use, skip to "Creating the Extension":#createextension. 
+
+In your web root (@/path/to/project/@), create a new Radiant application by typing:
 
 <code><pre>radiant --database [yourdbtype] /path/to/project/sample</pre></code>
 
