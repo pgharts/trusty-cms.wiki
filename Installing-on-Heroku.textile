@@ -19,6 +19,7 @@ rm -rf `find . -mindepth 3 -name .git`
 rm .gitmodules
 cd ../../
 rake radiant:update
+rake gems:install
 rake db:bootstrap
 </code></pre>
 
