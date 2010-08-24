@@ -41,7 +41,7 @@ Create a new [[page|Pages]] called "News Feed", click the *More* link and set th
   </r:find>
 </feed></code></pre>
 
-Adjust where necessary. Add a "page page":pages#parts called *ignore*, set the layout to *Atom Feed*.
+Adjust where necessary. Add a "page part":pages#parts called *ignore*, set the layout to *Atom Feed*.
 
 Now wherever you have the HTML @<head>@ of your site, add:
 
