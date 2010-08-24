@@ -126,6 +126,7 @@ h2(#howto). How Tos
 * [[Running on Edge]]
 * [[Clear the Page Cache]]
 * [[Running on JBoss Rails]]
+* [[Using RubyMine debugger]]
 
 h2(#troubleshooting). Troubleshooting
 
