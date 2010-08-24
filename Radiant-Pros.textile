@@ -36,7 +36,7 @@ h2. ahorn gmbh – agentur für gestaltung und medienproduktion
   <dd>
     <ul>
      <li>"http://www.kohler-gartendesign.de":http://www.kohler-baumkontrolle.de</li>
-     <li>"http://www.maier-fleischereibedarf.de/":http://www.maier-fleischereibedarf.de/</li>
+     <li>"http://www.maier-fleischereibedarf.de":http://www.maier-fleischereibedarf.de</li>
    </ul>
   </dd>
 </dl>
