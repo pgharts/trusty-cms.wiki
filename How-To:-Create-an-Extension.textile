@@ -116,4 +116,4 @@ What can you do with extensions? The popular Radiant extension development is us
 * Optimizing the interface or performance
 ** [[Blog Extension]]
 ** [[Language Redirect Extension]]
-** [[Paperclipped Extension]
+** [[Paperclipped Extension]]
