@@ -20,6 +20,9 @@ h2. @defaults.page.filter@
 
 The text filter that new pages will have by default.  The default is "" (i.e. none).  Other valid options are "Markdown", "Textile", "SmartyPants".
 
+An example config might look like (if you have the "Fckeditor extension":http://github.com/djcp/radiant-fckeditor/tree/master installed):
+<pre><code>Radiant::Config['defaults.page.filter'] = 'Fckeditor'</code></pre> 
+
 h2. @defaults.page.status@
 
 The status that new pages will have by default.  The default is "Draft".  Other valid options are "Published", "Reviewed", "Hidden".
