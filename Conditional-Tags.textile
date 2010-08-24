@@ -10,13 +10,13 @@ In most programming languages, there is a logical statement along the lines of @
 else
   # do the other thing
   ...
-end</pre></code>
+end</code></pre>
 
 There is no Radius tag equivalent to @else@, but the same effect can be achieved by using a pair of conditions: @if_XXX@ and @unless_XXX@. 
 
 h2. Test if a page has children
 
-Take for example a news listing and consider the situation where there are no news stories. In this case, the contents of the @<r:children:each>@ block would be output zero times, and we would be left with a @<ul></ul>@ containing no @<li>@s. The HTML specification says that an unordered list must contain at least one list item, so an empty @<ul></ul>@ would not validate, and could cause trouble for some browsers. To avoid this possibility, we could use the @<r:if_children>@ tag to first test whether the current page has any children. By placing the @<ul>@ within the @if@ block, we can ensure that it is only used if there are children. We can also use the @<r:unless_children>@ tag to do the equivalent of @else@, providing fallback content for when there are no children.
+Take for example a news listing and consider the situation where there are no news stories. In this case, the contents of the @<r:children:each>@ block would be output zero times, and we would be left with a @<ul></ul>@ containing no @<li>@ elements. The HTML specification says that an unordered list must contain at least one list item, so an empty @<ul></ul>@ would not validate, and could cause trouble for some browsers. To avoid this possibility, we could use the @<r:if_children>@ tag to first test whether the current page has any children. By placing the @<ul>@ within the @if@ block, we can ensure that it is only used if there are children. We can also use the @<r:unless_children>@ tag to do the equivalent of @else@, providing fallback content for when there are no children.
 
 <pre><code><r:find url="/news">
   <r:if_children>
@@ -29,7 +29,7 @@ Take for example a news listing and consider the situation where there are no ne
   <r:unless_children>
     <p>There are no news stories just now. Please check back later.</p>
   </r:unless_children>
-</r:find></pre></code>
+</r:find></code></pre>
 
 h2. Test if the current uses a particular URL
 
@@ -44,6 +44,6 @@ Here is a simple example, which could be used in a "Layout":layouts:
 <r:unless_url matches="^/$">
   <title><r:title/> - Radiant Handbook</title>
 </r:unless_url>
-</head></pre></code>
+</head></code></pre>
 
 The matches attribute used here is a regular expression: @^/$@. The @^@ represents the beginning of the string, and the @$@ represents the end of the string. So this matches a URL consisting of exactly: "/". Nothing more, and nothing less. This, of course, corresponds to the Home page. So the code above would set the page title as "Radiant Handbook" on the homepage, but for all subpages it would use the title of the page, then "... | Radiant Handbook".
