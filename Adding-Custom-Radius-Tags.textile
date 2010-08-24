@@ -32,6 +32,8 @@ So let's create the extension skeleton. Type this in a command prompt set to you
 
 <pre><code>./script/generate extension custom_tags</code></pre>
 
+If you get an error such as "script/generate: Permission denied", make sure the /script/generate file in your project tree has execute permissions (755 should work).
+
 You should see that it created a bunch of files in @vendor/extensions/custom_tags@.  This is where your extension now lives.  Open up your favorite code editor and look around in that directory.  You should see the following items:
 
 * @README@: Contains a description of your extension.  What it does, how you use it, who to thank, that sort of thing.
@@ -213,28 +215,4 @@ Failure, good.  In the rendered output, the tag is returning @/images/icons/.png
 <pre><code>module CustomTags
   include Radiant::Taggable
 
-  desc "Creates an HTML box with a title, icon and body content"
-  tag "box" do |tag|
-%{<div class="box">
-  <h2>
-    <img src="/images/icons/#{tag.attr['icon'] || 'sadface'}.png" />
-    #{tag.attr['title']}
-  </h2>
-  <div class="content">
-    #{tag.expand}
-  </div>
-</div>}
-  end
-end</code></pre>
-
-All that was added was @tag.attr['icon'] || 'sadface'@.  Since @tag.attr@ just returns a hash, it will return @nil@ for any key that is not present.  So using the @||@ operator will return the default of "sadface" if the @icon@ attribute wasn't set.  Without a title attribute, simply, nothing is rendered in that spot.  So that already works as expected.
-
-Run your specs.
-
-<pre><code>..
-
-Finished in 0.484197 seconds
-
-2 examples, 0 failures</code></pre>
-
-Full pass!  Nice job.
+  desc "Creates an HTML box with a title%
