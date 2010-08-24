@@ -258,6 +258,17 @@ h2. Jason Garber
   </dd>
 </dl>
 
+h2. infinitize
+
+<dl>
+    <dt>Company Info</dt>
+    <dd>based in Antwerp, Belgium</dd>
+    <dd>"infinitize.com":http://infinitize.com</dd>
+    <dd>hello [at] infinitize [dot] com</dd>
+    <dt>Radiant Sites</dt>
+    <dd><ul><li><a href="http://infinitize.com">infinitize</a></li>
+            <li><a href="http://fitrent.be">Fitrent</a></li></ul></dd></dl>
+
 h2. InVisible GmbH
 
 <dl>
