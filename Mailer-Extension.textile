@@ -1,0 +1,120 @@
+h2. Getting ready
+
+If this is a brand new Radiant installation or you haven't previously installed the Mailer extension you'll need to install it first. Check out the [[Installing Extensions]] page if you've never installed an extension or just need a refresher. You can login to your Radiant site and click the "Extensions" link at the top to see exactly which extensions are installed.
+
+!{max-width:667px}http://img.skitch.com/20090410-byq6upwr81j88c2nq7b9y2gf5j.png!
+
+h2. Introduction
+
+As with many extensions, Mailer is primarily accessed through [[Radius Tags]], these tags roughly correspond to the @form@ and @input@ tags you would use in HTML. Here is a form for a single text input:
+
+<pre><code><r:mailer:form name="simple_text_input">
+  <r:text name="text"/>
+</r:mailer:form></code></pre>
+
+The @name@ attributes on the @<r:mailer>@ tags are used to refer to the contents of the mailer while you're processing the form, as we'll see later when we start sending mail.
+
+Your Mailer forms can go in any "page part":pages#part that gets used in your layout, @body@, @sidebar@, @my_form@ it doesn't matter. However, the other parts of the Mailer extension require specific page part names. Your configuration must be stored in a part called @mailer@. While your email template can be stored in either an @email@ or @email_html@ part depending on whether you want send plain text or HTML formatted email.
+
+So you need three page parts for a Mailer form; one named @mailer@ that contains your configuration, one named @email@ or @email_html@ that contains your email template, and one named anything you like that contains your actual form tags.
+
+h2. Configuration
+
+Before you can start sending mail there are a couple of adjustments needed in @config/environment.rb@. Find the line @config.frameworks -= [ :action_mailer ]@ and change it to just @config.frameworks -= []@. Then head to the bottom of the file and find the line @ResponseCache.defaults[:logger] = ActionController::Base.logger@. Below that line but before the next @end@ add your the email settings for the account you'll use to send mail. For example here is what it might look like to use authenticated SMTP:
+
+<pre><code>ActionMailer::Base.smtp_settings = {
+  :address => "smtp.example.com",
+  :domain => "example.com",
+  :user_name => "noreply@example.com",
+  :password => "supersecret",
+  :authentication => :login
+}</code></pre>
+
+Save your changes and you're ready to start sending some mail.
+
+h2. A Basic Form
+
+Create a new page at the top level of your site (i.e. a child of your "Home" page) called "Contact"; then add "mailer" and "email" parts, we'll use the "body" part to hold our mailer form.
+
+Let's start in the "email" part. For this demonstration I'll keep the mail template simple, but when you're building your own remember you can create templates as elaborate as your inbox can handle; using a part named "email_html" instead of just "email" enables you to use HTML, Markdown or Textile (and CSS) to create complex templates. Here's my simple template:
+
+<pre><code>from: <r:mailer:get name="name"/>, <r:mailer:get name="email"/>
+
+message:
+<r:mailer:get name="message"/></code></pre>
+
+Again tags are used to generate bits of the final content. As you can probably tell, here we "@:get@" the various pieces of user entered data and insert them into the template. Keep in mind the @name@ of the attribute you @:get@ has to match the values in your mailer form. If your name input was called @full_name@ you'd need to @:get@ the @full_name@ instead.
+
+Your "mailer" part can be as simple as:
+
+<pre><code>subject: "Sent from your mailer form"
+from_field: email
+recipients:
+  - you@example.com</code></pre>
+
+An interesting thing to note here is the @from_field: email@ line, which grabs the email address the user entered and addresses the message from their address. That means when you receive an email and hit reply you'll be replying to the sender instead of noreply@example.com
+
+And the actual mailer:
+
+<pre><code><r:mailer:form name="contact">
+  <fieldset>
+    <legend>Enter your contact information and message.</legend>
+    <r:text name="name"/> <label for="name">Name</label><br>
+    <r:text name="email"/> <label for="email">Email</label><br>
+    <label for="message">Message</label><br>
+    <r:textarea name="message"/><br>
+    <input type="submit" value="Send">
+  </fieldset>
+</r:mailer:form></code></pre>
+
+Pretty simple but if you set the status to published and save the page, you can go to the "Contact" page on your site you can test it out.
+
+!{max-width:667px}http://img.skitch.com/20090410-x6tqykb2yc53g1wapwww2tag37.png!
+
+If your test emails don't go through double check your "mailer" part and @environment.rb@ ActionMailer settings for typos. You should also ensure your ActionMailer authentication settings match the capabilities of your email server.
+
+You may have noticed after sending your test message you end up a less than optimal URL. You can fix this by adding @Radiant::Config['mailer.post_to_page?'] = true@ as the very last line in your @environment.rb@ file. Now the user will be redirected back to the same URL.
+
+h2. A Better Form
+
+Of course, simply redirecting the user to a blank form is still less than optimal. Head back to your "mailer" part and add the following line (you can put it anywhere, mine is below "subject"):
+
+<pre><code>redirect_to: /contact/thanks/</code></pre>
+
+Save the page, then add a child to "Contact" called "Thanks" enter a message for the user in the body part set the status to published and create the page. Now go try your mailer again.
+
+That's better, but have you noticed there isn't any validation on this form? I mean you do want to know the person's name right? Head back to the "body" part on your "Contact" page and edit it as follows:
+
+<pre><code><r:mailer:form name='contact'>
+  <fieldset>
+    <legend>Enter your contact information and message.</legend>
+    <r:if_error on="name"><span>Name is required.</span></r:if_error>
+    <r:text name="name" required="true"/> <label for='name'>Name</label><br>
+    <r:if_error on="email"><span>Email is required.</span></r:if_error>
+    <r:text name="email" required="true"/> <label for='email'>Email</label><br>
+    <label for='message'>Message</label><br>
+    <r:if_error on="message"><span>Message is required.</span></r:if_error>
+    <r:textarea name="message" required="true"/><br>
+    <input type="submit" value="Send">
+  </fieldset>
+</r:mailer:form></code></pre>
+
+!{max-width:667px}http://img.skitch.com/20090410-92f5dk6861icfccnwatiywriy.png!
+
+It still doesn't check for properly formatted email addresses but it at least ensures that the fields have some data, and some is bound to be better than none. For extended validation like checking email addresses for proper formatting (and nearly anything you may want) I often use the "jQuery Validation plugin":http://bassistance.de/jquery-plugins/jquery-plugin-validation/, of course it only works for the +90% users with Javascript enabled but since it's only for extra validation I don't feel like it's that big of a problem. Plus it's simple to hook up to your existing mailer form. Just include "jQuery":http://jquery.com/ and the Validation plugin javascripts in your HTML document then edit your form like so:
+
+<pre><code><r:mailer:form name="contact">
+  <fieldset>
+    <legend>Enter your contact information and message.</legend>
+    <r:if_error on="name"><span>Name is required.</span></r:if_error>
+    <r:text name="name" required="true" class="required"/> <label for="name">Name</label><br>
+    <r:if_error on="email"><span>Email is required.</span></r:if_error>
+    <r:text name="email" required="true" class="required email"/> <label for="email">Email</label><br>
+    <label for="message">Message</label><br>
+    <r:if_error on="message"><span>Message is required.</span></r:if_error>
+    <r:textarea name="message" required="true" class="required"/><br>
+    <input type="submit" value="Send">
+  </fieldset>
+</r:mailer:form></code></pre>
+
+This is just the minimum needed to hook into the Validation plugin, have a look at the "demos section":http://jquery.bassistance.de/validate/demo/ on the plugin site for everything you can do with it.
