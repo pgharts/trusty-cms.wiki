@@ -201,6 +201,23 @@ h2. Digital Pulp, Inc.
   </dd>
 </dl>
 
+h2. Elevator Up
+
+<dl>
+  <dt>About Us</dt>
+  <dd>Elevator Up focuses on small to medium size businesses that are developing, maintaining and growing web applications.</dd>
+  <dd>"elevatorup.com":http://elevatorup.com</dd>
+
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li>"Elevator Up":http://elevatorup.com</li>
+      <li>"ALIVE! Oklahoma Wesleyan University":http://alive.okwu.edu</li>
+      <li>"HROI LLC":http://hroillc.com</li>
+    </ul>
+  </dd>
+</dl>
+
 h2. Gorilla webdesign
 
 <dl>
@@ -313,24 +330,4 @@ h2. Ozgression.com
     Based out of London, United Kingdom.<br />
     "http://www.ozgression.com":http://www.ozgression.com
   </dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li><a href="http://www.gadgetopinions.co.uk">Gadgets UK - Gadget Opinions</a></li>
-    </ul>
-  </dd>
-</dl>
-
-h2. Paceline Group
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>Ulf Moehring</dd> 
-  <dd>email: "ulf@pacelinegroup.com":mailto:ulf@pacelinegroup.com</dd> 
-  <dd>web: "pacelinegroup.com":http://pacelinegroup.com</dd>
-  <dt>Radiant Sites</dt>
-  <dd>
-    <ul>
-      <li>"spencerbrownphoto.com":http://spencerbrownphoto.com/</li>
-      <li>"sumayaagha.com":http://sumayaagha.com</li>
-      <li><a href="http://globaleducationsafaris.org/">globaleducationsafaris.org<
+  %
