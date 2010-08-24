@@ -1,6 +1,6 @@
 Create a new [[layout|Layouts]] called *Atom Feed* click the *More* link and enter @application/atom+xml@ for the context-type area. In the body enter:
 
-  <r:content/>
+<pre><code><r:content/></code></pre>
 
 Create a new [[page|Pages]] called "News Feed", click the *More* link and set the slug to @news.atom@ in the body part enter:
 
