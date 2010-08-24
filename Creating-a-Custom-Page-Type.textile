@@ -157,7 +157,9 @@ The @first_name@, @last_name@ and @rank@ tags are easy to add, since they merely
     Causes the tags referring to a players's attributes to refer to the current page.
 
     *Usage:*
-    <pre><code><r:player>...</r:player></code></pre>
+    #open pre and code tag here ...
+<r:player>...</r:player>
+   #close pre and  code tag here.
   }
   tag 'player' do |tag|
     tag.locals.player = tag.globals.page
