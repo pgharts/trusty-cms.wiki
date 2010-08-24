@@ -128,9 +128,9 @@ The .htaccess file redirects incomming request to the symlinked folder pointing 
 The environments.rb file will now pick up your root url as /symlinkfoldername
 If you do not edit both files you will get a 404 stating the domain.tld/symlinkfoldername doesn't exist.
 
-h2. Passenger Phusion
+h2. Phusion Passenger
 
-Site5 now supports Passenger Phusion... just add the following lines to your .htaccess file to enable it.
+Site5 now supports Phusion Passenger... just add the following lines to your .htaccess file to enable it.
 
 <pre><code>
 PassengerEnabled on
