@@ -273,7 +273,9 @@ h2. InVisible GmbH
 
 <dl>
   <dt>Company Info</dt>
+  <dd>based in Zürich, Switzerland. Provides both Radiant development, design as well as hosting.</dd>
   <dd>"invisible.ch":http://invisible.ch</dd>
+  <dd>info [at] invisible [dot] ch</dd>
 
   <dt>Radiant Sites</dt>
   <dd>
@@ -282,6 +284,7 @@ h2. InVisible GmbH
       <li>"casabar.ch":http://casabar.ch</li>
       <li>"friesi-krippe.ch":http://friesi-krippe.ch</li>
       <li>"revoca.ch":http://revoca.ch</li>
+      <li>"theologischepraxis.ch":http://theologischepraxis.ch</li>
       <li>"zermattsoundz.ch":http://zermattsoundz.ch/</li>
     </ul>
   </dd>
