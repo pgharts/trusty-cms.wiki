@@ -1,0 +1,7 @@
+h2. Debian/Ubuntu
+
+<pre><code>sudo apt-get install git-core</code></pre>
+
+h2. Gentoo
+
+<pre><code>sudo emerge git-core</code></pre>
