@@ -1,5 +1,3 @@
-Radiant 0.6 added support for freezing the Radiant source code into the vendor directory of a Radiant project so that you can run on edge:
-
 <pre><code># Freeze to trunk
 rake radiant:freeze:edge
 
@@ -12,4 +10,4 @@ rake radiant:update
 # Run the migrations
 rake production db:migrate</code></pre>
 
-Note that in order to freeze Radiant your Radiant project needs to be installed via the @radiant@ command. Note that RubyGems:http://rubygems.org is not a requirement for a frozen Radiant application, but you need to use the @radiant@ command that comes with the gem in order to create a fresh Radiant project. However, Git is required.
+Note that in order to freeze Radiant your Radiant project needs to be installed via the @radiant@ command. Note that RubyGems:http://rubygems.org is not a requirement for a frozen Radiant application, but you need to use the @radiant@ command that comes with the gem in order to create a fresh Radiant project. However, [[Git]] is required.
