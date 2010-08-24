@@ -9,16 +9,14 @@ The purpose of this page is to document the setup of radiant with multisite. Wit
   <li>Install a regular Radiant version 9.x edge latest version and edit database.yml</li>
 </ul>
 
-<ul>
-  <pre><code> 
-  	sudo gem install radiant
+
+  <pre><code>sudo gem install radiant
   	radiant --database=[mysql|postresql|sqlite3|sqlserver|db2] /path/to/project
   cd /path/to/project
   vi config/database.yml
     rake radiant:freeze:edge 
     rake radiant:update
-  rake db:migrate </pre></code> 
-</ul>
+  rake db:migrate</pre></code> 
 
 <h2> Setup hosts file &amp; Git </h2>
 
