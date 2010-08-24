@@ -1,0 +1,38 @@
+h1. Radiant 0.8.0 (RC1)
+
+h2. 1. The @default_order@ plugin has been removed.
+
+*Old:*
+<notextile><pre><code class="ruby">order_by :name</code></pre></notextile>
+*New:*
+<notextile><pre><code class="ruby">default_scope :order => "name ASC"</code></pre></notextile>
+
+h2. 2. @application.rb@ &rarr; @application_controller.rb@
+
+@application.rb@ has changed to @application_controller.rb@ in accordance with Rails convention.
+
+*Old:*
+<notextile><pre><code class="ruby">require_dependency 'application'</code></pre></notextile>
+
+*New:*
+<notextile><pre><code class="ruby">require_dependency 'application_controller'</code></pre></notextile>
+
+h2. 3. @ResponseCache@ &rarr; @Radiant::Cache@
+
+Remove all references to @ResponseCache@.
+
+If you want to cache non-page items, simply apply an appropriate @Cache-Control@ header to your response using ActionController's  @expires@ method. Use @expires_now@ to prevent caching.
+
+To manually clear the cache:
+
+<notextile><pre><code class="ruby">Radiant::Cache.clear</code></pre></notextile>
+
+@Radiant::Cache@ is built on top of @Rack::Cache@, which is included in vendor. As a result of this change, @SiteController@ no longer has a @show_uncached_page@ method. All requests to @SiteController@ imply an uncached or expired page.
+
+h2. 4. Testing Frameworks: RSpec 1.2.4, Cucumber 0.3.x, Webrat 0.4.4+
+
+Now uses RSpec 1.2.4 (exact version), any 0.3 family version of Cucumber, and Webrat 0.4.4 or greater (in the same family).  These are added as gem dependencies to @config/environments/test.rb@. @spec_integration@ is no longer used.
+
+h2. 5. Rails 2.3.2
+
+Rails 2.3.2 is included.  Please refer to information on upgrading from Rails 2.1.x for any significant changes there.
