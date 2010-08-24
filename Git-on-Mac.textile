@@ -1,8 +1,8 @@
-Having Git installed on your system will make it simpler to install and manage Radiant extensions.
+Having Git installed on your system will make it simpler to download, install and manage Radiant extensions.
 
 h2. Using Macports
 
-If you have Macports installed, you can use it to install Git using the Terminal.
+If you have Macports installed, you can use it to install Git from the Terminal, like so…
 
 <pre><code>sudo port install git-core</code></pre>
 
