@@ -1,73 +1,77 @@
 Demo info: 
-sample app name: "sample"
-sample extension name: "queen"
-sample Rails app: "tmp_app"
+- sample app name: "sample"
+- sample extension name: "queen"
+- sample Rails app: "tmp_app"
 
-compatible with Radiant 0.9.0
+Compatible with Radiant 0.9.0
 
 1. If you don't have a Radiant application, or you want to test this with a sample one, create a Radiant application. If you already have one, you can skip steps 1-2.
 
 @radiant --database [yourdbtype] /path/to/project/sample@
 
-and configure the database in
-/path/to/project/sample/config/database.yml
+If necessary, configure the database in
 
-2. Enter the Radiant application directory (/path/to/project/sample) and type:
-Rake db:bootstrap
+@/path/to/project/sample/config/database.yml@
 
-3.   the Radiant application directory (/path/to/project/sample), run the generator to create the extension:
-script/generate extension queen
+2. Enter the Radiant application directory (@/path/to/project/sample@) and type:
+@Rake db:bootstrap@
 
-Check that the generator created your extension by going to /path/to/project/sample/vendor/extensions. The extension directory queen should be there, with a full set of subdirectories.
+3. In the Radiant application directory (@/path/to/project/sample@), run the generator to create the extension, which in our case is "queen."
+@script/generate extension queen@
 
-4. Now, you have a choice to either code your Rails app directly in the extension directory, or make it elsewhere, outside of the Radiant application, and copy it over. We'll create it outside in another Rails instance (recommended) and copy the files to the extension directory. Here's an example of creating a Ruby on Rails app using scaffolding, in another Rails instance.*
-4a. rails tmp_app
-4b. Within that root,  script/generate scaffold queen name:string email:string
+To test, check that the generator created your extension by going to @/path/to/project/sample/vendor/extensions@. The extension directory queen should be there, with subdirectories.
 
-5. Copy over those files to the vendor/extension directory.
-cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/  *note: includes layout directory
-cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
-cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/
-cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/
+4. Now, you have a choice to either code your Rails app directly in the extension directory, or make it elsewhere, outside of the Radiant application, and copy it over. We'll create it outside in another Rails instance (recommended) and copy the files to the extension directory. Here's an example of creating a Ruby on Rails app using scaffolding, in another Rails instance. For more info, check the bottom of this how-to (*).
+4a. In @/path/to/project/@, type @rails tmp_app@
+4b. Within that root, type:
+@script/generate scaffold queen name:string email:string kingdom:string@
 
-7. In your Radiant home directory (/path/to/project/sample/)
-rake radiant:extensions:queen:migrate
+5. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
+@cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2  *note: includes layout directory
+@cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/@
+@cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/@
+@cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/@
+
+7. In your Radiant home directory (@/path/to/project/sample/@)
+@rake radiant:extensions:queen:migrate@
 and
-rake radiant:extensions:queen:update
+@rake radiant:extensions:queen:update@
 
-8. In the extension directory (/sample/vendor/extensions/queen), edit the /queen_extension.rb file, to define the routes to your extension:
-
+8. In the extension directory (@/sample/vendor/extensions/queen@), edit the @queen_extension.rb@ file, to define the routes to your extension:
+@
 replace:
   # define_routes do |map|
   #   map.namespace :admin, :member => { :remove => :get } do |admin|
   #     admin.resources :queen
   #   end
   # end
-
+@
 with:
-
+@
 define_routes do |map|
     map.resources :queens
 end
 
+@
+8. In your Radiant application (sample) root, restart the server:
+@/path/to/project/sample/script/server@
 
-8. Start your server in the Radiant root: /path/to/project/sample/script/server
-
-9. In a browser, go to http://localhost:3000/admin. Pick a page to edit, Home Page, for example, and type:
-
+9. In a browser, go to @http://localhost:3000/admin@. Pick a page to edit, Home Page, for example, and type:
+@
 <a href="http://localhost:3000/queens/new">Create a Queen</a>
-
+@
 This last bit routes requests to localhost:3000/queens/new to the extension application, to create a new Queen.
 
-In a new browser window, test this by going to http://localhost:3000. When clicked, the link should go to a new form that you can submit, and view. 
+In a new browser window, test this by going to @http://localhost:3000@. When clicked, the link should go to a new form that you can submit, and view. 
 
 
 Note: to fully integrate an extension with Radiant you should download the "share_layouts" extension:
 
-1) In sample/vendor/extensions, run git clone git://github.com/radiant/radiant-share-layouts-extension.git share_layouts
+1) In @sample/vendor/extensions@, run :
+@git clone git://github.com/radiant/radiant-share-layouts-extension.git share_layouts@
 
-2) In sample/vendor/extensions/queen/app/controllers/, edit the file: queen_controllers.rb. In the beginning of the file, add line:
-radiant_layout '[name of one of your Radiant layouts]'
+2) In @sample/vendor/extensions/queen/app/controllers/@, edit the file: @queen_controllers.rb@. In the beginning of the file, add line:
+@radiant_layout '[name of one of your Radiant layouts]'@
 
 (note: In the Radiant Admin window, create a layout if you do not already have one.)
 
