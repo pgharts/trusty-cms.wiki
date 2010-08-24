@@ -1,6 +1,6 @@
 h2. Getting ready
 
-If this is a brand new Radiant installation or you haven't previously installed the Mailer extension you'll need to install it first. Check out the [[Installing Extensions]] page if you've never installed an extension or just need a refresher. You can login to your Radiant site and click the "Extensions" link at the top to see exactly which extensions are installed.
+You can login to your Radiant site and click the "Extensions" link at the top to see exactly which extensions are installed.
 
 !{max-width:667px}http://img.skitch.com/20090410-byq6upwr81j88c2nq7b9y2gf5j.png!
 
