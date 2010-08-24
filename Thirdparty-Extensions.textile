@@ -65,7 +65,7 @@ h2. Other Extensions
 <dd>An extension to make a page give another page's content</dd>
 
 <dt>Archieve Hacks <small>("Github":http://github.com/alno/radiant-archive-hacks-extension/tree/master)</small></dt>
-<dd>Some hacks for standart archive extensions, improving its usability</dd>
+<dd>Some hacks for standard archive extensions, improving its usability</dd>
 
 <dt>Back Door <small>("docs":http://backdoor.rubyforge.org, "svn":http://backdoor.rubyforge.org/svn/trunk)</small></dt>
 <dd>Allows executing Ruby code directly inside Radiant templates</dd>
