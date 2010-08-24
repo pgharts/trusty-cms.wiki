@@ -33,7 +33,7 @@ Tickets are fine, but patches are better. If you want to change something in Rad
 
 # Before you start:
 #* Subscribe to the "Radiant-Dev mailing list":http://groups.google.com/group/radiantcms-dev and discuss your proposed feature/patch there 
-#Get Radiant ready for patching:
+# Get Radiant ready for patching:
 #* @git clone git://github.com/radiant/radiant.git@
 #* Setup your environment in a way to be able to run the test suite 
 # Make a test-driven change:
