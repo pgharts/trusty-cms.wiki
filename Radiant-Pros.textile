@@ -41,6 +41,33 @@ h2. ahorn gmbh – agentur für gestaltung und medienproduktion
   </dd>
 </dl>
 
+h2. Aissac SRL
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>
+    <ul>
+      <li>Based in Cluj Napoca, Romania</li>
+      <li>"http://aissac.ro":http://www.aissac.ro</li>
+      <li>contact [at] aissac.ro</li>
+    </ul>
+  </dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li><a href="http://aissac.ro/">http://aissac.ro</a></li>
+      <li><a href="http://modullo-web.ro/">http://modullo-web.ro</a></li>
+      <li><a href="http://modullo-advertising.ro/">http://modullo-advertising.ro</a></li>
+      <li><a href="http://modullo-print.ro/">http://modullo-print.ro</a></li>
+      <li><a href="http://tezauruldaciei.ro/">http://tezauruldaciei.ro</a></li>
+      <li><a href="http://euro5.ro/">http://euro5.ro</a></li>
+      <li><a href="http://www.atp-exodus.ro/">http://www.atp-exodus.ro</a></li>
+      <li><a href="http://thequeue.net/">http://thequeue.net</a></li>
+      <li><a href="http://opp.ro/">http://opp.ro</a></li>
+    </ul>
+  </dd>
+</dl>
+
 h2. AVLUX Enterprises, LLC
 
 <dl>
