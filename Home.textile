@@ -39,7 +39,7 @@ Tickets are fine, but patches are better. If you want to change something in Rad
 #* Make the change to the source
 #* Verify that all existing specs still work as well as all the new ones you added by running rake 
 # Share your well-tested change:
-#* Send a pull-request or create a patch with your changes: @git format-patch --stdout > my_properly_named_patch.diff@
+#* "Send a pull-request":http://github.com/guides/pull-requests or create a patch with your changes: @git format-patch --stdout > my_properly_named_patch.diff@
 #* *If you don't send a pull-request,* "create a new ticket":http://radiant.lighthouseapp.com/projects/11883-radiant/tickets/new with [PATCH] as the first word in the summary and upload (not paste) your diff.
 #* Announce your change on the "Radiant-Dev mailing list":http://groups.google.com/group/radiantcms-dev.
 #* Keep an eye on your patch in case there are any reservations raised before it can be applied. 
