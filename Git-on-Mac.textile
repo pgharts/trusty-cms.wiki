@@ -1,6 +1,6 @@
 h2. Macports
 
-  sudo port install git-core
+<pre><code>sudo port install git-core</code></pre>
 
 For information on installing Macports refer to "their documentation":http://www.macports.org/install.php.
 
