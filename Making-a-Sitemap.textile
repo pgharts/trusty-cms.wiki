@@ -6,7 +6,10 @@ h3. Step One
 
 Create a child of the homepage titled @Sitemap@, or something similar, and somewhere in its Body part enter the following:
 
-<pre><code><ul>
+<pre><code><r:find url="/">
+    <r:link />
+  </r:find>
+<ul>
   <r:find url="/">
     <r:snippet name="sitemapper"/>
   </r:find>
