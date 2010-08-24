@@ -13,7 +13,7 @@ This describes how to take an existing "site" and convert it to a Radiant Templa
 #* Set its template to the created template from step 1.
 #* Test by browsing to the root page.
 #* It *should* look like Andreas' example.
-#* If it doesn't, then you've made a mistake in #2 and/or #3
+#* If it doesn't, then you've made a mistake in step 2 and/or step 3
 # Create some dummy content of you own in @/@
 # Go to the template and find out where in @<body>@ the example content is.  Leave all the menu stuff alone for now.
 #* Replace Andreas' wordage with @<r:content />@
@@ -26,7 +26,7 @@ p. I strongly suggest doing this:
 * take the main menu stuff from the template and put it in a snippet    called "mainmenu" and replace it in the template with 	@<r:snippet name="mainmenu" />@ 
 * test
 
-p. You can do put more content into snippets. Think of your page as a system of modules held together by the layout template. Menus, header, footer, navigation are likely candidates for snippets. This way you divide your page and make it more readable and maintainable. Instead of having one big template, you have nice small blocks, and since they are each snippets, they can be edited piece by piece.
+p. You can put more content into snippets. Think of your page as a system of modules held together by the layout template. Menus, header, footer, navigation are likely candidates for snippets. This way you divide your page and make it more readable and maintainable. Instead of having one big template, you have nice small blocks, and since they are each snippets, they can be edited piece by piece.
 
 p. Now, based on hard earned experience, I suggest your template has bits like this in it ...
 
@@ -71,6 +71,6 @@ bc.  <r:if_content part="head">
 
 fn1.  "Free" as in released into the public domain, Creative Commons or other licencing
 
-fn2.  Another option is to create a Layout Template with @text/css@ as content type - let's call it StyleSheet. Then create a page with this newly created layout, give it a good mal - e.g. "styles" -  and paste all your CSS content inside this page. Alter the links in your main layout to correctly map to the url you've given the newly created stylesheet page. It's a bit slower than the filesystem access but you now easily can edit your styles inside the radiant admin interface without poking around in files.
+fn2.  Another option is to create a Layout Template with @text/css@ as content type - let's call it StyleSheet. Then create a page with this newly created layout, give it a good name - e.g. "styles" -  and paste all your CSS content inside this page. Alter the links in your main layout to correctly map to the url you've given the newly created stylesheet page. It's a bit slower than the filesystem access but you now easily can edit your styles inside the radiant admin interface without poking around in files.
 
 fn3.A further option is to make use of the SnS extension
