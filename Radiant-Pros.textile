@@ -29,7 +29,7 @@ h2. ahorn gmbh – agentur für gestaltung und medienproduktion
      <li>Webdesign, Typography</li>
      <li>HTML/CSS/Javascript (Front-End Development)</li>
      <li>Expertise in upcoming web standards such as HTML5</li>
-     <li>Pioneering the mobile web</li>
+     <li>Pioneering the mobile web (for more about this, see: "http://mguide.info":http://mguide.info)</li>
    </ul>
   </dd>
   <dt>Radiant Sites</dt>
