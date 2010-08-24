@@ -110,23 +110,13 @@ RewriteCond %{REQUEST_URI} !^/symlinkfoldername/(.*) [NC]
 RewriteRule ^(.*)$ /symlinkfoldername/$1
 </code></pre>
 
-Now  edit your .htaccess file located in the public directory of your rails app
-nano ~/appname/public/.htaccess
+edit your environments.rb file & add the line
 
-<pre><code>
-PassengerEnabled on
-RailsEnv production
-PassengerAppRoot /home/username/appdir/
-Options    all
-RewriteEngine On
-RewriteCond %{REQUEST_URI} !^/symlinkfoldername/
-RewriteRule ^(.*)$ / 
-</code></pre>
+<pre><code>config.action_controller.relative_url_root = '/symlinkfoldername'</code></pre>
 
 Here is a little explaination on what the above does.
 
 requests to your main domain.tld are pointed to ~/public_html - This cannot be changed.
 The .htaccess file redirects incomming request to the symlinked folder pointing to your public folder of your rails application.
-The .htaccess file in your public dir, redirects the requst /symlinked folder to the root of your application /
-
-If you do not add both .htaccess files you will get a 404 stating the domain.tld/symlinkfoldername doesn't exist.
+The environments.rb file will now pick up your root url as /symlinkfoldername
+If you do not edit both files you will get a 404 stating the domain.tld/symlinkfoldername doesn't exist.
