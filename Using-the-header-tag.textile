@@ -1,8 +1,6 @@
-h2. Don't repeat yourself
+There is another [[conditional tag|Conditional Tags]] built in to Radiant which diverges from the @<r:if_@ or @<r:unless_@ naming convention. It is called @<r:header>@, whose condition would roughly translate as: *if this value differs from the predecessor*. This is useful if, when iterating over a collection of pages, you want to avoid repeating some value which might be common to two or more consecutive pages.
 
-There is another [[Conditional Tags]] built in to Radiant which diverges from the @if_XXX@ or @unless_XXX@ naming convention. It is called @<r:header>@, whose condition would roughly translate as: *if this value differs from the predecessor*. This is useful if, when iterating over a collection of pages, you want to avoid repeating some value which might be common to two or more consecutive pages.
-
-We shall use the following site map for illustration:
+We’ll use this sitemap in the rest of the examples in this article:
 
 <pre><code>Title                                     Publication date
 =====                                     ================
@@ -15,6 +13,8 @@ Home
       \_Reprehenderit in voluptate        2008-02-03
       \_Tempor incididunt ut labore       2008-02-22
       \_Voluptate velit                   2007-11-02</code></pre>
+
+h3. Single Headers
 
 Say you wanted to list all of the blog pages, grouped together under a heading of the month in which they were published. This is a perfect opportunity to use the @<r:header>@ tag. 
 
@@ -50,14 +50,12 @@ Lets step through the first few iterations in the example above:
 
 * For the first page, the contents of @<r:header>@ evaluate to @<h3>March 2008</h3>@. Being the first item, it has no predecessor, and so the @<r:header>@ tag allows its contents to be output. 
 * For the second page, the contents of @<r:header>@ evaluate to @<h3>February 2008</h3>@.  This is different from the previous value, so it is output to the page. 
-* The third page has the same month and year of publication as its predecessor, so the @<r:header>@ tag suppresses its contents.
-* The fourth page renders @<h3>January 2008</h3>@, which is different from the previous value, so it is output to the page. 
+* The third page has the same month and year of publication as its predecessor (February 2008), so the @<r:header>@ tag suppresses its contents.
+* The fourth page renders @<h3>January 2008</h3>@, which is different from the previous value, so it is output to the page.
 
-h3. Multiple headers
+h3. Multiple Headers
 
 The @<r:header>@ tag can be used more than once per block. By passing a @name@ attribute to each @<r:header>@ tag, they can operate independent of each other. We'll use another example to demonstrate how this might be useful.
-
-<pre><code>[missing example]</code></pre>
 
 You might look at the example above and decide that it is unnecessary to repeat the year every time. Instead, we could just output the year once, then all articles for each month in which articles were published as subsections. 
 
@@ -105,4 +103,4 @@ Now lets focus on the @<r:header name="month">@ tag, because this is where thing
 
 <h4>Officia deserunt mollit</h4></code></pre>
 
-Just because November 2006 and November 2007 have the same month name, doesn't mean they are the same month! Obviously, we want to output the month name in the example above. This was achieved in the earlier example by using the @restart@ attribute on the @<r:header name="year">@ tag. By setting @restart="month"@, we tell Radius that whenever the @year@ header encounters a new value, it should restart(reset) the @month@ header. When a header tag has been restart(reset), it has no previous value against which to make a comparison, as though it is making its first pass.
+Just because November 2006 and November 2007 have the same month name, doesn't mean they are the same month! Obviously, we want to output the month name in the example above. This was achieved in the earlier example by using the @restart@ attribute on the @<r:header name="year">@ tag. By setting @restart="month"@, we tell Radius that whenever the @year@ header encounters a new value, it should restart (reset) the @month@ header. When a header tag has been restart (reset), it has no previous value against which to make a comparison, as though it is making its first pass.
