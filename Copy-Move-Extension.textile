@@ -1,29 +1,26 @@
-CopyMove is a very useful extension that allows you to copy and move pages within your site. This is especially useful if you have got a page in the wrong place or needs to be categorized. Also, it comes in handy when you are just trying to create a new page based on an earlier one.
-
-The content here is based mostly on the "CopyMove home page":http://gravityblast.com/projects/radiant-copymove-extension/ with a few screenshots added in about its usage.
+*Copy/Move* is a very useful extension that allows you to copy and move pages within your site. This is especially useful if you have got a page in the wrong place or needs to be categorized. Also, it comes in handy when you are just trying to create a new page based on an earlier one.
 
 h2. Installation
 
-Note: *On versions of Radiant before 0.6.7, you will need the [[Shards extension]] to be installed.*
+From the root of your Radiant project run:
 
-<pre><code>cd /radiant/project
-./script/install copy_move</code></pre>
+<pre><code>./script/install copy_move</code></pre>
 
-To complete installation, you need to 'install' it by using its Rake task - from the root of your Radiant site, run the following:
+(If that fails try the "manual installation method":installing-extensions#manual)
+
+To complete installation, you need to 'install' it by using its Rake task - from the root of your Radiant site run:
 
 <pre><code>rake production radiant:extensions:copy_move:install</code></pre>
 
-This copies the images that CopyMove uses to the public folder. Once this is done, you are ready to restart your application server and start using the CopyMove extension.
+This copies the images that *Copy/Move* uses to the public folder and runs and migrations necessary. Once this is done, you are restart your application server.
 
 h2. Usage
 
-The extension is visible only when you are logged in to the Admin area. After installing the extension, log into your Radiant site. You should see a button called 'Copy/Move' in the row where the names of the pages are displayed.
+After installing the extension, log into your Radiant site and go to the *Pages* tab. Click on the new button called *Copy/Move* next to the name of a page.
 
-!{max-width:667px}http://www.onghu.com/radiant_summer/art2/copy_move_is_there.png!
+Using the extension is really simple - in front of any of the pages that you want to copy or move, click on the *Copy/Move* button and it pops up a special interface for telling it what you want to do. Select the appropriate task and the status you want the new or moved page to have and click on *OK*.
 
-Using the extension is really simple - in front of any of the pages that you want to copy or move, click on the 'Copy/Move' button and it pops up the following menu asking you what to do. Select the task you want to do and the status you want the new copied pages or the moved page to have and click on 'OK' - you're done!
-
-!{max-width:667px}http://www.onghu.com/radiant_summer/art2/copy_move_options.png!
+!{max-width:667px}http://img.skitch.com/20090410-rc6t4ksawk48jt84fg6re3jq2p.png!
 
 h2. Known Problems
 
