@@ -507,7 +507,7 @@ h2. Steven Southard
 
 <dl>
   <dt>About</dt>
-  <dd>Steven is an American-based Developer/Designer that provides turn key services from planning to design, development to deployment.</dd>
+  <dd>Steven is an American-based Developer/Designer that provides turn-key services from planning to design, development to deployment.</dd>
   <dd> "http://www.stevensouthard.com/":http://www.stevensouthard.com</dd>
   
   <dt>Radiant Sites</dt>
