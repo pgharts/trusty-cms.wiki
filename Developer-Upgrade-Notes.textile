@@ -1,3 +1,32 @@
+h1. Radiant 0.9
+
+h2. AdminUI Tab API has changed
+
+Radiant now supports nested navigation. Selecting a tab in the interface will bring you to the first listed navigation item for that tab. You will no longer just add a single tab for each area you need to add. You may add links to existing tabs, or add your own tabs and add links there.
+Additionally, tab visibility is no longer determined when adding the tab, but the controllers will be checked for a user's access to the path specified. 
+
+*Old:*
+<notextile><pre><code class="ruby">
+def activate
+  admin.tabs.add "Advertisements", "/admin/advertisements", :after => "Layouts", :visibility => [:all]
+end
+</code></pre></notextile>
+*New:*
+<notextile><pre><code class="ruby">def activate
+  tab "Content" do
+    add_item "Advertisements", "/admin/advertisements", :after => "Pages"
+  end
+  tab "Advertisements" do # or, add your own tab
+    add_item "Recently Created", "/admin/advertisements/recent"
+    add_item "Expiring", "/admin/advertisements/expiring"
+  end
+end</code></pre></notextile>
+
+Using the old style "admin.tabs.add" will continue to work in 0.9 (placing links in the "Content" tab) but it is deprecated and will be removed in a future version.
+The default tabs are "Content" (consisting of Pages) and "Design" (consisting of Snippets and Layouts).
+
+Be sure to set "only_allow_acces_to" in your controller if you need to restrict access based on a user's role (see an example "in the layouts controller.":http://github.com/radiant/radiant/blob/master/app/controllers/admin/layouts_controller.rb#L2-L5)
+
 h1. Radiant 0.8.0
 
 h2. 1. The @default_order@ plugin has been removed.
