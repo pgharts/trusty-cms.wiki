@@ -182,7 +182,7 @@ Congrats! You should have a new working tag!  Time to boot up radiant and try it
 
 <pre><code><r:box icon="happyface" title="I did it!">Foo</r:box></code></pre>
 
-to some page content.  View the source of the genrated page and it should be looking good.
+to some page content.  View the source of the generated page and it should be looking good.
 
 h2. Optional Attributes
 
