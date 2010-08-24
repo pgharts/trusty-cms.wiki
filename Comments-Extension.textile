@@ -1,0 +1,31 @@
+The comment extension has a few steps. There are quite a few forks of this extensions floating around on git hub, but I had the best luck with "this fork.":http://github.com/ntalbott/radiant-comments.
+
+h2. Install Will_Paginate
+
+I recommend installing will_paginate as a gem on your system, but for other methods check out the "will paginate wiki.":http://github.com/mislav/will_paginate/wikis/installation
+
+Add git hub as a gem source (if you have not already). Then install the will paginate gem.
+
+<pre><code>sudo gem sources -a http://gems.github.com
+sudo gem install mislav-will_paginate</code></pre>
+
+h2. Install The Comments Extension
+
+Next up, cloning and installing the comments extension.
+
+<pre><code>./script/extension install comments</code></pre>
+
+(If this fails follow the "manual installation instructions":installing-extensions#manual)
+
+This will have created three snippets you can use and added the ability to enable or disable comments on every page. Not to mention comment administration. For more info check out the "readme.":http://github.com/ntalbott/radiant-comments/tree/master
+
+h2. Set Akismet
+
+"Akismet":http://akismet.com/ is a spam blocking system with no CAPTCHA. Akismet provides a free service to personal users, all you need is a "WordPress login":http://wordpress.com/signup/ and API key. (You get the api key in your welcome email when you sign up!)
+
+To add the key, simply open up environment.rb and add the following at the very bottom of the file after the end of the Initializer block:
+
+<pre><code>Radiant::Config['comments.akismet_key'] = "your key here"
+Radiant::Config['comments.akismet_url'] = "your blog url here"</code></pre>
+
+You should now have comments working.
