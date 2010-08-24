@@ -1,5 +1,9 @@
 h1. Radiant 0.9
 
+h2. define_routes has been deprecated
+
+Radiant Extensions may now create routes in the extension's config/routes.rb file.
+
 h2. AdminUI Tab API has changed
 
 Radiant now supports nested navigation. Selecting a tab in the interface will bring you to the first listed navigation item for that tab. You will no longer just add a single tab for each area you need to add. You may add links to existing tabs, or add your own tabs and add links there.
