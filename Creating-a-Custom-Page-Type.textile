@@ -70,7 +70,7 @@ h3. Add partial with fields to the page edit view
 
 We want @first_name@, @last_name@ and @rank@ to be editable as fields in the page editor form. To meet that end, we use the "shards" functionality of Radiant (it was formerly in an extension called _Shards_, but is now baked into core).
 
-Create a partial called @/vendor/extensions/tennis/app/views/admin/page/_player_base_info.html.haml@ and add this content:
+Create a partial called @/vendor/extensions/tennis/app/views/admin/pages/_player_base_info.html.haml@ and add this content:
 
 <pre><code>- if @page.is_a?(PlayerPage)
   %table.fieldset
