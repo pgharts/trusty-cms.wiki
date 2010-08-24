@@ -53,3 +53,5 @@ Once you have Ruby and RubyGems installed Radiant can be installed by running:
 This may prompt you to enter your system administrator password.
 
 Q: Does Radiant run on Rails? Do you need to install RoR separately?
+
+Q2: Yes does it run on rails or not?
