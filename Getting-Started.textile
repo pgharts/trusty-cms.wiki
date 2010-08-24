@@ -16,6 +16,10 @@ As you can see the Radiant administrative interface is a familiar tabbed interfa
 
 Any [[extensions|What are Extensions?]] you [[install|Installing Extensions]] may add new tabs to the admin interface that contain the functionality specific to that extension. To see what extensions you have installed click the *Extensions* link at the top of the screen. Radiant comes with the *Archive*, *Markdown* and *Textile* extensions by default.
 
+h2. Hierarchical Organization
+
+Radiant is organized in a very intuitive and structured way. If you're a developer, you should be familiar with the term *tree*, and should readily notice from the organization within the administrative interface that Radiant forms an n-branch tree (the root being the main or home page of the site). If you're not familiar with tree structures or terminology, the easiest way to *see* this is to think of an upside-down tree (i.e. root at the top, branches and leaves at the bottom). At the very top of the tree, is the root (which as said above is the site's main or home page), from it you can spawn *children* (that is, branches of the tree). Please don't think of children as their own entity: they are fully dependent on their parent. But just as it is the case in nature, branches themselves can have children, and these children can, of course, have children of their own. Children who do not have children are usually referred to as *leaf nodes*.
+
 h2. Your First Page
 
 If you don't have any [[pages]] yet click the *New Homepage* button, otherwise click the name of the top most page in the tree (probably "Home" or something similar) if there is any content in the *body* "part":pages#parts in there just delete it.
