@@ -113,7 +113,7 @@ What can you do with extensions? The popular Radiant extension development is us
 ** [[Adding Custom Radius Tags]]
 * Integrating customized applications and databases
 ** [[Comments Extension]]
-**[[Creating a Custom Page Type]]
+** [[Creating a Custom Page Type]]
 * Optimizing the interface or performance
 ** [[Blog Extension]]
 ** [[Language Redirect Extension]]
