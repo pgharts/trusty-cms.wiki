@@ -13,7 +13,7 @@ Here's the code augmented to work with a UL, LI images for each link, and a litt
 <r:navigation urls="Title: /news | Title: /about | Title: /contact">
   <r:normal>
     <li><a href="<r:url />">
-      <img src="/images/menu<r:url/>.gif" alt="<r:url/>" onmouseover="javascript:this.src='/images/menu<r:url />-hv.gif'" onmouseout="javascript:this.src='/images/menu/<r:url />.gif'"/>
+      <img src="/images/menu<r:url/>.gif" alt="<r:url/>" onmouseover="javascript:this.src='/images/menu<r:url />-hv.gif'" onmouseout="javascript:this.src='/images/menu<r:url />.gif'"/>
     </a></li>
   </r:normal>
   <r:here>
