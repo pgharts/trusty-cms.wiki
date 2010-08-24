@@ -291,7 +291,7 @@ h2. Magic Solutions
 
 <dl>
   <dt>Company Info</dt>
-  <dd>"http://magicbg.com/":http://magicbg.com.com/</dd>
+  <dd>"http://magicbg.com/":http://magicbg.com/</dd>
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
