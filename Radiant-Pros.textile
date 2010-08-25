@@ -605,7 +605,7 @@ h2. Steven Southard
   <dt>Radiant Sites</dt>
 <dd>
 <ul>
-      <li>"http://www.tastybite.com/":tastybite.com</li>
+      <li>"tastybite.com":http://www.tastybite.com/</li>
       <li>"http://www.phxated.com/":phxated.com</li>
       <li>"http://www.promiseacresarena.com/":promiseacresarena.com</li>
       <li>"http://www.daddyhinkles.com/":daddyhinkles.com</li>
