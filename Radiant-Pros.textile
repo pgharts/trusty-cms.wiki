@@ -606,11 +606,11 @@ h2. Steven Southard
 <dd>
 <ul>
       <li>"tastybite.com":http://www.tastybite.com/</li>
-      <li>"http://www.phxated.com/":phxated.com</li>
-      <li>"http://www.promiseacresarena.com/":promiseacresarena.com</li>
-      <li>"http://www.daddyhinkles.com/":daddyhinkles.com</li>
-      <li>"http://www.hennyspoodles.com/":hennyspoodles.com</li>
-      <li>"http://www.stevensouthard.com/":stevensouthard.com</li>
+      <li>"phxated.com/":http://www.phxated.com</li>
+      <li>"promiseacresarena.com/":http://www.promiseacresarena.com</li>
+      <li>"daddyhinkles.com/":http://www.daddyhinkles.com</li>
+      <li>"hennyspoodles.com/":http://www.hennyspoodles.com</li>
+      <li>"stevensouthard.com/":http://www.stevensouthard.com</li>
 </ul>
 </dd>
 </dl>
