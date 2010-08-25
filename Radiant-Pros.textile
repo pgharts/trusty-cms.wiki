@@ -1,6 +1,6 @@
 Professionals and companies specializing in Radiant construction and implementation. 
 
-<p>&nbsp;</p>
+<p> </p>
 
 h2. AgileStyle Inc.
 
@@ -413,7 +413,7 @@ Based out of London, United Kingdom.<br />
   <dt>Radiant Sites</dt>
 <dd>
 <ul>
-      <li>"http://www.gadgetopinions.co.uk":Gadgets UK &#8211; Gadget Opinions</li>
+      <li>"http://www.gadgetopinions.co.uk":Gadgets UK – Gadget Opinions</li>
 </ul>
 </dd>
 </dl>
@@ -575,7 +575,7 @@ h2. Sofa Design
   <dd>"http://www.sofa-design.net/":http://www.sofa-design.net/</dd>
 </dl>
 
-h2. Spurr&#8217;d, Inc.
+h2. Spurr’d, Inc.
 
 <dl>
   <dt>Company Info</dt>
@@ -605,6 +605,8 @@ h2. Steven Southard
   <dt>Radiant Sites</dt>
 <dd>
 <ul>
+      <li>"http://www.tastybite.com/":tastybite.com</li>
+      <li>"http://www.phxated.com/":phxated.com</li>
       <li>"http://www.promiseacresarena.com/":promiseacresarena.com</li>
       <li>"http://www.daddyhinkles.com/":daddyhinkles.com</li>
       <li>"http://www.hennyspoodles.com/":hennyspoodles.com</li>
