@@ -73,6 +73,7 @@ h2(#extensions). Extensions
 * *[[Thirdparty Extensions]]*
 * *[[Installing Extensions]]*
 * *[[Uninstalling Extensions]]*
+* *[[Merging Existing Extensions|Merging-Existing-Extensions]]*
 * *[[Using Extensions]]*
 ** [[Blog Extension]] - several blogging features in one package
 ** [[Blog Tags Extension]] - next/previous page navigation
