@@ -282,7 +282,7 @@ h2. Firsthand Web Design
       <li>"billingsbridge.com":http://www.firsthand.ca/montreal-web-design/content-management-systems/billings-bridge-shopping-centre/</li>
       <li>"dna13.com":http://www.dna13.com</li>
       <li>"gotcanadaot.com":http://www.gocanadaot.com/en</li>
-      <li>"firsthand.ca":http://www.firsthand.ca"</li>
+      <li>"firsthand.ca":http://www.firsthand.ca</li>
    </ul>
 </dd>
 
