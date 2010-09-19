@@ -112,6 +112,7 @@ h2(#extensions). Extensions
 ** [[Extending and Overriding Radiant Behavior]]
 ** [[Creating a Custom Page Type]]
 ** [[Using Radiant Layouts to Style Extension Controllers]]
+** [[How-To: Create An Extension]]
 
 h2(#howto). How Tos
 
