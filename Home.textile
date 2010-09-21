@@ -138,6 +138,7 @@ h2(#howto). How Tos
 * [[Setup a SQL Server Database]]
 * [[Using Multiple PostgreSQL Schemas]]
 * [[Running on Edge]]
+* <a href="http://www.antiquesrepublic.com">Sell Antiques</a>
 * [[Clear the Page Cache]]
 * [[Running on JBoss Rails]]
 * [[Using RubyMine debugger]]
