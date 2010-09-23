@@ -509,6 +509,20 @@ h2. Neev Technologies
 </dd>
 </dl>
 
+h2. qutic development
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.qutic.com":http://www.qutic.com/product/Webify+Your+Business</dd>
+  <dt>Radiant Sites</dt>
+<dd>
+<ul>
+      <li>"http://www.filemaker-magazin.de/":http://www.filemaker-magazin.de/</li>
+      <li>"http://www.die-wildrose.de/":http://www.die-wildrose.de/</li>
+</ul>
+</dd>
+</dl>
+
 h2. Saturn Flyer
 
 <dl>
