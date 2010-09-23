@@ -44,7 +44,6 @@ If you just want a quick and easy overview of the installation process take a lo
 ** "Updated Dreamhost Install":http://blog.ajsiegel.com/2009/10/07/setting-up-radiant-cms-0-8-1-on-dreamhost/
 ** "WebFaction":http://www.ravelrumba.com/blog/install-radiant-cms-webfaction/
 * *Radiant Hosting Providers*
-**<a style="color:#000000;text-decoration:none;" href="http://www.best-webhost-review.com">web hosting reviews</a> 
 ** "AVLUX":avlux specializes in Radiant hosting, hosts the Radiant site, and includes complete setup and support with all hosting plans.
 ** "Radiant CMS Hosting":radiantcmshosting is a small, inexpensive hosting outfit.
 
@@ -138,7 +137,6 @@ h2(#howto). How Tos
 * [[Setup a SQL Server Database]]
 * [[Using Multiple PostgreSQL Schemas]]
 * [[Running on Edge]]
-* <a href="http://www.antiquesrepublic.com">Sell Antiques</a>
 * [[Clear the Page Cache]]
 * [[Running on JBoss Rails]]
 * [[Using RubyMine debugger]]
@@ -157,7 +155,7 @@ h2(#troubleshooting). Troubleshooting
 
 h2(#help). Getting Help
 
-Found a bug? Can't get something to work? Having a hard time understanding the <a style="color:#000000;text-decoration:none;" href="http://www.essaywriter.co.uk/services.aspx">essay</a> documentation on the wiki?
+Found a bug? Can't get something to work? Having a hard time understanding the documentation on the wiki?
 
 h3. Reporting Bugs or Requesting Features
 
