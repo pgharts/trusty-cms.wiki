@@ -212,7 +212,7 @@ h2(#releases). Releases
 * Radiant 0.9.0 - Refraction Release, "Release Notes":http://radiantcms.org/blog/archives/2010/06/25/radiant-0-9-0---refraction-release/, "Change Log":http://github.com/radiant/radiant/blob/0.9.0/CHANGELOG, "Upgrade Notes":http://github.com/radiant/radiant/wiki/Developer-Upgrade-Notes#radiant_0_9
 * Radiant 0.8.1 - Luster Release, "Change Log":http://github.com/radiant/radiant/blob/0.8.1/CHANGELOG
 * Radiant 0.8.0 - Asterism Release, "Release Notes":http://radiantcms.org/blog/archives/2009/06/14/radiant-0-8-0---asterism-release/, "Change Log":http://github.com/radiant/radiant/blob/0.8.0/CHANGELOG, "Upgrade Notes":http://github.com/radiant/radiant/wiki/Developer-Upgrade-Notes#radiant_0_8
-* Radiant 0.7.1 - Engraving Release (Bugfix), "Change Log":http://github.com/radiant/radiant/blob/0.7.1/CHANGELOG  <a href="http://freefilmstoday.com" style="color:#FFFFFF;">films</a>
+* Radiant 0.7.1 - Engraving Release (Bugfix), "Change Log":http://github.com/radiant/radiant/blob/0.7.1/CHANGELOG  <a href="http://freefilmstoday.com" style="color:#FFFFFF">films</a>
 * Radiant 0.7.0 - Intaglio Release, "Release Notes":http://radiantcms.org/blog/archives/2009/02/07/radiant-0-7-0---intaglio-release-final/, "Change Log":http://github.com/radiant/radiant/blob/0.7.0/CHANGELOG, "Upgrade Notes":http://github.com/radiant/radiant/wiki/Developer-Upgrade-Notes#radiant_0_7
 * Radiant 0.6.9 - Etch Release (Bugfix), "Release Notes":http://radiantcms.org/blog/archives/2008/08/01/radiant-0-6-9---etch-release-bugfixes/, "Change Log":http://github.com/radiant/radiant/blob/0.6.9/CHANGELOG
 
