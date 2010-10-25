@@ -1,7 +1,6 @@
 If you want to require your end users to authenticate in order to see Radiant content, you need to put in authentication for them.  In theory, you could use the same user and authentication framework (LoginSystem) that Radiant provides for administrative users, but that could prove confusing over time.  Another approach is to divorce the Radiant end user authentication system from that for the Radiant users.  One successful approach to this is described below.
 
-Radiant 0.9.1 (embedded Rails 2.3.8)
-
+Radiant 0.9.1 (embedded Rails 2.3.8)<br/>
 Devise 1.0.8
 
 1) Because Radiant already has a User model, you have to set up Devise to use a different model for authentication.  So, you should choose a model name, and use that when you install Devise per the directions.  For the purposes of the rest of this explanation, let's assume that the model name is CustomUser.
