@@ -140,6 +140,7 @@ h2(#howto). How Tos
 * [[Clear the Page Cache]]
 * [[Running on JBoss Rails]]
 * [[Using RubyMine debugger]]
+* [[Using Devise as an authentication system for Radiant end-users]]
 
 h2(#upgrading). Upgrading a Radiant site to a new version
 
