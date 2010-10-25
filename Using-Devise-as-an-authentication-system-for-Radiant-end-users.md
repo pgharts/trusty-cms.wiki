@@ -30,7 +30,7 @@ Devise 1.0.8
 
 I attempted to force the segregation of these two authenticate methods using nothing but fancy metaprogramming to try and change inheritance hierarchies and what-have-you.  I don't think that is possible, actually.  Ultimately, I decided that the solution with the least customization (and thus, easiest to manage over time), would be to statically bypass the ApplicationController provided by Radiant in Devise.  So...
 
-5) Create a new controller named DeviseController that looks like:
+5) Create a new controller named DeviseController:
 
 ```ruby
    class DeviseController < ActionController::Base
