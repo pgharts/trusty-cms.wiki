@@ -13,19 +13,19 @@ Devise 1.0.8
    a) created a module named ContentManagement which gets included into SiteController (see (c) below)
 
    b) inside ContentManagement, add the following method:
-        ```ruby
-           #Don't authenticate CSS or JS requests, as these will do redirects
-           def radiant_page_request?
-             ! (params[:url] && params[:url].is_a?(Array) && (params[:url].include?('css') || params[:url].include?('js')))
-           end
-        ```
+```ruby
+   #Don't authenticate CSS or JS requests, as these will do redirects
+   def radiant_page_request?
+     ! (params[:url] && params[:url].is_a?(Array) && (params[:url].include?('css') || params[:url].include?('js')))
+   end
+```
    c) In the custom extension file, do:
-         ```ruby
-            SiteController.class_eval do
-              include ContentManagement
-              prepend_before_filter {|controller| controller.instance_eval {authenticate_custom_user! if radiant_page_request?}}
-            end
-          ```
+```ruby
+   SiteController.class_eval do
+     include ContentManagement
+     prepend_before_filter {|controller| controller.instance_eval {authenticate_custom_user! if radiant_page_request?}}
+   end
+```
 
 4) Once you do this, Devise will be set up to be used to authenticate against your end-user content.  But it won't work, because both Devise and Radiant inject a method named "authenticate" directly into the ApplicationController via module inclusion (luckily, they have different method signatures, or I would have had a tough time figuring that out).
 
@@ -34,9 +34,9 @@ I attempted to force the segregation of these two authenticate methods using not
 5) Create a new controller named DeviseController that looks like:
 
 ```ruby
-    class DeviseController < ActionController::Base
-      layout 'devise'
-    end
+   class DeviseController < ActionController::Base
+     layout 'devise'
+   end
 ```
 
 I put mine in my custom extension's app/controllers directory, but you can put it anywhere as long as it is loaded before any of the Devise stuff. 
@@ -56,7 +56,7 @@ Yes, that means that changes to the layout within Radiant must be repeated in th
 Note that each of the 5 controllers does:
 
 ```ruby
-    include Devise::Controllers::InternalHelpers
+   include Devise::Controllers::InternalHelpers
 ```
 
 and this is where the conflicting "authenticate" method comes from.  But now, because there's no more ApplicationController in the hierarchy, there is no conflict.
