@@ -704,3 +704,21 @@ h2. Dmitry Belitsky
 </ul>
 </dd>
 </dl>
+
+h2. 64cubes
+
+<dl>
+  <dt>The Company of Web Consultant.</dt>
+  <dd>
+    <ul>
+      <li>Nablus, Westbank, Palestine</li>
+      <li>"http://64cubes.com":http://64cubes.com</li>
+    </ul>
+  </dd>
+  <dt>Radiant Sites</dt>
+  <dd>
+    <ul>
+      <li><a href="http://cinemacity.ps">Cinema City - Palestine</a></li>
+    </ul>
+  </dd>
+</dl>
