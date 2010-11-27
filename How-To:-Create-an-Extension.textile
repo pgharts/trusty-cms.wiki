@@ -46,7 +46,7 @@ Now, you have a choice to either code your Rails app directly in the extension d
 
 4. Copy the tmp_app files to the Radiant sample app, in the specific "queen" extension directory:
 
-<pre><code>cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/2
+<pre><code>cp -r tmp_app/app/views/*  sample/vendor/extensions/queen/app/views/
 cp tmp_app/db/migrate/*.rb sample/vendor/extensions/queen/db/migrate/
 cp tmp_app/app/controllers/queens_controller.rb sample/vendor/extensions/queen/app/controllers/
 cp tmp_app/app/models/*.rb sample/vendor/extensions/queen/app/models/</code></pre>
