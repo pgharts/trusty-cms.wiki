@@ -124,17 +124,15 @@ h2. Basics Group
 h2. Bust Out Solutions, Inc.
 
 <p>
-<strong>Bust Out Solutions</strong><br />
-514 North Third Street, Suite 105<br />
-Minneapolis, MN  55408<br />
-U.S.A.<br />
 <a href="http://bustoutsolutions.com/">http://bustoutsolutions.com</a><br />
-<a href="mailto:hello@bustoutsolutions.com">hello@bustoutsolutions.com</a><br />
+514 North Third Street, Suite 105<br />
+Minneapolis, Minnesota, USA<br />
+<a href="mailto:hello@bustoutsolutions.com">hello@bustoutsolutions.com</a>
 </p>
 <p>Radiant Sites:</p>
 <ul>
 <li><a href="http://stmaryskids.org/">stmaryskids.org</a></li>
-<li><a href="http://travelbeyond.com/">travelbeyond..com</a></li>
+<li><a href="http://travelbeyond.com/">travelbeyond.com</a></li>
 </ul>
 
 h2. Chariot Solutions
