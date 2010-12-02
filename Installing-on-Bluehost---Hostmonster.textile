@@ -40,10 +40,10 @@ if [ -f /etc/bashrc ]; then
   . /etc/bashrc
 fi
 
-export PATH="$PATH:$HOME/packages/bin:$HOME/.gems/bin"
-export GEM_HOME="$HOME/.gems"
+export PATH="$PATH:$HOME/ruby/gems/bin"
+export GEM_HOME="$HOME/ruby/gems"
 export GEM_PATH="$GEM_HOME:/usr/lib/ruby/gems/1.8"
-export GEM_CACHE="$GEM_HOME/cache"</code></pre>
+export GEM_CACHE="$GEM_HOME/cache"
 
 Then, create a file in that same root directory called @.gemrc@, and give it the following contents, replacing [YOUR_USERNAME] with... your username (the one that is your domain name, or at least the first seven letters of it).
 
