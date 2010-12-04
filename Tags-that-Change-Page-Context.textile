@@ -2,9 +2,9 @@ You will often find situations where you want to insert some "page attribute":pa
 
 For example suppose we have a "Home" page with a child of "Test" which has a "body" part containing "testing". In our "Home" page's "body" part we have,
 
-<code><pre>We show the visitor <r:title/>
+<pre><code>We show the visitor <r:title/>
 but get the content from
-<r:find url="/test"><r:title/></r:find></pre></code>
+<r:find url="/test"><r:title/></r:find></code></pre>
 
 As you can see, what you present as a single page to the visitor could be composed of any number of page attributes and parts from any number of disparate sources.
 
