@@ -6,15 +6,15 @@ And of course, if you want to render content that is not managed by Radiant (e.g
 
 But what happens when you want to embed standard Rails views into a Radiant generated page?  You want the Radiant page generation framework, and all of the user-side goodness that provides, but you don't want to be limited to the standard set of Radius tags (or those made available through various plugins)?
 
-One approach is to write your own plugin to replicate all of the view processing that you need to do in Radius tags.  But why should we recreate all of the view helper stuff that you get automatically with Rails.
+One approach is to write your own plugin to replicate all of the view processing that you need to do in Radius tags.  But why should you recreate all of the view helper stuff that you get automatically with Rails?
 
-One way to "mix and match" Radiant and Rails content is to use the "cells" gem (https://github.com/apotonick/cells) which provides reusable view components outside of the context of a controller.
+One way to "mix and match" Radiant and Rails content is to use the [["cells"|http://github.com/apotonick/cells]] gem which provides reusable view components outside of the context of a controller.
 
-Below is one example of how to use this to embed a regular Rails form (rendered through Rails) in a Radiant page, because I found the Radiant extension too limiting.  What I like about it is I can embed arbitrarily complex forms without having to leave the Radiant rendering system.  
+Below is one example of how I used cells to embed a regular Rails-rendered form in a Radiant page, because I found the Radiant extension too limiting.  What I like about it is I can embed arbitrarily complex forms without having to leave the Radiant rendering system.  
 
 At a very high - level:
 
-* Install [[cells 3.3.4|https://github.com/apotonick/cells]] (anything higher is Rails 3 specific)
+* Install [[cells 3.3.4|http://github.com/apotonick/cells]] (anything higher is Rails 3 specific)
 
 * Added these commands so that cells can be processed from within Radiant.  I added these to an initializer file in config/initializers named cell_setup.rb.  (NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in RAILS_ROOT/config/initializers, not RADIANT_ROOT/config/initializers.  I haven't tested it in the latter scenario.  Also, I am autoloading the cell classes in order to not interfere with other aspects of my system.)  
 
