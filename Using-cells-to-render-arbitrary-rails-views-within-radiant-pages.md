@@ -14,9 +14,9 @@ Below is one example of how to use this to embed a regular Rails form (rendered 
 
 At a very high - level:
 
-1. Install [[cells 3.3.4|https://github.com/apotonick/cells]] (anything higher is Rails 3 specific)
+* Install [[cells 3.3.4|https://github.com/apotonick/cells]] (anything higher is Rails 3 specific)
 
-2. Added these commands so that cells can be processed from within Radiant.  I added these to an initializer file in config/initializers named cell_setup.rb.  
+* Added these commands so that cells can be processed from within Radiant.  I added these to an initializer file in config/initializers named cell_setup.rb.  
 
 NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in RAILS_ROOT/config/initializers, not RADIANT_ROOT/config/initializers.  I haven't tested it in the latter scenario.  Also, I am autoloading the cell classes in order to not interfere with other aspects of my system.  
 
@@ -36,7 +36,7 @@ NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in
   CELL_FILES.each {|f| autoload f.split('.')[0].classify.to_sym, f}
 ```
    
-3. Created cells to render my form.  Here's an example:
+* Created cells to render my form.  Here's an example:
 
   app/cells/question_instances_cell.rb:
 ```ruby
@@ -56,9 +56,11 @@ NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in
   end
 ```
 
+```bash
 /app/cells/question_instances:
   -rw-r--r--@ 1 weyus  staff  568 Aug 30 16:46 edit.html.haml
   -rw-r--r--@ 1 weyus  staff  658 Sep  6 13:21 edit_faq.html.haml
+```
 
 /app/cells/question_instances/edit.html.haml:
 ```haml
@@ -80,7 +82,7 @@ NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in
       = submit_tag 'Submit'
 ```
 
-4. Created a custom tag to allow for a cell to be rendered inside of a Radiant template:
+* Created a custom tag to allow for a cell to be rendered inside of a Radiant template:
 ```ruby
   tag "cell" do |tag|
      if tag.attr['name'] && tag.attr['view']
@@ -92,7 +94,7 @@ NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in
    end
 ```
 
-5. Call the tag from my Radiant template:
+* Call the tag from my Radiant template:
 ```html
   <r:cell name="question_instances" view="new" question_type_id="9"/>
 ```
