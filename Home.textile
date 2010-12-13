@@ -141,6 +141,7 @@ h2(#howto). How Tos
 * [[Running on JBoss Rails]]
 * [[Using RubyMine debugger]]
 * [[Using Devise as an authentication system for Radiant end-users]]
+* [[Using Cells to render arbitrary Rails views within Radiant pages]]
 
 h2(#upgrading). Upgrading a Radiant site to a new version
 
