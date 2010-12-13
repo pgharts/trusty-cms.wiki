@@ -56,12 +56,14 @@ NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in
   end
 ```
 
+* Here are the cell view files in /app/cells/question_instances:
 ```bash
-/app/cells/question_instances:
+
   -rw-r--r--@ 1 weyus  staff  568 Aug 30 16:46 edit.html.haml
   -rw-r--r--@ 1 weyus  staff  658 Sep  6 13:21 edit_faq.html.haml
 ```
 
+* Here is the standard Haml template for the "edit" cell view:
 /app/cells/question_instances/edit.html.haml:
 ```haml
   - type = @question_type.question_type
