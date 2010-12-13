@@ -16,9 +16,7 @@ At a very high - level:
 
 * Install [[cells 3.3.4|https://github.com/apotonick/cells]] (anything higher is Rails 3 specific)
 
-* Added these commands so that cells can be processed from within Radiant.  I added these to an initializer file in config/initializers named cell_setup.rb.  
-
-NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in RAILS_ROOT/config/initializers, not RADIANT_ROOT/config/initializers.  I haven't tested it in the latter scenario.  Also, I am autoloading the cell classes in order to not interfere with other aspects of my system.  
+* Added these commands so that cells can be processed from within Radiant.  I added these to an initializer file in config/initializers named cell_setup.rb.  (NOTES: I run Radiant out of /vendor/radiant, not as a gem, so I am doing this in RAILS_ROOT/config/initializers, not RADIANT_ROOT/config/initializers.  I haven't tested it in the latter scenario.  Also, I am autoloading the cell classes in order to not interfere with other aspects of my system.)  
 
 ```ruby
   ##Cell configuration
