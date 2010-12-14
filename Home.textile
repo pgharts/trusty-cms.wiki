@@ -42,6 +42,7 @@ If you just want a quick and easy overview of the installation process take a lo
 ** [[TextDrive|Installing on TextDrive]]
 ** "Media Temple":http://kb.mediatemple.net/questions/152/Installing%20Radiant
 ** "Updated Dreamhost Install":http://blog.ajsiegel.com/2009/10/07/setting-up-radiant-cms-0-8-1-on-dreamhost/
+** "RadiantCMS on Dreamhost. Tips to solve will_paginate issues":http://pastebin.com/CXGnVZKa
 ** "WebFaction":http://www.ravelrumba.com/blog/install-radiant-cms-webfaction/
 * *Radiant Hosting Providers*
 ** "AVLUX":avlux specializes in Radiant hosting, hosts the Radiant site, and includes complete setup and support with all hosting plans.
