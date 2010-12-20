@@ -42,7 +42,7 @@ I put mine in my custom extension's app/controllers directory, but you can put i
 
 Also, notice that I built a custom layout for Devise (devise.html.haml) that looks like my Radiant-managed layout for end-user content. 
 
-Yes, that means that changes to the layout within Radiant must be repeated in this layout file.  However, I couldn't figure out a good way to share the layouts (even using file_based_layout, I would have had significant duplication to deal with - I decided to go the simplest route).  You can't use radiant_layout to share an existing Radiant layout since the Devise views are not rendered via SiteController.
+Yes, that means that changes to the layout within Radiant must be repeated in this layout file.  However, I couldn't figure out a good way to share the layouts (even using file_based_layout, I would have had significant duplication to deal with - I decided to go the simplest route).  You can't use shared_layout to share an existing Radiant layout since the Devise views are not rendered via SiteController.
 
 6) Put a copy of the Devise gem into RAILS_ROOT (or RADIANT_ROOT)/vendor/gems
 
