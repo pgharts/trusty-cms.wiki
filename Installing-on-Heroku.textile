@@ -9,7 +9,7 @@ The following instructions assume you already have a working Ruby environment an
 First install the necessary Rubygems and perform the basic Radiant setup:
 
 <pre><code>gem install rack --version 1.0.1
-gem install radiant sqlite3-ruby heroku taps
+gem install radiant sqlite3-ruby heroku taps compass
 radiant -d sqlite3 heroku_radiant
 cd heroku_radiant
 git clone git://github.com/radiant/radiant.git vendor/radiant
