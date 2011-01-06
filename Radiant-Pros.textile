@@ -92,13 +92,6 @@ h2. AVLUX Enterprises, LLC
   </dd>
 </dl>
 
-h2. Barbary Codes and Data
-
-<dl>
-  <dt>Company Info</dt>
-  <dd>"http://www.barbarycodes.com/":http://www.barbarycodes.com/</dd>
-</dl>
-
 h2. Basics Group
 
 <dl>
