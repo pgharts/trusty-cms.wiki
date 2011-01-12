@@ -165,18 +165,19 @@ h2. Co+Høgh
   </dd>
 </dl>
 
-h2. Datanomisch LTD
+h2. I/O Scale Ltd.
 
 <dl>
   <dt>Company Info</dt>
-  <dd>"http://www.datanomisch.de/":http://www.datanomisch.de/</dd>
+  <dd>"http://scale.io/":http://scale.io/</dd>
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
-      <li>"http://www.cbr-companies.de/":http://www.cbr-companies.de/</li>
-      <li>"http://www.alster-lasik.de/":http://www.alster-lasik.de/</li>
-      <li>"http://www.hg-ingenieure.de/":http://www.hg-ingenieure.de/</li>
-      <li>"http://www.datanomisch.de/":http://www.datanomisch.de/</li>
+      <li>"http://www.cbr-companies.de/":http://www.cbr-companies.de</li>
+      <li>"http://www.alster-lasik.de/":http://www.alster-lasik.de</li>
+      <li>"http://www.hg-ingenieure.de/":http://www.hg-ingenieure.de</li>
+      <li>"http://www.scale.io/":http://www.scale.io</li>
+      <li>"http://www.affinityclick.com/":http://www.affinityclick.com</li>
     </ul>
   </dd>
 </dl>
