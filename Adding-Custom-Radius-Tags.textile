@@ -141,10 +141,21 @@ Run your specs again.  The message should be the same.  We have a module that de
 
 This inserts the @CustomTags@ module into the @Page@ model class.  Now tags that we define in @CustomTags@ should be found by Radiant.
 
-Run your specs again.
+Run your specs again. (the following output has been edited slightly so it doesn't cause wrapping problems in the wiki)
 
-<pre><code>'CustomTags <r:box> should render the correct HTML' FAILED
-expected "<r:box icon=\"happyface\" title=\"Test Title\">\n  Content\n</r:box>\n" to render as "<div class=\"box\">\n  <h2>\n    <img src=\"/images/icons/happyface.png\" />\n    Test Title\n  </h2>\n  <div class=\"content\">\n    Content\n  </div>\n</div>\n", but got "\n"</code></pre>
+<pre><code>
+'CustomTags <r:box> should render the correct HTML' FAILED
+expected "<r:box icon=\"happyface\" title=\"Test Title\">\n
+Content\n</r:box>\n" to render as "<div class=\"box\">\n
+<h2>\n
+<img src=\"/images/icons/happyface.png\" />\n
+Test Title\n
+</h2>\n
+<div class=\"content\">\n
+Content\n
+</div>\n
+</div>\n", but got "\n"
+</code></pre>
 
 The old failure message is gone!  This means it found our tag.  The failure now is that the expected content doesn't match the rendered content.  Let's implement the content the tag renders.  We can simply copy out from the spec the desired result, and paste it in our tag block. Now we can insert some ruby snippets in this string to bring it to life.
 
