@@ -81,7 +81,12 @@ Now that we have all the starting bits in place, we can go ahead and create our 
 
 <pre><code>radiant my_site_name</code></pre>
 
-At this point you need to edit the configuration file @config/database.yml@. Change the production settings to match the following template:
+At this point you need to edit the configuration file @config/database.yml@. 
+
+<pre><code>cd radiant my_site_name
+vim conf/database.yml</code></pre>
+
+Change the production settings to match the following template:
 
 <pre><code>development:
   adapter: sqlite3
