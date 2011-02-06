@@ -68,8 +68,8 @@ gem -v      # should return 1.3.0
 <li><p>The gems may have been updated since this article was written so lets update RubyGems</p>
 <pre><code>gem update --system</code></pre>
 </li>
-<li><p>Install Rails and Radiant</p>
-<pre><code>gem install rails
+<li><p>Install Rails and Radiant, until dreamhost fixes their issues with rails 3 use -v option.</p>
+<pre><code>gem install rails -v 2.3.8
 gem install radiant
 </code></pre>
 </li>
