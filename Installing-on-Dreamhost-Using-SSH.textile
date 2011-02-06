@@ -182,7 +182,7 @@ rake production ray:extension:install name=copy-move</code></pre>
 
 h3. Settings
 
-Radiant, wisely IMHO, moves much of the configuration our to the config/envronment.rb file into the database. Unfortunately it doesn't provide any way to set those properties; a lot of early tutorials and current README instructions encourage you to pop open a rails console and execute the necessary commands to set property values. My goal is to access the shell user as infrequently as possible and for that I need a UI to access settings. This is exactly what settings does; its a simple list of the configuration properties and provides ways to edit them. 
+Radiant, wisely IMHO, moves much of the configuration out of the config/envronment.rb file into the database. Unfortunately it doesn't provide any way to set those properties; a lot of early tutorials and current README instructions encourage you to pop open a rails console and execute the necessary commands to set property values. My goal is to access the shell user as infrequently as possible and for that I need a UI to access settings. This is exactly what settings does; its a simple list of the configuration properties and provides ways to edit them. 
 
 <pre><code>rake production ray:extension:install name=settings</code></pre>
 
