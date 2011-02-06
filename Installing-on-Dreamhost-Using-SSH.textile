@@ -163,6 +163,8 @@ There is also the page_attachments extension but I prefer Paperclipped for one r
 
 <pre><code>rake production ray:extension:install name=paperclipped</code></pre>
 
+If this fails with ray, try the "instructions":https://github.com/tricycle/radiant-page-preview-extension on their github page.
+
 h3. Page preview
 
 Unless you can visualize textile in your head, you're going to want to look at your pages before you publish them this is where page preview comes in. It lets you view fully rendered pages even though they aren't published. 
