@@ -4,9 +4,18 @@ h2. Using Macports
 
 If you have Macports installed, you can use it to install Git from the Terminal, like so…
 
-<pre><code>sudo port install git-core</code></pre>
+<pre><code>[sudo] port install git-core</code></pre>
 
 For information on installing Macports refer to "their documentation":http://www.macports.org/install.php.
+
+h2. Using Homebrew
+
+If you have Homebrew installed, you can use it to install Git from the Terminal, like so…
+
++brew install git+
+
+
+For information on installing Homebrew refer to "their documentation":http://mxcl.github.com/homebrew.
 
 h2. Using the Finder
 
