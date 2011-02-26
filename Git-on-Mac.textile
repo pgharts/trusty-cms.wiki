@@ -12,7 +12,7 @@ h2. Using Homebrew
 
 If you have Homebrew installed, you can use it to install Git from the Terminal, like so…
 
-+brew install git+
+<pre><code>brew install git</code></pre>
 
 
 For information on installing Homebrew refer to "their documentation":http://mxcl.github.com/homebrew.
