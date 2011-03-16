@@ -12,7 +12,7 @@ You will also need to install the development package of your database client li
    $ sudo aptitude install libsqlite3-dev
 </code>
 
-Then you need to install RubyGems, which will facilitate installing the rest of the required ruby packages. Download the latest release from http://rubyforge.org/frs/?group_id=126 (the following example uses version 1.6.2). Then unpack and install it:
+Then you need to install RubyGems, which will facilitate installing the rest of the required ruby packages. Download the latest release from "http://rubyforge.org/frs/?group_id=126":http://rubyforge.org/frs/?group_id=126 (the following example uses version 1.6.2). Then unpack and install it:
 <code>
    $ tar xf rubygems-1.6.2.tar.gz
    $ cd rubygems-1.6.2
