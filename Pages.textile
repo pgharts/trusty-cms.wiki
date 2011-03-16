@@ -54,11 +54,11 @@ h2. Filter
 
 The content filter menu lets you choose a special filter for that "page part's":#parts content. Radiant comes with "Markdown":md, "Smarty Pants":pants and "Textile":txt. Markdown and Textile are especially useful for creating HTML without the hassle of writing HTML; it's recommended to become familiar with at least one. Different page parts within the same page can use different filters.
 
-*Note: The "Filter Reference" link pops up a list of the most common uses for which ever filter you have selected. Likewise, the "Available Tags" link pops up a reference with descriptions and usage tips for all available [[Radius Tags]].*
+*Note: The "Filter Reference" link pops up a list of the most common uses for whichever filter you have selected. Likewise, the "Available Tags" link pops up a reference with descriptions and usage tips for all available [[Radius Tags]].*
 
 h2. Layout
 
-The Layout menu list all available [[Layouts]]. Choosing "inherit" will cause the page to use the Layout from it's parent.
+The Layout menu lists all available [[Layouts]]. Choosing "inherit" will cause the page to use the Layout from its parent.
 
 h2. Page Type
 
@@ -72,7 +72,7 @@ h2. Status
 
 The Status menu determines the page's visibility. You can also set up Radiant tags that iterate over children of a particular page returning only those with a particular status. Only "Published" pages will be visible on the live site by default. "Draft" and "Reviewed" states can be used if you are creating documentation as part of a team to track a page's peer review progress, as well as possibly within the site itself using the aforementioned Radiant tags. "Hidden" pages are, as their name suggests, not visible on the live site and also stand aside from the draft/reviewed/published workflow. All this said, for many sites you probably won't want to do anything except set the page status to "Published" once you've filled in the body text.
 
-If a page isn’t showing up or links to it give a "page not found" response make sure its status is set to "published"!
+If a page isn’t showing up or links to it give a "page not found" response, make sure its status is set to "published"!
 
 See [[Changing a Page's Publication Date]] for adding a "published at" date picker to the Page Edit UI.
 
