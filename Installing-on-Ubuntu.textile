@@ -1,6 +1,44 @@
 It is recommended to only use the Ubuntu package management system to get a basic Ruby environment. Then you will use <code>gem</code> to install all your ruby packages.
 
-So to get started, you will need to install these Ubuntu packages: 
+h2. Ruby 1.9.1
+
+You will need to install these Ubuntu packages: 
+<code>
+  $ sudo aptitude install ruby1.9.1-dev libopenssl-ruby1.9.1
+</code>
+
+You will also need to install the development package of your database client library, for example in the case of sqlite3:
+<code>
+   $ sudo aptitude install libsqlite3-dev
+</code>
+
+Then you need to install RubyGems, which will facilitate installing the rest of the required ruby packages. Download the latest release from http://rubyforge.org/frs/?group_id=126 (the following example uses version 1.6.2). Then unpack and install it:
+<code>
+   $ tar xf rubygems-1.6.2.tar.gz
+   $ cd rubygems-1.6.2
+   $ sudo ruby setup.rb
+</code>
+
+You can now install Rails and Radiant using the <code>gem</code> command:
+<code>
+   $ sudo gem install rails radiant
+</code>
+
+If this does not work, you need to create a symlink in /usr/bin, as follows, then try again.
+<code>
+   $ sudo ln -s /usr/bin/gem1.9.1 /usr/bin/gem
+</code>
+
+You will also need to install the Ruby wrapper for your database client library, for example:
+<code>
+   $ sudo gem install sqlite3
+</code>
+
+Gem will install radiant in /usr/bin, so there is no need to modify your BASH startup scripts; you may even remove the old path to the radiant gem if you wish.
+
+h2. Ruby 1.8
+
+You will need to install these Ubuntu packages: 
 
 <code>
   $ sudo aptitude install ruby-dev libopenssl-ruby rubygems
