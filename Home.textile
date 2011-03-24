@@ -135,6 +135,7 @@ h2(#howto). How Tos
 * [[Setup a MySQL Database]]
 * [[Setup a PostgreSQL Database]]
 * [[Setup a SQLite Database]]
+* [[Setup a DB2 Database]]
 * [[Setup a SQL Server Database]]
 * [[Using Multiple PostgreSQL Schemas]]
 * [[Running on Edge]]
