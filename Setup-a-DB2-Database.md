@@ -2,7 +2,7 @@ Setting up Radiant CMS with DB2 is straightforward. Simply follow the few steps 
 
 ### Prerequisites
 
-Before continuing with the setup procedure described below, ensure that you have DB2 installed. You can obtain a free, production ready copy at the [DB2 Express-C site](http://db2express.com/download/?S_TACT=ACDB201). During the DB2 setup on Linux, you need to select a custom installation in order to include the Application Development Development files and libraries. These are needed to compile the DB2 Ruby driver provided and supported by IBM.
+Before continuing with the setup procedure described below, ensure that you have DB2 installed. You can obtain a free, production ready copy at the [DB2 Express-C site](http://db2express.com/download/?S_TACT=ACRADIANTWIKI). During the DB2 setup on Linux, you need to select a custom installation in order to include the Application Development Development files and libraries. These are needed to compile the DB2 Ruby driver provided and supported by IBM.
 
 ### Install the DB2 Ruby driver and Rails adapter
 
@@ -32,7 +32,7 @@ The database names must be limited to 8 characters. For performance reasons, it 
 
 ### Configure database.yml
 
-The @config/database.yml@ file should be along the lines of the following configuration:
+The config/database.yml file should be along the lines of the following configuration:
 
 <pre>development:
   adapter:     ibm_db
