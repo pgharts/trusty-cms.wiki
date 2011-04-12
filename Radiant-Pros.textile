@@ -532,6 +532,22 @@ h2. qutic development
   </dd>
 </dl>
 
+h2. Sailer Interactive
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.sailer-interactive.com/":http://www.sailer-interactive.com</dd>  
+  <dd>Radiant setup, HTML coding and extension development. Based in Berlin / Germany.</dd>
+  <dt>Radiant Sites</dt>
+<dd>
+<ul>
+      <li>"http://www.sailer-interactive.com/":http://www.sailer-interactive.com</li>
+      <li>"http://www.brittafricke.de/":http://www.brittafricke.de</li>
+      <li>"http://www.luang-prabang.net":http://www.luang-prabang.net</li>
+</ul>
+</dd>
+</dl>
+
 h2. Saturn Flyer
 
 <dl>
