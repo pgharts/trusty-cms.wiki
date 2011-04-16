@@ -99,7 +99,7 @@ h2(#extensions). Extensions
 ** [[Settings Extension]] - Radiant settings exposed to the admin UI
 ** [[Siblings Tags Extension]] - next/previous page navigation
 ** [[Simple Password Extension]]  - simple password extension
-** [[User Pages Extension]] - introduces page manipulation permissions per user
+** "User Pages Extension":http://github.com/jasiek/radiant-user_pages-extension - introduces page manipulation permissions per user
 ** "Sitemap XML Extension":http://blip.tv/file/2744169/  - create and manage xml sitemaps
 ** "SNS (Styles 'n' Scripts) Extension":http://blip.tv/file/3448202/  - better stylesheet and javascript management
 ** "Stereotype Extension":http://blip.tv/file/3383150/ - inheritable page templates
