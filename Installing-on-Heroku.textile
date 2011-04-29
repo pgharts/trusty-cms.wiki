@@ -115,3 +115,7 @@ h2. RDiscount
 **Note:** If you use the Markdown or SmartyPants text filters you might also want to consider adding RDiscount to your @.gems@ manifest file. RDiscount is considerably faster and less error prone than BlueCloth.
 
 @rdiscount --version '>= 1.3.5'@
+
+h2. Note if you use pow on development.
+
+If you use "pow":http://pow.cx on development with a custom @config.ru@ file, don't push the @config.ru@ file or you will have problems with your static assets returning a 404 error.
