@@ -321,6 +321,7 @@ h2. Jason Garber
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
+      <li>"The Online Star Register":http://osr.org/</li>
       <li>"Eastern Mennonite University":http://www.emu.edu/</li>
       <li>"Little Grill Collective":http://littlegrillcollective.com</li>
       <li>"RedCloth.org":http://redcloth.org</li>
