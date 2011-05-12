@@ -533,6 +533,26 @@ h2. qutic development
   </dd>
 </dl>
 
+h2. Red Ant
+
+<dl>
+  <dt>Company Info</dt>
+  <dd>"http://www.redant.com.au/":http://www.redant.com.au</dd>  
+  <dd>Rails development, Radiant setup, HTML coding and extension development. Based in Sydney / Australia.</dd>
+  <dt>Radiant Sites</dt>
+<dd>
+<ul>
+      <li>"Huggies Australia":http://www.huggies.com.au</li>
+      <li>"My Nikon Life":http://www.mynikonlife.com.au</li>
+      <li>"Yates Australia":http://www.yates.com.au</li>
+      <li>"u By Kotex":http://www.ubykotex.com.au</li>
+      <li>"Kleenex":http://www.kleenexmums.com.au</li>
+      <li>"IFAW: Tails for Whales":http://www.tailsforwhales.org/</li>
+      <li>"Amnesty: rethink":http://www.rethinkrefugees.com.au</li>
+</ul>
+</dd>
+</dl>
+
 h2. Sailer Interactive
 
 <dl>
