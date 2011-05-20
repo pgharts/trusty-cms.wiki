@@ -18,6 +18,11 @@ The purpose of this page is to document the setup of radiant with multisite. Wit
     rake radiant:update
   rake db:migrate</pre></code> 
 
+Note that the radiant -d command above you should specify **one** of the options. So, a command to create a new radiant site might look like:
+
+  <pre><code>radiant -d sqlite myproject</code></pre>
+<p>This will create a site, "myproject" in your current directory.</p>
+
 <h2> Setup hosts file &amp; Git </h2>
 
 <ul>
