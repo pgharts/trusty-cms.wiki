@@ -145,6 +145,7 @@ h2(#howto). How Tos
 * [[Using RubyMine debugger]]
 * [[Using Devise as an authentication system for Radiant end-users]]
 * [[Using cells to render arbitrary Rails views within Radiant pages]]
+* [[Disable caching in a Radiant system ]]
 
 h2(#upgrading). Upgrading a Radiant site to a new version
 
