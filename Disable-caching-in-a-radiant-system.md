@@ -21,7 +21,7 @@ As you can see above, the Radiant Page class has a class level attribute named "
       Page.cache_timeout = 1.second
     end
 
-in environment.rb or any of the environment-specific configuration files (e.g. development.rb etc.).  This example reduces the cache timeout to 1 second.  You can set this value to 0.  Sometimes Google Chrome doesn't seem to like a 0 value, so you may want to consider the 1 second approach.
+in environment.rb or any of the environment-specific configuration files (e.g. development.rb, etc.).  This example reduces the cache timeout to 1 second.  You can set this value to 0.  Sometimes Google Chrome doesn't seem to like a 0 value, so you may want to consider the 1 second approach.
 
 # Disabling caching for all pages
 The other way to remove caching is to disable caching altogether for the Page class by overriding the cache? method.  You can do that like this:
@@ -32,7 +32,7 @@ The other way to remove caching is to disable caching altogether for the Page cl
       end
     end
 
-in environment.rb or any of the environment-specific configuration files (e.g. development.rb etc.).  
+in environment.rb or any of the environment-specific configuration files (e.g. development.rb, etc.).  
 
 # Disabling caching for only a certain class of pages
 You are free to define custom Page types which may be assigned to Radiant pages in the admin. interface.  For example, you might define a NonCacheablePage class in an extension like this:
