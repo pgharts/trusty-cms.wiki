@@ -28,6 +28,9 @@ Then open your @config/environment.rb@ file and add
 
 inside the @Radiant::Initializer.run@ block.
 
+<pre>rake production db:migrate:extensions
+rake production radiant:extensions:paperclipped:update</pre>
+
 Then restart your application server.
 
 h2. Configuration Options
