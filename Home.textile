@@ -27,7 +27,7 @@ If you just want a quick and easy overview of the installation process take a lo
 * [[Generic Installation Instructions|Installation]]
 * *By Operating System*
 ** [[Gentoo|Installing on Gentoo]]
-** [[Mac OS|Installing on Mac OS]]
+** [[Mac OS|Installing on Mac OS X]]
 ** [[Ubuntu|Installing on Ubuntu]]
 ** [[Windows|Installing on Windows]]
 * *By Web Host*
