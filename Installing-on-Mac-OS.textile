@@ -1,73 +1,9 @@
-<h1>Context</h1>
-The purpose of this page is to document the setup of radiant with multisite. With multi site you can host several websites from 1 radiant instance saving costly memory on your server. I found this very hard to setup and hope this documentation will be completed by others and a good start to setup multi-site with radiant. In addition to multi site this page also explains how you can get a per-site scoped admin, so you can create a user that can login to a certain site.
+Mac OS X ships with Ruby 1.8.7, RubyGems and SQLite pre-installed so setup is as easy as:
 
-  I have commented all steps to set this up locally (in my case OSX) 
-
-<h2>Radiant edge installation</h2>
-
-<ul>
-  <li>Install a regular Radiant version 9.x edge latest version and edit database.yml</li>
-</ul>
-
-
-  <pre><code>sudo gem install radiant
-  	radiant -d [mysql|postresql|sqlite3|sqlserver|db2] path/to/project
-  cd path/to/project
-  vi config/database.yml
-    rake radiant:freeze:edge 
-    rake radiant:update
-  rake db:migrate</pre></code> 
-
-Note that the radiant -d command above you should specify **one** of the options. So, a command to create a new radiant site might look like:
-
-  <pre><code>radiant -d sqlite myproject</code></pre>
-<p>This will create a site, "myproject" in your current directory.</p>
-
-<h2> Setup hosts file &amp; Git </h2>
-
-<ul>
-  <li>Edit your hosts file ( on OSX /etc/hosts )and add below line </li>
-</ul>
-
-<ul>
- <pre><code> 
-sudo vi /etc/hosts
-   127.0.0.1  domain1 domain2 domain3 admin
-</pre></code>
-  <li>Inside your /path/to/project initialize GIT</li>
-</ul>
-
-<ul>
-  <p><pre><code> git init .</code></pre></p>
-</ul>
-<h2>Multisite and scoped admin extensions</h2>
-<ul>
-  <li>Install spanners multi site extension</li>
-</ul>
-<ul>
-  <pre><code> 
- git submodule add git://github.com/spanner/radiant-multi-site-extension.git vendor/extensions/multi_site 
-  rake radiant:extensions:multi_site:migrate
- rake radiant:extensions:multi_site:update
-
-  </pre></code>
-  <li>Install spanners scoped admin extension</li>
-</ul>
-<ul>
-  <pre><code> 
-git submodule add git://github.com/spanner/radiant-scoped-admin-extension.git vendor/extensions/scoped_admin 
-    rake radiant:extensions:scoped_admin:migrate
-</pre></code>
-</ul>
-<h2>Setup radiant and create domains</h2>
-<p>Now the basics are setup, we should create our domains inside radiant, first we start the radiant project inside /path/to/project</p>
-
-  <li>Start radiant</li>
-</ul>
-
-<ul>
-  <pre><code> 
-   script/server -e production
-  </pre></code>
-  <li>Go to the multisite page</li>
-</ul>
+```bash
+sudo gem install radiant
+radiant -d sqlite3 ~/Sites/project-name
+cd ~/Sites/project-name
+rake db:bootstrap
+script/server
+```
