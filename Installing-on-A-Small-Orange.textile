@@ -11,6 +11,7 @@ Things you should already know how to do
 Quick and Dirty installation on ASO shared hosting
 
 h2. Firstly, a few caveats:
+* radiant isn't currently compatible with ruby 1.9, the version of ruby which is on the server.
 * this is full of omissions and inaccuracies
 * this is for installing your radiant app in a subdomain, these directions won't work for running your whole site off radiant
 * these instructions do not (yet) address best practices like freezing rails version to the vendor directory to prevent ASO breaking your radiant install by upgrading rails in the future
