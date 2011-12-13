@@ -12,7 +12,7 @@ Radiant is a no-fluff, open source content management system designed for small 
 # "Developers":#dev
 # "Releases":#releases
 
-h2(#install). Installation
+h2. <a name="wiki-install"></a>Installation
 
 If you just want a quick and easy overview of the installation process take a look at the "Installing Radiant Screencast":mov (direct link to QuickTime movie), the "full post":post is on the "Radiant Blog":blog.
 
