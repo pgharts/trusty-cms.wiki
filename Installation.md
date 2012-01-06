@@ -12,7 +12,7 @@ Many operating systems ship with a compatible version of Ruby installed by defau
 ruby --version
 ```
 
-If you see some output that includes 1.8.7 you can skip this step.
+If you see some output that includes 1.8.7 you can skip this step. Radiant versions 1.0 and newer will also run on Ruby 1.9.2 or 1.9.3.
 
 If you don't see any output that means you either don't have Ruby installed or wherever it is has not been added to your `PATH`. A [Google search][search] for "setting PATH" followed by the name of your operating system should get you plenty of help.
 
@@ -20,7 +20,7 @@ If you don't see any output that means you either don't have Ruby installed or w
 
 ### Official Ruby
 
-The [Ruby Lang][ruby] website has instructions for installing Ruby on a variety of systems, the current Radiant release is recommended to be run on 1.8.7. Support for Ruby 1.9.2+ will be included in a future release.
+The [Ruby Lang][ruby] website has instructions for installing Ruby on a variety of systems, the current Radiant release is recommended to be run on 1.8.7. Support for Ruby 1.9.2+ is included in with Radiant 1.0.
 
 [ruby]: http://www.ruby-lang.org/en/downloads/
 
@@ -70,12 +70,12 @@ Once you have the Radiant gem installed you can create a new project with the `r
 radiant ~/project_name # uses sqlite by default
 cd ~/project_name
 bundle install
-rake db:bootstrap
-./script/server
+bundle exec rake db:bootstrap
+bundle exec  script/server
 
 # Radiant 0.x
 radiant -d sqlite3 ~/project_name
 cd ~/project_name
 rake db:bootstrap
-./script/server
+script/server
 ```
