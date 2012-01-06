@@ -71,7 +71,7 @@ radiant ~/project_name # uses sqlite by default
 cd ~/project_name
 bundle install
 bundle exec rake db:bootstrap
-bundle exec  script/server
+bundle exec script/server
 
 # Radiant 0.x
 radiant -d sqlite3 ~/project_name
