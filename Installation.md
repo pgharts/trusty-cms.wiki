@@ -1,3 +1,5 @@
+For Upgrading to 1.0 see these instructions: https://gist.github.com/1540782
+
 **If you need more specific instructions refer to the [system specific articles][install]**.
 
 [install]: https://github.com/radiant/radiant/wiki#wiki-install
