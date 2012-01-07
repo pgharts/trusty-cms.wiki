@@ -17,6 +17,8 @@ env:
   - RADIANT_VERSION=0.9.1 DB=postgres
   - RADIANT_VERSION=1.0.0 DB=mysql
   - RADIANT_VERSION=1.0.0 DB=postgres
+  - RADIANT_VERSION=master DB=mysql
+  - RADIANT_VERSION=master DB=postgres
 
 notifications:
   recipients:
