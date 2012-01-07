@@ -38,7 +38,7 @@ To test, check that the generator created your extension by going to @/path/to/p
 
 Now, you have a choice to either code your Rails app directly in the extension directory, or make it elsewhere, outside of the Radiant application, and copy it over. We're going to create it elsewhere and copy it into Radiant application. Until there is an extension scaffolding generator, this is an easy way to make an application quickly.
 
-2.  In @/path/to/project/@, type @rails new tmp_app@
+2.  In @/path/to/project/sample@, type @rails new tmp_app@
 
 3. Within that root, type:
 
