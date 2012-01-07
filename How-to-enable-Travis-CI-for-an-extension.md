@@ -25,7 +25,7 @@ notifications:
     - you@example.com
 ```
 
-The `rvm` array shows the Ruby versions you want to test against; since Radiant 1.0 supports the three latest Ruby releases your extension should too. Likewise the `env` array list Radiant version/database combinations to test against; the Radiant version can be any [tagged version of Radiant][tags] or branch name.
+The `rvm` array shows the Ruby versions you want to test against; since Radiant 1.0 supports the three latest Ruby releases your extension should too. Likewise the `env` array list Radiant version/database combinations to test against; the Radiant version can be any [tagged version of Radiant][tags] or [branch][branches] name.
 
 Next up we need to create the `before_script` referenced above. The `before_script` is run before your tests and sets up a complete Radiant environment within which your tests will be run.
 
@@ -75,3 +75,4 @@ Now you're ready to commit and push the `.travis.yml`, `before_script` and `scri
 [docs]: http://about.travis-ci.org/docs/
 [sheets-repo]: https://github.com/radiant/radiant-sheets-extension
 [sheets-ci]: http://travis-ci.org/radiant/radiant-sheets-extension
+[branches]: https://github.com/radiant/radiant/branches
