@@ -1,4 +1,4 @@
-[Travis CI][travis] is a flexible and easy to use continuous integration server. The flexibility means that there are any number of ways to setup and test your extensions. Here is one way.
+[Travis CI][travis] is a flexible and easy to use continuous integration server; see the [Getting Started page][getting-started] for more details. The flexibility means that there are any number of ways to setup and test your extensions. Here is one way.
 
 First you need to add a `.travis.yml` file to the root of your repository.
 
