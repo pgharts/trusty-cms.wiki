@@ -1,4 +1,4 @@
-[Travis CI][travis] is a flexible and easy to use continuous integration server; see the [Getting Started page][getting-started] for more details. The flexibility means that there are any number of ways to setup and test your extensions. Here is one way.
+[Travis CI][travis] is a flexible and easy to use continuous integration server; see the [Getting Started page][travis-getting-started] for more details. The flexibility means that there are any number of ways to setup and test your extensions. Here is one way.
 
 First you need to add a `.travis.yml` file to the root of your repository.
 
@@ -68,6 +68,7 @@ All that's left to do is login to [Travis][travis], enable the commit-hook for y
 Now you're ready to commit and push the `.travis.yml`, `before_script` and `script` files and let Travis handle the rest. If you want to know more about all the options you have with Travis the [documentation][docs] is very good. You can see an example of this setup in action on the [Sheets][sheets-repo] extension or check out what it looks like to have your specs run by Travis by visiting the Travis page for [Sheets][sheets-ci]. Once setup Travis will run your tests after every commit unless you add `[ci skip]` to the commit message (which is good practice when pushing documentation or other commits that don't affect functionality).
 
 [travis]: http://travis-ci.org/
+[travis-getting-started]: http://about.travis-ci.org/docs/user/getting-started/
 [tags]: https://github.com/radiant/radiant/tags
 [docs]: http://about.travis-ci.org/docs/
 [sheets-repo]: https://github.com/radiant/radiant-sheets-extension
