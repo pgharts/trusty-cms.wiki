@@ -18,7 +18,7 @@ rvm install 1.9.3 # or 1.9.2 or 1.8.7
 rvm use --create 1.9.3@project-name
 
 # install radiant
-gem install radiant
+gem install radiant --pre # installs Radiant 1.0 RC4
 
 # create a new radiant project
 radiant ~/project-name
