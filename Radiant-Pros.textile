@@ -523,12 +523,14 @@ h2. qutic development
 <dl>
   <dt>Company Info</dt>
   <dd>"http://www.qutic.com":http://www.qutic.com/product/Webify+Your+Business</dd>
-  <dd>Web Consultancy, based in Germany, near Frankfurt / Wiesbaden</dd>
+  <dd>Web Consultancy and Radiant Hosting, Germany, Frankfurt / Wiesbaden Area</dd>
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
+      <li>"https://radiantmagic.com/":https://radiantmagic.com/</li>
       <li>"http://www.filemaker-magazin.de/":http://www.filemaker-magazin.de/</li>
       <li>"http://www.die-wildrose.de/":http://www.die-wildrose.de/</li>
+      <li>"http://krizanovic.com/":http://krizanovic.com/</li>
     </ul>
   </dd>
 </dl>
