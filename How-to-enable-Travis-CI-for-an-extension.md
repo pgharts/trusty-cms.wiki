@@ -51,7 +51,6 @@ then
   git checkout -b $RADIANT_VERSION $RADIANT_VERSION
 fi
 cp -r ~/builds/*/YOUR_REPOSITORY_NAME vendor/extensions/YOUR_EXTENSION_NAME
-gem install bundler --pre
 bundle install
 
 case $DB in
