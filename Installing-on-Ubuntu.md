@@ -20,6 +20,9 @@ rvm install 1.9.3 # or 1.9.2 or 1.8.7
 # setup an isolated environment for your project
 rvm use --create 1.9.3@project-name
 
+# install optional clipped dependencies for radiant
+sudo apt-get install -y ghostscript imagemagick ffmpeg
+
 # install radiant
 gem install radiant --pre --no-ri --no-rdoc # installs Radiant 1.0 RC4
 
@@ -29,9 +32,6 @@ cd ~/project-name
 echo 'gem "therubyracer", "~> 0.9"' >> Gemfile # or sudo apt-get install -y nodejs
 bundle install
 bundle exec rake db:bootstrap
-
-# install optional clipped dependencies
-sudo apt-get install -y ghostscript imagemagick ffmpeg
 
 # start your new radiant app
 bundle exec script/server
