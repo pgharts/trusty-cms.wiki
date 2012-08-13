@@ -114,6 +114,7 @@ h2(#extensions). Extensions
 ** [[Creating a Custom Page Type]]
 ** [[Using Radiant Layouts to Style Extension Controllers]]
 ** [[How-To: Create An Extension]]
+** [[How to enable Travis CI for an extension]]
 
 h2(#howto). How Tos
 
