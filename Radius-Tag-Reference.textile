@@ -240,6 +240,14 @@ h3. Usage
 
 <pre><code><r:content/></code></pre>
 
+h2(#field). @<r:field>@
+
+Renders the content of the field given in the @name@ attribute.
+
+h3. Usage
+
+<pre><code><r:field name="Keywords" /></code></pre>
+
 h2(#if_content). @<r:if_content>@
 
 Renders the containing elements if all of the listed parts exist on a page.
@@ -283,7 +291,7 @@ The opposite of @if_field@. Renders the contained elements unless the field give
 
 h3. Usage
 
-    <pre><code><r:unless_field name="author" [equals|matches="John"] [ignore_case="true|false"]>...</r:unless_field></code></pre>
+<pre><code><r:unless_field name="author" [equals|matches="John"] [ignore_case="true|false"]>...</r:unless_field></code></pre>
 
 
 h2(#if_url). @<r:if_url>@
