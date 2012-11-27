@@ -18,11 +18,11 @@ h3. 1. Create a extension and controller
 
 Create a new Radiant project and bootstrap with the 'Styled Blog' template.  We'll make use of the existing layout in that template.  Now install the @share_layouts@ extension:
 
-<pre><code>  $ git clone http://github.com/radiant/radiant-share-layouts-extension.git vendor/extensions/share_layouts</code></pre>
+<pre><code>  $ git clone http://github.com/radiant/radiant-share-layouts-extension.git vendor/extensions/layouts</code></pre>
 
 Edit your @config/environment.rb@ to make sure @share_layouts@ loads first:
 
-<pre><code>  config.extensions = [:share_layouts, :all]</code></pre>
+<pre><code>  config.extensions = [:layouts, :all]</code></pre>
 
 Now let's generate an extension called 'stats'.
 
