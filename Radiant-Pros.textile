@@ -41,7 +41,7 @@ h2. ahorn gmbh – agentur für gestaltung und medienproduktion
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
-     <li>"http://www.ahorngmbh.de/":http://www.ahorngmbh.de/</li>
+     <li>"http://www.ahorngmbh.de/":http://www.ahorngmbh.de</li>
      <li>"http://www.uwesschnittkunst.de":http://www.uwesschnittkunst.de</li>
      <li>"http://www.cadkon.com":http://www.cadkon.de</li>
      <li>"http://www.proconarum.com":http://www.proconarum.com</li>
