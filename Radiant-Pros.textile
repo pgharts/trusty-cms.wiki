@@ -41,9 +41,15 @@ h2. ahorn gmbh – agentur für gestaltung und medienproduktion
   <dt>Radiant Sites</dt>
   <dd>
     <ul>
+     <li>"http://www.ahorngmbh.de/":http://www.ahorngmbh.de/</li>
+     <li>"http://www.uwesschnittkunst.de":http://www.uwesschnittkunst.de</li>
+     <li>"http://www.cadkon.com":http://www.cadkon.de</li>
+     <li>"http://www.proconarum.com":http://www.proconarum.com</li>
+     <li>"http://www.hermetic-pumpen.com":http://www.hermetic-pumpen.com</li>
+     <li>"http://www.ascentec.de":http://www.ascentec.de</li>
+     <li>"http://www.bozal.com":http://www.bozal.com</li>
+     <li>"http://www.gesas.de":http://www.gesas.de</li>
      <li>"http://www.kohler-gartendesign.de":http://www.kohler-gartendesign.de</li>
-     <li>"http://www.maier-fleischereibedarf.de":http://www.maier-fleischereibedarf.de</li>
-    <li>"http://www.bessereworte.de":http://www.bessereworte.de</li>
    </ul>
   </dd>
 </dl>
