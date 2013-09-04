@@ -561,18 +561,35 @@ h2. Red Ant
 
 <dl>
   <dt>Company Info</dt>
-  <dd>"http://www.redant.com.au/":http://www.redant.com.au</dd>  
+  <dd>"http://redant.com.au/":http://redant.com.au</dd>  
   <dd>Rails development, Radiant setup, HTML coding and extension development. Based in Sydney / Australia.</dd>
   <dt>Radiant Sites</dt>
 <dd>
 <ul>
-      <li>"Huggies Australia":http://www.huggies.com.au</li>
-      <li>"My Nikon Life":http://www.mynikonlife.com.au</li>
-      <li>"Yates Australia":http://www.yates.com.au</li>
-      <li>"u By Kotex":http://www.ubykotex.com.au</li>
-      <li>"Kleenex":http://www.kleenexmums.com.au</li>
-      <li>"IFAW: Tails for Whales":http://www.tailsforwhales.org/</li>
-      <li>"Amnesty: rethink":http://www.rethinkrefugees.com.au</li>
+<li>"Michelle Bridges 12WBT":http://www.12wbt.com</li>
+<li>"Huggies":http://www.huggies.com.au</li>
+<li>"Huggies DryNites":http://www.drynites.com.au</li>
+<li>"Kleenex":http://www.kleenex.com.au</li>
+<li>"Kleenex Cottonelle":http://www.kleenex-cottonelle.com.au</li>
+<li>"Poise Products":http://www.poise.com.au</li>
+<li>"Viva Cleaning":http://www.viva-cleaning.com.au</li>
+<li>"Depend":http://www.depend.com.au</li>
+<li>"U by Kotex":http://www.ubykotex.com.au</li>
+<li>"Yates":http://www.yates.com.au</li>
+<li>"Selleys":http://www.selleys.com.au</li>
+<li>"Beauty Heaven":http://www.beautyheaven.com.au</li>
+<li>"Vibe Hotels":http://www.vibehotels.com.au</li>
+<li>"City of Sydney: What's On":http://whatson.cityofsydney.nsw.gov.au</li>
+<li>"My Nikon Life":http://www.mynikonlife.com.au</li>
+<li>"Russh Magazine":http://www.russhmagazine.com</li>
+<li>"Switzer":http://www.switzer.com.au</li>
+<li>"Switzer Broker":http://www.switzerbroker.com.au</li>
+<li>"Grow Your Business":http://www.growyourbusiness.com.au</li>
+<li>"Amnesty: Rethink refugees":http://www.rethinkrefugees.com.au</li>
+<li>"Ratsak":http://www.ratsak.com.au</li>
+<li>"Abrams Turner Whelan Family Lawyers":http://www.atwfl.com.au</li>
+<li>"BikeLab":http://www.bikelab.com.au</li>
+<li>"IFAW: Tails for Whales":http://www.tailsforwhales.org</li>
 </ul>
 </dd>
 </dl>
