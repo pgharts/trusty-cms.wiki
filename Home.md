@@ -3,6 +3,8 @@ Trusty-cms
 
 This is a fork of radiant upgraded to Rails 3.
 
+If you're helping with the Rails 3 upgrade, it'll probably help to have a blank TrustyCMS site to test your changes. You can find one [here](https://github.com/pgharts/trusty_blank) with instructions on how to install.
+
 Extension upgrade priority
 ==========================
 
