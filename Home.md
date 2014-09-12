@@ -14,3 +14,7 @@ in priority order, they are:
 1. [clipped](https://github.com/pgharts/trusty-clipped-extension)
 1. [snippets](https://github.com/pgharts/trusty-snippets-extension)
 1. [nested layouts](https://github.com/pgharts/trusty-nested-layouts-extension)
+1. Mobile View
+1. Fckeditor
+1. Reorder
+
