@@ -13,7 +13,7 @@ Suggested Tools:
 
 You will want to branch off from Master, write tests, run them locally and then submit pull requests. The Pittsburgh Cultural Trust team will review them within 3 business days. TravisCI must pass in order for us to accept the PR. We ask that you do not modify any of the application code, just the code in the spec folder. 
 
-Since Trusty is a Rails Engine and can't be run on its own, you create your own instance of it by following [these instructions](https://github.com/pgharts/trusty-cms/blob/master/INSTALL.md).
+Since Trusty is a Rails Engine and can't be run on its own, you can create your own instance of it by following [these instructions](https://github.com/pgharts/trusty-cms/blob/master/INSTALL.md).
 
 When you submit a pull request, please indicate the current code coverage %, using a tool like the Simplecov gem. 
 
