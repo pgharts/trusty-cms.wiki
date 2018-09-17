@@ -44,11 +44,11 @@ Follow the instructions to set up your new root password.
 
 `ls` #list directories
 
-# These directories should be present:
+ # These directories should be present:
 
-# new_framework_defaults_5_2.rb
+ # new_framework_defaults_5_2.rb
 
-# new_framework_defaults.rb
+ # new_framework_defaults.rb
 
 `rm new_framework_defaults.rb` #remove directory
 
