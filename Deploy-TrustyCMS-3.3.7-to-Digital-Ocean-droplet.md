@@ -44,11 +44,11 @@ Follow the instructions to set up your new root password.
 
 `ls` #list directories
 
- # These directories should be present:
+ These directories should be present:
 
- # new_framework_defaults_5_2.rb
+ new_framework_defaults_5_2.rb
 
- # new_framework_defaults.rb
+ new_framework_defaults.rb
 
 `rm new_framework_defaults.rb` #remove directory
 
@@ -86,7 +86,7 @@ Follow the instructions to set up your new root password.
 
 `cd rails_project`
 
-# add new lines to three files:
+add new lines to three files:
 
 vi config/environments/development.rb # config.eager_load = false
 
@@ -94,13 +94,13 @@ vi config/environments/test.rb # config.eager_load = false
 
 vi config/environments/production.rb # config.eager_load = true
 
-#While in config/environments/production.rb comment out:
+While in config/environments/production.rb comment out:
 
-# config.action_controller.consider_all_requests_local = false
+config.action_controller.consider_all_requests_local = false
 
-# and check that this is commented out:
+and check that this is commented out:
 
-# config.logger= SyslogLogger.new
+config.logger= SyslogLogger.new
 
 `vi config/application.rb`
 
