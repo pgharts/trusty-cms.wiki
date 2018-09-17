@@ -6,7 +6,7 @@ You will recieve an email with the IP and other instructions.
 
 Use the IP to login from Terminal using SSH:
 
-ssh root@142.93.31.109
+> ssh root@142.93.31.109
 
 Follow the instructions to set up your new root password.
 
