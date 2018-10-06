@@ -12,9 +12,9 @@ Follow the instructions to set up your new root password.
 
 `apt-get update`
 
-`apt-get install libmysqlclient-dev`
+`apt-get install mysql-server` 
 
-`apt-get install mysql-server` # asks you to enter mysql root password
+mysql_secure_installation # asks you to enter mysql root password
 
 `sudo -i -u rails` # get to rails user
 
