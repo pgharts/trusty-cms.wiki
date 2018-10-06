@@ -14,7 +14,9 @@ Follow the instructions to set up your new root password.
 
 `apt-get install mysql-server` 
 
-mysql_secure_installation # asks you to enter mysql root password
+`mysql_secure_installation` # asks you to enter mysql root password
+
+`apt-get install libmysqlclient-dev`
 
 `sudo -i -u rails` # get to rails user
 
@@ -30,9 +32,9 @@ mysql_secure_installation # asks you to enter mysql root password
 
 `rails app:update`  # enter "Y" to everything
 
-`echo "gem 'trusty-cms', '3.3.7'" >> Gemfile`
+`echo "gem 'trusty-cms', '3.5.0'" >> Gemfile`
 
-`echo "gem 'rails-observers'" >> Gemfile`bundle install
+`echo "gem 'rails-observers'" >> Gemfile`
 
 `bundle update`
 
@@ -42,13 +44,15 @@ mysql_secure_installation # asks you to enter mysql root password
 
 `su - root` #back to root user
 
-`mysqladmin -p[mysqlpassword] variables | grep socket` #This displays location of socket, which should be /var/run/mysqld/mysql.sock
+`mysql -u root -p` #set root password for mysql, exit with \q
+
+`mysqladmin variables | grep socket` #This displays location of socket, which should be /var/run/mysqld/mysql.sock
 
 `sudo -i -u rails`
 
-`cd rails_project`
+`cd example`
 
-`vi config/database.yml` #Add your mysql username ("root") and password to production, change to /var/run/mysqld/mysqld.sock
+`vi config/database.yml` #Add your mysql username ("root") and password to production, change socket to /var/run/mysqld/mysqld.sock
 
 `sudo -i -u rails`
 
@@ -66,7 +70,7 @@ mysql_secure_installation # asks you to enter mysql root password
 
 `sudo -i -u rails`
 
-`cd rails_project`
+`cd example`
 
 add new lines to three files:
 
