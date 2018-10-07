@@ -120,4 +120,4 @@ Your site will then be running at http://localhost:3000
 
 You can access the administrative interface at http://localhost:3000/admin
 
-But currently it is not working. Please see https://github.com/pgharts/trusty-cms/issues/289
+But currently it is not working. I haven't got past the rake tasks.
