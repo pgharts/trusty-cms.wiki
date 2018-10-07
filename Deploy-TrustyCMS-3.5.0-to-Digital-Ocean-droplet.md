@@ -1,6 +1,6 @@
 Create a Digital Ocean Droplet from your username page.
 
-Choose an image, click on One-click apps, select Ruby-onRails on 16.04, choose a size (1GB is fine), choose a datacenter region and click "Create".
+Choose an image, click on One-click apps, select Ruby-onRails on Ubuntu 18.04, choose a size (1GB is fine), choose a datacenter region and click "Create".
 
 You will recieve an email with the IP and other instructions.
 
