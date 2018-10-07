@@ -20,7 +20,7 @@ Follow the instructions to set up your new root password.
 
 `sudo -i -u rails` # get to rails user
 
-`cd example`
+`cd example` #"Example" is the rails directory created by Digital Ocean. You can change the name.
 
 `vi Gemfile` #check that gem 'rails' is '5.2.1'. Use "i" key to edit, Press <esc> to exit editing mode, then type ':wq' <enter> to write the file and exit vim.
 
@@ -44,7 +44,7 @@ Follow the instructions to set up your new root password.
 
 `su - root` #back to root user
 
-`mysql -u root -p` #set root password for mysql, exit with \q
+`mysql -u root -p` #set root password for mysql, exit with \q [enter]
 
 `mysqladmin variables | grep socket` #This displays location of socket, which should be /var/run/mysqld/mysql.sock
 
@@ -58,7 +58,7 @@ Follow the instructions to set up your new root password.
 
 `cd rails_project`
 
-`vi config/database.yml` #make sure the correct location of socket is entered under "production" and enter username "root" and mysql password in development, test and production
+`vi config/database.yml` #make sure the correct location of socket is entered under "production" and enter username "root" and mysql password in development, test and production.
 
 `su - root` #back to root user
 
@@ -66,7 +66,7 @@ Follow the instructions to set up your new root password.
 
 `ssh root@123.45.67.89` #use your IP address
 
-`sudo service mysql restart` #not necessary
+`sudo service mysql restart` #not necessary if you rebooted server.
 
 `sudo -i -u rails`
 
@@ -96,43 +96,19 @@ Go to line 57,
 
 config.extensions = [ ]
 
-add the extensions as per above so it looks like
+add the extensions so it looks like
 
 config.extensions = [ :snippets, :clipped, :layouts, :reorder, :multi_site, :rad_social]
 
 Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim.
 
+Next I tried to set up the database. This didn't work... Please help!
 
-`cd db/migrate`
-
-`ls` # check that the following file name is correct
-
-`vi 20170417173812_create_homes.rb` #That migration is actually added by the Digital Ocean one-click rails installer.. it used to have
-
-  t.Home 'title' which should have been t.string 'title' and then
-
-  t.Home 'description' which should have been t.text 'description
-
-`cd ../../`
-
-
+`bundle exec rake db:create RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #rake aborted! Mysql2::Error::ConnectionError: Can't connect to local MySQL server through socket '/var/run/mysqld/mysql.sock' (2)
 
 `bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
 
 `bundle exec rails db:migrate RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
-
-`vi db/migrate/20170417173812_create_homes.rb ` #That migration is actually added by the Digital Ocean one-click rails installer.. it used to have
-
-  t.Home 'title' which should have been t.string 'title' and then
-
-  t.Home 'description' which should have been t.text 'description
-
-
-`bundle exec rake db:create`
-
-`bundle exec rails db:migrate`
-
-`bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` 
 
 `bundle exec rake trusty_cms_engine:install:migrations`
 
