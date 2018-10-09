@@ -112,17 +112,15 @@ config.extensions = [ :snippets, :clipped, :layouts, :reorder, :multi_site, :rad
 
 Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim.
 
-Next I tried to set up the database. This didn't work... Please help!
-
 `bundle exec rake db:create RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #rake aborted! Mysql2::Error::ConnectionError: Can't connect to local MySQL server through socket '/var/run/mysqld/mysql.sock' (2)
 
 `bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
 
 `bundle exec rails db:migrate RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
 
-`bundle exec rake trusty_cms_engine:install:migrations`
+`bundle exec rake trusty_cms_engine:install:migrations RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit`
 
-`bundle exec rake db:bootstrap`
+`bundle exec rake db:bootstrap RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit`
 
 `rails s -e production`
 
