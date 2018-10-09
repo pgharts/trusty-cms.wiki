@@ -44,19 +44,17 @@ Follow the instructions to set up your new root password.
 
 `su - root` #back to root user
 
-`mysql -u root -p` #set root password for mysql, exit with \q [enter]
-
-`sudo mysql -u root -p` # try again...enter password
+`sudo mysql -u root -p` #if set, enter root password for mysql
 
 mysql> `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'new-password';` #replace 'new-password' with your password that goes in database.yml
 
-mysql> `exit` #enter to exit mysql. 
+mysql> `exit` [enter] #exit mysql. 
 
 `sudo service mysql stop` #Stop and start the mysql server.
 
 `sudo service mysql start`
 
-`mysqladmin variables | grep socket` #This displays location of socket, which should be /var/run/mysqld/mysql.sock
+`mysqld --verbose --help | grep ^socket` #This displays location of socket, which should be /var/run/mysqld/mysqld.sock
 
 `sudo -i -u rails`
 
@@ -84,19 +82,19 @@ mysql> `exit` #enter to exit mysql.
 
 add new lines to three files:
 
-vi config/environments/development.rb # config.eager_load = false
+`vi config/environments/development.rb` # add `config.eager_load = false`
 
-vi config/environments/test.rb # config.eager_load = false
+`vi config/environments/test.rb` # add `config.eager_load = false`
 
-vi config/environments/production.rb # config.eager_load = true
+`vi config/environments/production.rb` # add `config.eager_load = true`
 
-While in config/environments/production.rb comment out:
+While in config/environments/production.rb comment out [put `#` in front of]:
 
 config.action_controller.consider_all_requests_local = false
 
 and check that this is commented out:
 
-config.logger= SyslogLogger.new
+`#config.logger= SyslogLogger.new'
 
 `vi config/application.rb`
 
@@ -112,15 +110,15 @@ config.extensions = [ :snippets, :clipped, :layouts, :reorder, :multi_site, :rad
 
 Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim.
 
-`bundle exec rake db:create RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #rake aborted! Mysql2::Error::ConnectionError: Can't connect to local MySQL server through socket '/var/run/mysqld/mysql.sock' (2)
+`bundle exec rake db:create RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #should return "Created database 'rails_project_blank_live'"
 
-`bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
+`bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #don't do this
 
 `bundle exec rails db:migrate RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
 
-`bundle exec rake trusty_cms_engine:install:migrations RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit`
+`bundle exec rake trusty_cms_engine:install:migrations RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
 
-`bundle exec rake db:bootstrap RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit`
+`bundle exec rake db:bootstrap RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
 
 `rails s -e production`
 
