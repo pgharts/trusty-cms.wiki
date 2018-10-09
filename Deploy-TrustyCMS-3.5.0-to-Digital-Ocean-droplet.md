@@ -46,6 +46,16 @@ Follow the instructions to set up your new root password.
 
 `mysql -u root -p` #set root password for mysql, exit with \q [enter]
 
+`sudo mysql -u root -p` # try again...enter password
+
+mysql> `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'new-password';` #replace 'new-password' with your password that goes in database.yml
+
+mysql> `exit` #enter to exit mysql. 
+
+`sudo service mysql stop` #Stop and start the mysql server.
+
+`sudo service mysql start`
+
 `mysqladmin variables | grep socket` #This displays location of socket, which should be /var/run/mysqld/mysql.sock
 
 `sudo -i -u rails`
