@@ -122,8 +122,4 @@ Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim
 
 `rails s -e production`
 
-Your site will then be running at http://localhost:3000
-
-You can access the administrative interface at http://localhost:3000/admin
-
-But currently it is not working. I haven't got past the rake tasks.
+But currently it is not working. Puma boots but isn't serving and the application is not available from web browser.
