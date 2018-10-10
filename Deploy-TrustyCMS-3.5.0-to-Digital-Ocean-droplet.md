@@ -134,6 +134,10 @@ Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim
 
 `bundle exec rake db:bootstrap RAILS_ENV=production`
 
-`rails s -e production`
+`rails s -e production` # however puma exited, so:
 
-But currently it is not working. Puma boots but isn't serving and the application is not available from web browser.
+`lsof -wni tcp:3000` # get the PID number, below it is 1562
+
+`kill -9 1562`
+
+`rails s -e production`
