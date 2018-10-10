@@ -62,6 +62,8 @@ mysql> `exit` [enter] #exit mysql.
 
 `vi config/database.yml` #Add your mysql username ("root") and password to production, change socket to /var/run/mysqld/mysqld.sock
 
+`sudo nano /etc/nginx/sites-available/rails` # Change `proxy_pass http://localhost:3000` to `proxy_pass http://0.0.0.0:3000` . To exit nano, type Control + X . If you ask nano to exit from a modified file, it will ask you if you want to save it. Just press Y [enter]
+
 `sudo -i -u rails`
 
 `cd rails_project`
@@ -109,6 +111,12 @@ add the extensions so it looks like
 config.extensions = [ :snippets, :clipped, :layouts, :reorder, :multi_site, :rad_social]
 
 Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim.
+
+`vi package.json` #copy the dependencies from the Trusty package.json to the one in RAILS_ROOT
+
+`yarn install`
+
+`bundle exec rake assets:precompile RAILS_ENV=production`
 
 `bundle exec rake db:create RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #should return "Created database 'rails_project_blank_live'"
 
