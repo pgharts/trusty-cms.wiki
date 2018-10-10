@@ -64,12 +64,6 @@ mysql> `exit` [enter] #exit mysql.
 
 `vi config/database.yml` # Make sure that under "production" your mysql username ("root") and password are added, and change socket to /var/run/mysqld/mysqld.sock
 
-`sudo -i -u rails`
-
-`cd example`
-
-`sudo service mysql restart` #not necessary if you already rebooted server.
-
 add new lines to three files:
 
 `vi config/environments/development.rb` # add `config.eager_load = false`
@@ -107,6 +101,8 @@ Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim
 `curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
 `echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
 `sudo apt-get update && sudo apt-get install yarn`
+
+`sudo service mysql restart` #not necessary if you already rebooted server.
 
 `bundle exec rake assets:precompile RAILS_ENV=production`
 
