@@ -20,7 +20,7 @@ Follow the instructions to set up your new root password.
 
 `sudo -i -u rails` # get to rails user
 
-`cd example` #"Example" is the rails directory created by Digital Ocean. You can change the name.
+`cd example` #"example" is the rails directory created by Digital Ocean. You can change the name.
 
 `vi Gemfile` #check that gem 'rails' is '5.2.1'. Use "i" key to edit, Press <esc> to exit editing mode, then type ':wq' <enter> to write the file and exit vim.
 
@@ -44,6 +44,8 @@ Follow the instructions to set up your new root password.
 
 `su - root` #back to root user
 
+`sudo nano /etc/nginx/sites-available/rails` # Change `proxy_pass http://localhost:3000` to `proxy_pass http://0.0.0.0:3000` . To exit nano, type Control + X . If you ask nano to exit from a modified file, it will ask you if you want to save it. Just press Y [enter]
+
 `sudo mysql -u root -p` #if set, enter root password for mysql
 
 mysql> `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'new-password';` #replace 'new-password' with your password that goes in database.yml
@@ -60,27 +62,25 @@ mysql> `exit` [enter] #exit mysql.
 
 `cd example`
 
-`vi config/database.yml` #Add your mysql username ("root") and password to production, change socket to /var/run/mysqld/mysqld.sock
-
-`sudo nano /etc/nginx/sites-available/rails` # Change `proxy_pass http://localhost:3000` to `proxy_pass http://0.0.0.0:3000` . To exit nano, type Control + X . If you ask nano to exit from a modified file, it will ask you if you want to save it. Just press Y [enter]
-
-`sudo -i -u rails`
-
-`cd rails_project`
-
-`vi config/database.yml` #make sure the correct location of socket is entered under "production" and enter username "root" and mysql password in development, test and production.
-
-`su - root` #back to root user
-
-`sudo reboot` #reboot server
-
-`ssh root@123.45.67.89` #use your IP address
-
-`sudo service mysql restart` #not necessary if you rebooted server.
+`vi config/database.yml` # Under production: add your mysql username ("root") and password, and change socket to /var/run/mysqld/mysqld.sock
 
 `sudo -i -u rails`
 
 `cd example`
+
+#`vi config/database.yml` #make sure the correct location of socket is entered under "production" and enter username "root" and mysql password in development, test and production.
+
+# `su - root` #back to root user
+
+# `sudo reboot` #reboot server
+
+# `ssh root@123.45.67.89` #use your IP address
+
+# `sudo service mysql restart` #not necessary if you rebooted server.
+
+# `sudo -i -u rails`
+
+# `cd example`
 
 add new lines to three files:
 
@@ -90,13 +90,13 @@ add new lines to three files:
 
 `vi config/environments/production.rb` # add `config.eager_load = true`
 
-While in config/environments/production.rb comment out [put `#` in front of]:
+While in config/environments/production.rb comment out [i.e. put `#` in front of]:
 
 config.action_controller.consider_all_requests_local = false
 
 and check that this is commented out:
 
-`#config.logger= SyslogLogger.new'
+`#config.logger = SyslogLogger.new'
 
 `vi config/application.rb`
 
@@ -112,21 +112,27 @@ config.extensions = [ :snippets, :clipped, :layouts, :reorder, :multi_site, :rad
 
 Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim.
 
-`vi package.json` #copy the dependencies from the Trusty package.json to the one in RAILS_ROOT
+`vi package.json` #copy the dependencies from the Trusty [package.json](https://github.com/pgharts/trusty-cms/blob/master/package.json) to the package.json in RAILS_ROOT
 
-`yarn install`
+`su - root`
+
+`curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
+`echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
+`sudo apt-get update && sudo apt-get install yarn`
+
+#`yarn install`
 
 `bundle exec rake assets:precompile RAILS_ENV=production`
 
-`bundle exec rake db:create RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #should return "Created database 'rails_project_blank_live'"
+`bundle exec rake db:create RAILS_ENV=production` #should return "Created database 'rails_project_blank_live'"
 
-`bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #don't do this
+#`bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #don't do this
 
-`bundle exec rails db:migrate RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
+`bundle exec rails db:migrate RAILS_ENV=production`
 
-`bundle exec rake trusty_cms_engine:install:migrations RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
+`bundle exec rake trusty_cms_engine:install:migrations RAILS_ENV=production`
 
-`bundle exec rake db:bootstrap RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'`
+`bundle exec rake db:bootstrap RAILS_ENV=production`
 
 `rails s -e production`
 
