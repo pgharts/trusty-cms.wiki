@@ -62,25 +62,13 @@ mysql> `exit` [enter] #exit mysql.
 
 `cd example`
 
-`vi config/database.yml` # Under production: add your mysql username ("root") and password, and change socket to /var/run/mysqld/mysqld.sock
+`vi config/database.yml` # Make sure that under "production" your mysql username ("root") and password are added, and change socket to /var/run/mysqld/mysqld.sock
 
 `sudo -i -u rails`
 
 `cd example`
 
-#`vi config/database.yml` #make sure the correct location of socket is entered under "production" and enter username "root" and mysql password in development, test and production.
-
-# `su - root` #back to root user
-
-# `sudo reboot` #reboot server
-
-# `ssh root@123.45.67.89` #use your IP address
-
-# `sudo service mysql restart` #not necessary if you rebooted server.
-
-# `sudo -i -u rails`
-
-# `cd example`
+`sudo service mysql restart` #not necessary if you already rebooted server.
 
 add new lines to three files:
 
@@ -120,13 +108,9 @@ Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim
 `echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
 `sudo apt-get update && sudo apt-get install yarn`
 
-#`yarn install`
-
 `bundle exec rake assets:precompile RAILS_ENV=production`
 
 `bundle exec rake db:create RAILS_ENV=production` #should return "Created database 'rails_project_blank_live'"
-
-#`bundle exec rake db:setup RAILS_ENV=production SECRET_KEY_BASE='loremipsumdolorsitametconsecteturadipiscingelit'` #don't do this
 
 `bundle exec rails db:migrate RAILS_ENV=production`
 
