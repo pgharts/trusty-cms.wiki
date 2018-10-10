@@ -140,4 +140,6 @@ Press [esc] to exit editing mode, then type ':wq' to write the file and exit vim
 
 `kill -9 1562`
 
-`rails s -e production`
+`rails s -e production` # to stop puma just use control + C ...or alternatively:
+
+`rails server -d -e production` # start a daemonized server (run the server in the background) by adding -d to your command. To stop the server kill it using `kill $(cat tmp/pids/server.pid)`
