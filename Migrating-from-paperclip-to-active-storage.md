@@ -1,0 +1,19 @@
+Migrating from paperclip to active storage on your app using trusty-cms
+
+# config/application.rb
+require `active_storage/engine` or `rails/all`
+
+run 
+`rails active_storage:install` to generate the migration
+
+Add `storage/` to `.gitignore`
+
+Modify the migration file to fit the database, making sure the key matches the s3 url, this migration will copy the files over from paperclip to active storage
+
+# config/environment
+`config.active_storage.service = :s3` || `:local`
+
+Add image_processing gem if you wish to use variants (.thumbnail method does use this, it's strongly recommended.)
+Process variants in the thumbnail method and edit view
+
+Remove paperclip gem from gemfile and references to paperclip
