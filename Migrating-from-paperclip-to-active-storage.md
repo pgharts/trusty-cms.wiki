@@ -1,6 +1,8 @@
 Migrating from paperclip to active storage on your app using trusty-cms
 
 # config/application.rb
+**Do this step first before upgrading to trusty-cms v5**
+
 require `active_storage/engine` or `rails/all`
 
 run 
