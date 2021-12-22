@@ -12,6 +12,8 @@ Add `storage/` to `.gitignore`
 
 Modify the migration file to fit the database, making sure the key matches the s3 url, this migration will copy the files over from paperclip to active storage
 
+Run the migration `bundle exec rails db:migrate`
+
 # config/environment
 `config.active_storage.service = :s3` || `:local`
 
@@ -19,3 +21,7 @@ Add image_processing gem if you wish to use variants (.thumbnail method does use
 Process variants in the thumbnail method and edit view
 
 Remove paperclip gem from gemfile and references to paperclip
+
+`bundle update trusty-cms` 
+
+`bundle install`
