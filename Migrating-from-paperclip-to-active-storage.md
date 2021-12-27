@@ -31,6 +31,8 @@ Run the migration `bundle exec rails db:migrate`
 
 Add the [image_processing gem](https://rubygems.org/gems/image_processing) if you wish to use variants (.thumbnail method does use this, it's strongly recommended.)
 
+Add the [activestorage-validator gem](https://rubygems.org/gems/activestorage-validator)
+
 Process variants in the `thumbnail` method and `edit` view
 
 Remove paperclip gem from gemfile and references to paperclip
