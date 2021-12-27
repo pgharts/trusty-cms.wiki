@@ -1,16 +1,17 @@
 Migrating from paperclip to active storage on your app using trusty-cms
 
 # config/application.rb
-**Do this step first before upgrading to trusty-cms v5**
 
 require `active_storage/engine` or `rails/all`
 
 run 
 `rails active_storage:install` to generate the migration
 
+run `bundle exec rails db:migrate` to add the new active storage tables to your database.
+
 Add `storage/` to `.gitignore`
 
-Modify the migration file to fit the database, making sure the key matches the s3 url, this migration will copy the files over from paperclip to active storage
+[Using this as a guide](https://github.com/thoughtbot/paperclip/blob/main/MIGRATING.md#copy-the-database-data-over), modify the migration file to fit the database, making sure the key matches the s3 url, this migration will copy the files over from paperclip to active storage
 
 Run the migration `bundle exec rails db:migrate`
 
