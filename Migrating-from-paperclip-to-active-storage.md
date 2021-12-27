@@ -18,7 +18,7 @@ Run the migration `bundle exec rails db:migrate`
 # config/environment
 `config.active_storage.service = :s3` || `:local`
 
-Add image_processing gem if you wish to use variants (.thumbnail method does use this, it's strongly recommended.)
+Add the [image_processing gem](https://rubygems.org/gems/image_processing) if you wish to use variants (.thumbnail method does use this, it's strongly recommended.)
 Process variants in the thumbnail method and edit view
 
 Remove paperclip gem from gemfile and references to paperclip
