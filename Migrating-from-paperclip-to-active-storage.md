@@ -1,8 +1,8 @@
 Migrating from paperclip to active storage on your app using trusty-cms
 This should be done in two branches.
 
-branch #1
-# config/application.rb
+_branch #1_
+## config/application.rb
 
 require `active_storage/engine` or `rails/all`
 
@@ -17,11 +17,15 @@ Add `storage/` to `.gitignore`
 
 Run the migration `bundle exec rails db:migrate`
 
-branch #2
-# config/environment
+
+***
+
+
+_branch #2_
+## config/environment
 `config.active_storage.service = :s3` || `:local`
 
-# config/storage.yml
+## config/storage.yml
     s3:
       service: S3
       access_key_id: <%= ENV['aws key id'] %>
